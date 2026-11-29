@@ -20,8 +20,8 @@ const article: Article = {
   chapo:
     "L'ordre d'une routine skincare tient en trois gestes : nettoyer, mettre le soin qui agit, puis hydrater, avec la crème solaire en dernier le matin. Le reste, c'est souvent de l'empilement. En 2026, des dermatologues ont suivi 94 personnes dont la peau avait mal réagi à des produits vus sur les réseaux : ++près de deux sur trois mettaient plus de trois actifs à la fois++.",
   publieLe: "2026-10-27",
-  modifieLe: "2026-11-14",
-  minutes: 7,
+  modifieLe: "2026-11-29",
+  minutes: 9,
   theme: "routine skincare",
   motsCles: [
     "routine skincare",
@@ -172,7 +172,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Une routine courte a un autre avantage : les flacons se vident avant d'avoir le temps de tourner. C'est tout l'esprit du [project pan](/blog/project-pan), la tendance qui consiste à finir ses produits avant d'en racheter.",
+        "Une routine courte a un autre avantage : les flacons se vident avant d'avoir le temps de tourner. C'est tout l'esprit du [project pan](/blog/project-pan), la tendance qui consiste à finir ses produits avant d'en racheter. Et la crème hydratante n'a pas besoin d'être chère : on a lu [les crèmes Cien de Lidl](/blog/cien-lidl).",
     },
 
     { type: "h2", texte: "Quelle routine skincare selon ton type de peau ?" },

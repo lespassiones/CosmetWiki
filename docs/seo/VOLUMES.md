@@ -653,3 +653,24 @@ Google Ads renvoyait vers la page de connexion de Google (`accounts.google.com/S
 ## 2026-11-28 : pas de mesure
 
 Sujet du jour (`serum-vitamine-c`) mesuré il y a moins de 60 jours : « sérum vitamine c » 1 k à 10 k (France, French, 15/11 ; 10 k à 100 k sur dix zones, toutes langues, 13/11), « meilleur sérum vitamine c » 100 à 1 k (06/11). Planificateur non rouvert (il demandait une connexion hier, voir le 27/11).
+
+## 2026-11-29 : Caudalie Resveratrol-Lift et buzz du jour
+
+Planificateur **de nouveau accessible** (`authuser=0` redirige vers `authuser=1`, compte « Test Civique France »). « Obtenir le volume de recherche et les prévisions », bouton « Commencer » de la fenêtre cliqué **par coordonnées** (une référence `find` « Commencer » pouvait être celle du bandeau). Zones incluses une par une par `find` puis clic sur la référence « Inclure » : **France, Belgique, Suisse, Canada, Luxembourg** (libellé « Belgique et 4 autres ») ; « La Réunion » sort en type « région » (déjà dans la France), donc non ajoutée ; Monaco, Andorre et les autres territoires non essayés. **Langue : « Toutes les langues », bouton grisé (`disabled` dans l'arbre d'accessibilité)** : c'est pour ça qu'il ne s'ouvre pas ; aucun repli ne peut marcher sur un bouton désactivé.
+
+| Requête | Volume mensuel | 3 mois | Sur un an | Concurrence |
+|---|---|---|---|---|
+| resveratrol | 10 k à 100 k | 0 % | 0 % | élevée |
+| victoria beckham beauty | 10 k à 100 k | 0 % | 0 % | élevée |
+| caudalie resveratrol | 1 k à 10 k | **+900 %** | 0 % | élevée |
+| caudalie resveratrol lift serum | 1 k à 10 k | 0 % | 0 % | élevée |
+| creme caudalie | 1 k à 10 k | 0 % | 0 % | élevée |
+| serum caudalie | 1 k à 10 k | 0 % | 0 % | élevée |
+| resveratrol lift | 100 à 1 k | 0 % | 0 % | élevée |
+| acide mandelique | 100 à 1 k | 0 % | 0 % | élevée |
+| dupe zara parfum | 100 à 1 k | 0 % | 0 % | faible |
+| caudalie resveratrol avis | 10 à 100 | 0 % | 0 % | élevée |
+| skip care | 10 à 100 | 0 % | **+900 %** | faible |
+| skincare minimaliste | 10 à 100 | 0 % | 0 % | élevée |
+
+Suggestions Google du jour : « caudalie resveratrol lift sérum avis », « … creme cachemire », « … nuit », « … yeux », « resveratrol lift nouvelle gamme », « resveratrol c est quoi », « resveratrol caudalie pour quel âge », « resveratrol be skinceuticals », « resveratrol aroma zone ».

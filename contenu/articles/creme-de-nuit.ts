@@ -28,7 +28,7 @@ const article: Article = {
   chapo:
     "Une crème de nuit hydrate la peau pendant qu'elle dort, et elle peut porter des actifs qui craignent la lumière, comme le rétinol. Pour le reste, elle ressemble souvent beaucoup à la crème de jour. ++Dans une gamme sur cinq, les deux pots partagent au moins 80 % de leurs ingrédients.++",
   publieLe: "2026-11-17",
-  modifieLe: "2026-11-17",
+  modifieLe: "2026-11-29",
   minutes: 7,
   theme: "crème de nuit",
   motsCles: [
@@ -106,7 +106,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "La dernière ligne mérite un mot. Les filtres solaires sont classés orange dans l'app, et c'est l'essentiel de l'écart de note entre les deux Reactivance. Une note plus basse ne veut pas dire qu'il faut fuir la protection solaire : le soleil reste le premier ennemi d'une peau qui vieillit. Pour lire une liste toi-même, suis notre [méthode en 5 étapes](/blog/analyse-composition-cosmetique).",
+        "La dernière ligne mérite un mot. Les filtres solaires sont classés orange dans l'app, et c'est l'essentiel de l'écart de note entre les deux Reactivance. On retrouve le même écart chez [Cien, la marque de Lidl](/blog/cien-lidl). Une note plus basse ne veut pas dire qu'il faut fuir la protection solaire : le soleil reste le premier ennemi d'une peau qui vieillit. Pour lire une liste toi-même, suis notre [méthode en 5 étapes](/blog/analyse-composition-cosmetique).",
     },
     {
       type: "cta",

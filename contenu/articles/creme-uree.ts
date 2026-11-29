@@ -22,7 +22,7 @@ const article: Article = {
   chapo:
     "L'urée est un hydratant que ta peau fabrique déjà : à faible dose, elle retient l'eau, et à partir de 10 % elle ramollit les zones épaisses comme les talons. On l'a trouvée dans ==10 197 produits== de notre base. ++Mais deux autres « urea » de l'étiquette sont des conservateurs++, et ils n'hydratent rien du tout.",
   publieLe: "2026-11-10",
-  modifieLe: "2026-11-10",
+  modifieLe: "2026-11-29",
   minutes: 7,
   theme: "crème urée",
   motsCles: [
@@ -103,7 +103,7 @@ const article: Article = {
       lignes: [
         ["Eucerin, UreaRepair Plus Lotion 10 %.", "2e sur 33.", "non.", "16,77 sur 20."],
         ["Nivea, Repair & Care Urea Lait Corporel.", "7e sur 20.", "oui.", "16,32 sur 20."],
-        ["Cien (Lidl), Crème Pieds 10 % d'Urée.", "2e sur 22.", "oui.", "16,19 sur 20."],
+        ["[Cien (Lidl)](/blog/cien-lidl), Crème Pieds 10 % d'Urée.", "2e sur 22.", "oui.", "16,19 sur 20."],
         ["La Roche-Posay, Lipikar Lait Urea 5+.", "4e sur 28.", "oui.", "12,13 sur 20."],
         ["Mixa, Urea Cica Repair+ Crème Corps.", "2e sur 25.", "oui.", "11,73 sur 20."],
         ["Isdin, Ureadin Ultra 10 Plus Lotion.", "2e sur 31.", "oui.", "11,70 sur 20."],

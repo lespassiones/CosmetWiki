@@ -138,6 +138,7 @@ import perturbateursEndocriniens from "./articles/perturbateurs-endocriniens-cos
 import routineFoot from "./articles/routine-peau-joueurs-foot";
 import routineSkincare from "./articles/routine-skincare";
 import routinePeauGrasse from "./articles/routine-peau-grasse";
+import caudalieResveratrol from "./articles/caudalie-resveratrol";
 import serumVitamineC from "./articles/serum-vitamine-c";
 import serums from "./articles/serums-visage-guide";
 import suifDeBoeuf from "./articles/suif-de-boeuf";
@@ -332,6 +333,7 @@ export const ARTICLES: readonly Article[] = [
   yukaOuInciBeauty,
   niveaQ10,
   revitalift,
+  caudalieResveratrol,
   cremeCollagene,
   cremeCica,
   cremeSolaireCoreenne,
