@@ -23,7 +23,7 @@ const article: Article = {
   chapo:
     "L'acide salicylique est un exfoliant qui entre dans les pores et les débouche : c'est l'actif star contre les points noirs, autorisé à ==2 % au plus== sur le visage. On l'a trouvé dans 18 208 produits de notre base. ++Mais son premier rayon, c'est le shampoing++, et deux fois sur trois il est rangé dans la seconde moitié de la liste.",
   publieLe: "2026-11-13",
-  modifieLe: "2026-11-13",
+  modifieLe: "2026-11-30",
   minutes: 7,
   theme: "acide salicylique",
   motsCles: [
@@ -181,7 +181,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Doucement. Un exfoliant trop souvent répété dessèche et irrite, surtout en hiver. Cinq gestes pour bien commencer.",
+        "Doucement. Un exfoliant trop souvent répété dessèche et irrite, surtout en hiver ([à quel rythme exfolier son visage](/blog/exfolier-visage)). Cinq gestes pour bien commencer.",
     },
     {
       type: "liste",

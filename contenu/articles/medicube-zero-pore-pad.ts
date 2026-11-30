@@ -21,7 +21,7 @@ const article: Article = {
   chapo:
     "Les Medicube Zero Pore Pad sont des disques imbibés de deux acides qui exfolient : l'acide lactique et l'acide salicylique. Ce duo peut aider contre les points noirs, à condition de ne pas en abuser. Mais leur liste cache aussi ==sept huiles essentielles==. Et selon le code-barres de ton pot, la même liste d'ingrédients obtient ++12,16 ou 16,16 sur 20++ dans Cosme Check.",
   publieLe: "2026-11-02",
-  modifieLe: "2026-11-08",
+  modifieLe: "2026-11-30",
   minutes: 7,
   theme: "medicube zero pore pad",
   motsCles: [
@@ -174,7 +174,7 @@ const article: Article = {
         "Commence par deux ou trois soirs par semaine, sur une peau propre et sèche.",
         "Passe le disque sans frotter, surtout sur le nez et le menton, puis mets ta crème hydratante.",
         "Le matin, une crème solaire, même en hiver. Les [7 erreurs qui divisent ton SPF](/blog/spf-50-visage-7-erreurs) expliquent la bonne dose.",
-        "Garde un seul exfoliant dans ta [routine skincare](/blog/routine-skincare) : le disque, ou le sérum aux acides, pas les deux.",
+        "Garde un seul exfoliant dans ta [routine skincare](/blog/routine-skincare) : le disque, ou le sérum aux acides, pas les deux. Le bon rythme est dans [notre guide pour exfolier son visage](/blog/exfolier-visage).",
       ],
     },
     {
