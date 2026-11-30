@@ -37,6 +37,13 @@
  * | un prix ; une note de produit absente de la base ou differente | un terme technique jamais explique |
  * | une celebrite presentee comme utilisatrice de Cosme Check | le vouvoiement, un adjectif qui presume le genre du lecteur |
  * | le tiret cadratin ; un lien interne casse ; une image sans credit ni licence | moins de 3 liens internes, de 3 h2, pas de FAQ, pas de source |
+ * | un « essai gratuit » (il n'existe plus) ; un paywall dans un appel | le format court : longueur, visuels, un bloc `appli`, pas de pave de texte |
+ * | un visuel mal forme (couleur, legende de source absente) | un visuel trop bavard, « gratuit » colle a une fonction qui consomme des credits |
+ *
+ * Le **format court et visuel** (demande du 30/11/2026) ne vaut que pour les
+ * articles publies a partir de `REGLAGES.format_court_depuis` : les anciens
+ * gardent leur ancienne fourchette de mots et ne sont pas noyes sous des
+ * avertissements de format.
  *
  * Les articles modifies depuis le dernier commit sont marques `*` : ce sont
  * ceux du jour. Les fichiers d'articles sont du TypeScript sans autre import
@@ -97,7 +104,13 @@ const REGLAGES = (() => {
   }
 })();
 const LIENS_MIN = REGLAGES.liens_internes_minimum ?? 3;
-const [MOTS_MIN, MOTS_MAX] = REGLAGES.mots_par_article ?? [600, 1200];
+const [MOTS_MIN, MOTS_MAX] = REGLAGES.mots_par_article ?? [350, 600];
+const [MOTS_MIN_ANCIEN, MOTS_MAX_ANCIEN] = REGLAGES.mots_par_article_avant_format_court ?? [600, 1200];
+const FORMAT_COURT_DEPUIS = REGLAGES.format_court_depuis ?? '2026-12-01';
+const VISUELS_MIN = REGLAGES.visuels_min ?? 4;
+const SCHEMAS_MIN = REGLAGES.schemas_min ?? 2;
+const MOTS_VISUEL_MAX = REGLAGES.mots_par_texte_de_visuel_max ?? 25;
+const TEXTES_SUIVIS_MAX = REGLAGES.blocs_de_texte_a_la_suite_max ?? 3;
 const MOTS_PAR_PHRASE_MAX = REGLAGES.mots_par_phrase_moyenne_max ?? 20;
 const PHRASE_LONGUE = REGLAGES.phrase_longue_mots ?? 35;
 const LISIBILITE_MIN = REGLAGES.lisibilite_min ?? 60;
@@ -174,6 +187,45 @@ const PRIX = /\d+([.,]\d+)?\s?(€|euros?\b|EUR\b|\$|USD\b|dollars?\b|£)|(€|\
  */
 const NOTE_SUR_20 = /(?<![\d.,])(\d{1,2}(?:[.,]\d{1,2})?)\s?(?:\/\s?|sur\s)20\b/g;
 
+/**
+ * L'essai gratuit de Premium n'existe plus : retire des magasins le
+ * 31/10/2026 et de l'ecran de l'app le 10/11/2026 (`OnboardingPaywall.tsx`
+ * de l'app). Un article qui le promet ment au lecteur. Ce qui est gratuit
+ * pour de vrai : telecharger l'app, scanner un produit, lire la note de sa
+ * composition (ecran « Credits & fonctionnalites », section « Toujours
+ * gratuit »).
+ */
+const ESSAI_GRATUIT =
+  /\bessai(s)? gratuits?\b|\bp[ée]riode d['’]essai\b|\bjours? d['’]essai\b|\b\d+\s?jours? (offerts?|gratuits?)\b|\bpremium (gratuit|offert)\w*/i;
+
+/**
+ * Ce qui n'a rien a faire dans un appel a essayer l'app (blocs `cta` et
+ * `appli`) : l'abonnement, le paiement, l'illimite. La doctrine veut des
+ * appels qui montrent ce que l'app fait, jamais un paywall (demande du
+ * 30/11/2026) ; et « illimite » n'est pas promis par les CGU de l'app, qui
+ * parlent d'un quota quotidien.
+ */
+const PAYWALL = /\b(premium|abonnements?|abonne-toi|s['’]abonner|payante?s?|payer|paiement|paywall|essai|illimit\w*|sans limite)\b/i;
+
+/**
+ * « Gratuit » colle a une fonction personnalisee. Les analyses « pour toi »,
+ * le conseiller, les alternatives et les comparaisons consomment des credits
+ * (offerts chaque jour, mais comptes) : elles ne sont pas « gratuites » tout
+ * court.
+ */
+const GRATUIT_PERSO =
+  /gratuit\w*[^.!?]{0,60}(personnalis|pour toi|compatibilit|conseill|alternativ|compar|coach|advisor)|(personnalis|pour toi|compatibilit|conseill|alternativ|compar|coach|advisor)\w*[^.!?]{0,60}gratuit/i;
+
+/** Les valeurs permises dans les visuels. */
+const COULEURS = new Set(['vert', 'jaune', 'orange', 'rouge']);
+const PICTOS = new Set(['scan', 'liste', 'loupe', 'flacon', 'goutte', 'soleil', 'lune', 'main', 'coche', 'alerte', 'temps', 'coeur']);
+/** Les blocs qui schematisent une idee : il en faut au moins `schemas_min` par article au format court. */
+const SCHEMAS = new Set(['etapes', 'comparaison', 'barres', 'chiffres', 'inci']);
+/** Ce qui compte comme visuel dans un article au format court. */
+const VISUELS = new Set([...SCHEMAS, 'appli', 'tableau', 'image', 'fiche']);
+/** Le texte courant : ce qui fait un pave quand il s'enchaine sans visuel. */
+const TEXTE_COURANT = new Set(['p', 'liste', 'citation', 'h3']);
+
 /** Ce que l'outil photo laisse a ecrire, et qu'il ne faut jamais publier. */
 const A_ECRIRE = /<(À ÉCRIRE|A ECRIRE)>/i;
 
@@ -202,6 +254,8 @@ const TERMES = [
 const EXPLIQUE = /\(|:|c['’]est |qui |autrement dit|signifie|veut dire|désigne|soit |= /i;
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+/** Le repere d'un morceau de visuel (« bloc 7 (etapes) »). */
+const VISUEL = /\((etapes|comparaison|barres|chiffres|inci|appli)\)$/;
 const DATE_ISO = /^\d{4}-\d{2}-\d{2}$/;
 const IMAGE = /^\/image\/(blog|landing)\/[A-Za-z0-9/_-]+\.webp$/;
 
@@ -239,7 +293,17 @@ function morceaux(a) {
     else if (b.type === 'citation') m.push([ou, b.texte], [ou, b.source]);
     else if (b.type === 'tableau') for (const c of [...(b.entetes ?? []), ...(b.lignes ?? []).flat(), b.legende]) m.push([ou, c]);
     else if (b.type === 'fiche') m.push([ou, b.titre], [ou, b.effet], [ou, b.statut]);
-    else m.push([ou, b.texte]);
+    else if (b.type === 'cta') m.push([ou, b.texte], [ou, b.bouton]);
+    else if (TYPES_VISUELS.includes(b.type)) {
+      // Le texte que la page affiche, valeurs comprises (« 11,32/20 ») : les
+      // regles de fond le relisent comme un paragraphe. Un bloc mal forme ne
+      // fait pas tomber le script : `verifierVisuel` le signale.
+      try {
+        for (const t of textesDuBloc(b)) m.push([ou, t]);
+      } catch {
+        /* signale par verifierVisuel */
+      }
+    } else m.push([ou, b.texte]);
   }
   for (const [i, q] of (a.faq ?? []).entries()) m.push([`faq ${i + 1}`, q.question], [`faq ${i + 1}`, q.reponse]);
   return m.filter(([, t]) => typeof t === 'string' && t !== '');
@@ -337,7 +401,109 @@ const signaler = (qui, message) => ecarts.push({ qui, message, bloquant: true })
 const avertir = (qui, message) => ecarts.push({ qui, message, bloquant: toutBloquant });
 
 const { CATEGORIES } = await site('contenu/rubriques.ts');
-const { ancres } = await site('lib/article.ts');
+const { ancres, textesDuBloc, TYPES_VISUELS } = await site('lib/article.ts');
+
+/** Le nombre de mots d'un texte, sans son balisage. */
+const motsDe = (t) => brut(String(t ?? '')).split(/\s+/).filter(Boolean).length;
+
+/**
+ * La forme d'un visuel : ce qui casserait la page ou ferait afficher un
+ * chiffre sans source bloque ; ce qui le rend moins lisible avertit.
+ */
+function verifierVisuel(qui, b, i) {
+  const ou = `bloc ${i + 1} (${b.type})`;
+  const nombre = (v) => typeof v === 'number' && Number.isFinite(v);
+  const couleur = (c) => {
+    if (c !== undefined && !COULEURS.has(c)) signaler(qui, `${ou} : couleur « ${c} » inconnue (vert, jaune, orange, rouge)`);
+  };
+  const court = (t) => {
+    if (typeof t === 'string' && motsDe(t) > MOTS_VISUEL_MAX) {
+      avertir(qui, `${ou} : un texte de ${motsDe(t)} mots (${MOTS_VISUEL_MAX} au plus dans un visuel : il se lit d'un coup d'oeil)`);
+    }
+  };
+  const liste = (x) => (Array.isArray(x) ? x : null);
+  const borne = (n, min, max, quoi) => {
+    if (n < min || n > max) avertir(qui, `${ou} : ${n} ${quoi} (${min} a ${max})`);
+  };
+  switch (b.type) {
+    case 'etapes': {
+      const e = liste(b.etapes);
+      if (!e) return signaler(qui, `${ou} : \`etapes\` manquant (une liste de { titre, texte?, picto? })`);
+      borne(e.length, 2, 5, 'etape(s)');
+      for (const x of e) {
+        if (!x?.titre) signaler(qui, `${ou} : une etape sans titre`);
+        if (x?.picto !== undefined && !PICTOS.has(x.picto)) signaler(qui, `${ou} : picto « ${x.picto} » inconnu (${[...PICTOS].join(', ')})`);
+        court(x?.titre);
+        court(x?.texte);
+      }
+      return;
+    }
+    case 'comparaison':
+      for (const cote of ['avant', 'apres']) {
+        const c = b[cote];
+        if (!c?.titre || !liste(c?.points)) {
+          signaler(qui, `${ou} : \`${cote}\` doit avoir un titre et des points`);
+          continue;
+        }
+        borne(c.points.length, 1, 4, `point(s) dans \`${cote}\``);
+        for (const p of c.points) court(p);
+      }
+      return;
+    case 'barres': {
+      const x = liste(b.barres);
+      if (!x) return signaler(qui, `${ou} : \`barres\` manquant`);
+      if (!b.titre) signaler(qui, `${ou} : pas de titre`);
+      if (!b.legende?.trim()) signaler(qui, `${ou} : pas de legende (d'ou viennent les chiffres ?)`);
+      borne(x.length, 2, 8, 'barre(s)');
+      for (const y of x) {
+        if (!nombre(y?.valeur)) signaler(qui, `${ou} : « ${y?.libelle} » sans valeur chiffree`);
+        couleur(y?.couleur);
+        court(y?.libelle);
+      }
+      if (b.sur !== undefined && !nombre(b.sur)) signaler(qui, `${ou} : \`sur\` doit etre un nombre`);
+      return;
+    }
+    case 'chiffres': {
+      const x = liste(b.elements);
+      if (!x) return signaler(qui, `${ou} : \`elements\` manquant`);
+      if (!b.legende?.trim()) signaler(qui, `${ou} : pas de legende (d'ou viennent les chiffres ?)`);
+      borne(x.length, 1, 3, 'chiffre(s)');
+      for (const y of x) {
+        if (!nombre(y?.valeur)) signaler(qui, `${ou} : un chiffre sans valeur`);
+        if (!y?.libelle) signaler(qui, `${ou} : un chiffre sans libelle`);
+        if (y?.sur !== undefined && !nombre(y.sur)) signaler(qui, `${ou} : \`sur\` doit etre un nombre`);
+        couleur(y?.couleur);
+        court(y?.libelle);
+      }
+      return;
+    }
+    case 'inci': {
+      const x = liste(b.ingredients);
+      if (!x) return signaler(qui, `${ou} : \`ingredients\` manquant`);
+      if (!b.legende?.trim()) signaler(qui, `${ou} : pas de legende (d'ou viennent la liste et ses couleurs ?)`);
+      borne(x.length, 2, 10, 'ingredient(s)');
+      for (const y of x) {
+        if (!y?.nom) signaler(qui, `${ou} : un ingredient sans nom`);
+        if (!COULEURS.has(y?.couleur)) signaler(qui, `${ou} : « ${y?.nom} » sans couleur valide (vert, jaune, orange, rouge, lue dans la base)`);
+        court(y?.note);
+      }
+      return;
+    }
+    case 'appli': {
+      if (!b.titre) signaler(qui, `${ou} : pas de titre`);
+      court(b.titre);
+      const x = liste(b.points);
+      if (!x) return signaler(qui, `${ou} : \`points\` manquant (2 ou 3 gestes de l'app)`);
+      borne(x.length, 2, 3, 'point(s)');
+      for (const p of x) court(p);
+      if (b.ecran?.note !== undefined && !nombre(b.ecran.note)) signaler(qui, `${ou} : \`ecran.note\` doit etre un nombre`);
+      const lignes = liste(b.ecran?.lignes) ?? [];
+      for (const l of lignes) couleur(l?.couleur);
+      if (lignes.length > 4) avertir(qui, `${ou} : ${lignes.length} lignes d'ecran (4 au plus, les autres ne s'affichent pas)`);
+      return;
+    }
+  }
+}
 
 /* Les articles, lus fichier par fichier : un fichier oublie du registre doit se voir. */
 const articles = [];
@@ -393,6 +559,9 @@ const base = await notesDeLaBase(eans);
 const aJour = modifies();
 
 for (const { qui, nom, fichier, source, a } of articles) {
+  /* L'article suit-il le format court et visuel (publie depuis `format_court_depuis`) ? */
+  const nouveau = typeof a.publieLe === 'string' && a.publieLe >= FORMAT_COURT_DEPUIS;
+
   /* ---- enregistrement ---- */
   if (!SLUG.test(a.slug ?? '') || a.slug.length > 60) signaler(qui, `slug invalide : « ${a.slug} » ([a-z0-9-], 60 caracteres au plus)`);
   else if (a.slug.length > 40) avertir(qui, `slug de ${a.slug.length} caracteres : Apple ne garde que les 40 premiers dans la campagne (ct=)`);
@@ -429,6 +598,18 @@ for (const { qui, nom, fichier, source, a } of articles) {
     if (prix) signaler(qui, `prix ecrit en dur, ${ou} : « ${prix[0]} » (les prix vivent chez les magasins)`);
     const trou = texte.match(A_ECRIRE);
     if (trou) signaler(qui, `texte laisse a ecrire, ${ou} : « ${trou[0]} »`);
+    const essai = texte.match(ESSAI_GRATUIT);
+    if (essai) {
+      signaler(qui, `${ou} : « ${essai[0]} » (l'essai gratuit de Premium n'existe plus depuis le 31/10/2026 ; ce qui est gratuit : telecharger, scanner, lire la note de la composition)`);
+    }
+    if (/\((cta|appli)\)$/.test(ou)) {
+      const pay = texte.match(PAYWALL);
+      if (pay) signaler(qui, `${ou} : « ${pay[0]} » dans un appel (un appel montre ce que fait l'app : jamais d'abonnement, de paiement, d'essai ni d'illimite)`);
+    }
+    if (nouveau) {
+      const g = texte.match(GRATUIT_PERSO);
+      if (g) avertir(qui, `${ou} : « ${g[0]} » (seuls le telechargement, le scan et la note de la composition sont gratuits ; les fonctions personnalisees consomment des credits)`);
+    }
     if (!alarme) {
       const m = texte.match(ALARME);
       if (m) alarme = [ou, m[0]];
@@ -539,9 +720,49 @@ for (const { qui, nom, fichier, source, a } of articles) {
   const ctas = (a.blocs ?? []).filter((b) => b.type === 'cta').length;
   if (ctas > 1) avertir(qui, `${ctas} blocs cta (un au plus : la page place deja les autres appels)`);
 
+  /* ---- visuels : la forme de chacun, puis le format court ---- */
+  for (const [i, b] of (a.blocs ?? []).entries()) if (TYPES_VISUELS.includes(b.type)) verifierVisuel(qui, b, i);
+  const applis = (a.blocs ?? []).flatMap((b, i) => (b.type === 'appli' ? [i] : []));
+  if (applis.length > 1) avertir(qui, `${applis.length} blocs appli (un seul : c'est le moment ou l'article montre l'app)`);
+  if (nouveau) {
+    const blocs = a.blocs ?? [];
+    const titres = blocs.flatMap((b, i) => (b.type === 'h2' ? [i] : []));
+    if (applis.length === 0) avertir(qui, "pas de bloc appli (format court : un bloc « Cosme Check fait ca pour toi » par article)");
+    else if (titres.length >= 2 && applis[0] < titres[1]) {
+      avertir(qui, `bloc appli dans la premiere section (pose-le a partir de la deuxieme, quand le lecteur a compris ce que l'app va lui eviter)`);
+    }
+    const iCta = blocs.findIndex((b) => b.type === 'cta');
+    if (iCta >= 0 && applis.length) {
+      const entre = blocs.slice(Math.min(iCta, applis[0]), Math.max(iCta, applis[0])).filter((b) => b.type === 'h2').length;
+      if (entre < 2) avertir(qui, 'un bloc cta trop pres du bloc appli (deux titres h2 au moins entre eux, sinon un seul des deux)');
+    }
+    const visuels = blocs.filter((b) => VISUELS.has(b.type)).length;
+    if (visuels < VISUELS_MIN) avertir(qui, `${visuels} visuel(s) (${VISUELS_MIN} au moins : etapes, comparaison, barres, chiffres, inci, appli, tableau, image, fiche)`);
+    const schemas = blocs.filter((b) => SCHEMAS.has(b.type)).length;
+    if (schemas < SCHEMAS_MIN) avertir(qui, `${schemas} schema(s) (${SCHEMAS_MIN} au moins parmi etapes, comparaison, barres, chiffres, inci)`);
+    // Chaque section montre quelque chose : un visuel ou un encadre.
+    for (const [k, debut] of titres.entries()) {
+      const section = blocs.slice(debut + 1, titres[k + 1] ?? blocs.length);
+      if (!section.some((b) => VISUELS.has(b.type) || b.type === 'encadre')) {
+        avertir(qui, `section « ${brut(blocs[debut].texte)} » sans visuel ni encadre`);
+      }
+    }
+    // Pas de pave : jamais plus de TEXTES_SUIVIS_MAX blocs de texte a la suite.
+    let suite = 0;
+    for (const [i, b] of blocs.entries()) {
+      suite = TEXTE_COURANT.has(b.type) ? suite + 1 : 0;
+      if (suite === TEXTES_SUIVIS_MAX + 1) avertir(qui, `bloc ${i + 1} : ${suite} blocs de texte a la suite (${TEXTES_SUIVIS_MAX} au plus : un visuel, un encadre ou un titre entre eux)`);
+    }
+  }
+
   // Le texte qu'on lit : chapeau, blocs et FAQ, sans textes alternatifs ni credits.
   const courant = textes
     .filter(([ou]) => (ou === 'chapo' || ou.startsWith('bloc') || ou.startsWith('faq')) && !/ (alt|credit)$/.test(ou))
+    .map(([, t]) => t);
+  // Le texte redige, sans les libelles des visuels (des fragments sans point
+  // final, qui fausseraient la longueur des phrases) : lisibilite et termes.
+  const redige = textes
+    .filter(([ou]) => (ou === 'chapo' || ou.startsWith('bloc') || ou.startsWith('faq')) && !/ (alt|credit)$/.test(ou) && !VISUEL.test(ou))
     .map(([, t]) => t);
   const compter = (liste) => liste.map(brut).join(' ').split(/\s+/).filter(Boolean).length;
   const mots = compter(courant);
@@ -558,12 +779,15 @@ for (const { qui, nom, fichier, source, a } of articles) {
       .filter(([ou]) => (ou === 'chapo' || ou.startsWith('bloc')) && !/ (alt|credit)$/.test(ou) && !/\(tableau\)$/.test(ou))
       .map(([, t]) => t),
   );
-  if (corps < MOTS_MIN || corps > MOTS_MAX) avertir(qui, `${corps} mots dans le corps, hors FAQ et tableaux (${MOTS_MIN} a ${MOTS_MAX})`);
+  const [min, max] = nouveau ? [MOTS_MIN, MOTS_MAX] : [MOTS_MIN_ANCIEN, MOTS_MAX_ANCIEN];
+  if (corps < min || corps > max) {
+    avertir(qui, `${corps} mots dans le corps, hors FAQ et tableaux (${min} a ${max}${nouveau ? ', format court, textes des visuels compris' : ''})`);
+  }
   const minutes = Math.max(1, Math.round(mots / 200));
   if (Math.abs((a.minutes ?? 0) - minutes) > 1) avertir(qui, `minutes: ${a.minutes}, le texte en demande environ ${minutes} (mots / 200)`);
 
   /* ---- lisibilite : un ado de 15 ans doit suivre ---- */
-  const lis = lisibilite(courant.filter((t) => !/^\s*\|/.test(t)));
+  const lis = lisibilite(redige.filter((t) => !/^\s*\|/.test(t)));
   if (lis) {
     if (lis.moyenne > MOTS_PAR_PHRASE_MAX) avertir(qui, `phrases de ${lis.moyenne.toFixed(1)} mots en moyenne (${MOTS_PAR_PHRASE_MAX} au plus : couper)`);
     if (lis.longues > 0) avertir(qui, `${lis.longues} phrase(s) de plus de ${PHRASE_LONGUE} mots`);
@@ -571,7 +795,7 @@ for (const { qui, nom, fichier, source, a } of articles) {
   }
   for (const terme of TERMES) {
     const motif = new RegExp(`(^|[^\\p{L}])${terme.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^\\p{L}]|$)`, 'u');
-    const premier = courant.find((t) => motif.test(brut(t)));
+    const premier = redige.find((t) => motif.test(brut(t)));
     if (premier && !EXPLIQUE.test(brut(premier))) avertir(qui, `terme « ${terme} » jamais explique la premiere fois qu'il apparait`);
   }
 

@@ -6,8 +6,12 @@ import { useDownloadApp } from "@/components/download/DownloadAppProvider";
 import { suivre } from "@/lib/mesure";
 import { detectPlatform } from "@/lib/storeLink";
 
-/** Les cinq emplacements d'un article. Chacun se mesure à part. */
-export type EmplacementAppel = "haut" | "milieu" | "colonne" | "fin" | "barre";
+/**
+ * Les emplacements d'un article. Chacun se mesure à part. `appli` est le
+ * bouton du bloc « Cosme Check fait ça pour toi » (`components/blog/Visuels.tsx`),
+ * posé par l'article lui-même depuis le 30/11/2026.
+ */
+export type EmplacementAppel = "haut" | "milieu" | "colonne" | "fin" | "barre" | "appli";
 
 /**
  * Un appel à télécharger d'article : le seul bouton par lequel ils passent tous.

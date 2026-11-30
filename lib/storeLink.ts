@@ -43,7 +43,7 @@ export function campaignSlug(raw: string | null | undefined): string {
 
 /**
  * L'emplacement de l'appel dans un article (`haut`, `milieu`, `colonne`,
- * `fin`, `barre`), ou `null`. Il part dans `utm_content` côté Play ; Apple
+ * `fin`, `barre`, `appli`), ou `null`. Il part dans `utm_content` côté Play ; Apple
  * n'a pas de champ pour lui, PostHog le mesure (`cta_clic`).
  */
 export function contentSlug(raw: string | null | undefined): string | null {

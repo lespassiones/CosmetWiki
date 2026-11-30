@@ -28,9 +28,85 @@ export function textesDuBloc(b: Bloc): string[] {
       return [b.titre, b.inci, b.effet, b.statut];
     case "cta":
       return b.texte ? [b.texte] : [];
+    case "etapes":
+      return [...(b.titre ? [b.titre] : []), ...b.etapes.flatMap((e) => (e.texte ? [e.titre, e.texte] : [e.titre]))];
+    case "comparaison":
+      return [
+        ...(b.titre ? [b.titre] : []),
+        b.avant.titre,
+        ...b.avant.points,
+        b.apres.titre,
+        ...b.apres.points,
+        ...(b.legende ? [b.legende] : []),
+      ];
+    case "barres":
+      return [
+        b.titre,
+        ...b.barres.flatMap((x) => [x.libelle, texteValeur(x.valeur, b.unite, b.sur)]),
+        b.legende,
+      ];
+    case "chiffres":
+      return [...b.elements.flatMap((c) => [texteValeur(c.valeur, c.unite, c.sur), c.libelle]), b.legende];
+    case "inci":
+      return [
+        ...(b.produit ? [b.produit] : []),
+        ...b.ingredients.flatMap((i) => (i.note ? [i.nom, i.note] : [i.nom])),
+        b.legende,
+      ];
+    case "appli":
+      return [
+        b.titre,
+        ...b.points,
+        ...(b.bouton ? [b.bouton] : []),
+        ...(b.ecran?.produit ? [b.ecran.produit] : []),
+        ...(b.ecran?.note !== undefined ? [texteValeur(b.ecran.note, undefined, 20)] : []),
+        ...(b.ecran?.lignes ?? []).map((l) => l.nom),
+      ];
     default:
       return [b.texte];
   }
+}
+
+/**
+ * Les blocs qui dessinent au lieu d'écrire (`components/blog/Visuels.tsx`).
+ * Leurs textes passent par les mêmes garde-fous que le reste (allégations,
+ * prix, notes), mais ne comptent pas dans la longueur du texte courant : un
+ * schéma ne doit jamais être coupé pour faire de la place.
+ */
+export const TYPES_VISUELS = ["etapes", "comparaison", "barres", "chiffres", "inci", "appli"] as const;
+
+/**
+ * Un nombre écrit à la française : « 6 236 », « 11,32 ». Deux décimales au
+ * plus, comme la base ; une espace fine insécable entre les milliers.
+ */
+export function nombreFr(n: number): string {
+  const arrondi = Math.round(n * 100) / 100;
+  const [entier, decimales] = String(Math.abs(arrondi)).split(".");
+  const groupes = entier.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+  return `${arrondi < 0 ? "-" : ""}${groupes}${decimales ? `,${decimales}` : ""}`;
+}
+
+/**
+ * Une valeur telle qu'un visuel l'affiche : « 11,32/20 » pour une note (échelle
+ * 20, sans unité), « 22 % », « 708 produits ». C'est aussi ce texte que relit
+ * `seo:verifier` : une note sur 20 dessinée doit être déclarée dans `notes`,
+ * comme une note écrite.
+ */
+export function texteValeur(valeur: number, unite?: string, sur?: number): string {
+  const n = nombreFr(valeur);
+  if (!unite) return sur === 20 ? `${n}/20` : n;
+  return unite === "%" ? `${n} %` : `${n} ${unite}`;
+}
+
+/**
+ * La couleur d'une note sur 20, avec les seuils de l'app (`scoreColor` de
+ * `lib/essentiel/engine.ts` : 13, 9 et 5).
+ */
+export function couleurDeNote(note: number): "vert" | "jaune" | "orange" | "rouge" {
+  if (note >= 13) return "vert";
+  if (note >= 9) return "jaune";
+  if (note >= 5) return "orange";
+  return "rouge";
 }
 
 /** Le texte entier d'un article (chapeau, blocs, FAQ) : ce qu'on compte et ce qu'on fouille. */
@@ -131,14 +207,16 @@ export function sommaire(blocs: readonly Bloc[]): { id: string; texte: string }[
  * - **milieu** : avant le `h2` qui tombe à la moitié des titres. Jamais avant
  *   le premier (le haut y est déjà), jamais au milieu d'une section.
  *
- * Un bloc `cta` écrit dans l'article remplace le milieu calculé. Les indices
- * rendus sont ceux du bloc **avant lequel** poser l'appel ; `null` quand il
- * n'y a pas de place.
+ * Un bloc `cta` écrit dans l'article remplace le milieu calculé, et un bloc
+ * `appli` aussi (il porte son propre bouton, emplacement `appli`) : un
+ * article n'a jamais deux appels au milieu de sa lecture. Les indices rendus
+ * sont ceux du bloc **avant lequel** poser l'appel ; `null` quand il n'y a
+ * pas de place.
  */
 export function placesDesAppels(blocs: readonly Bloc[]): { haut: number | null; milieu: number | null } {
   const titres = blocs.flatMap((b, i) => (b.type === "h2" ? [i] : []));
   const haut = titres[0] ?? null;
-  if (blocs.some((b) => b.type === "cta")) return { haut, milieu: null };
+  if (blocs.some((b) => b.type === "cta" || b.type === "appli")) return { haut, milieu: null };
   const rang = Math.floor(titres.length / 2);
   return { haut, milieu: rang > 0 ? titres[rang] : null };
 }

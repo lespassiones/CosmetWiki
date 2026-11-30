@@ -3,6 +3,7 @@ import { Fragment, type ReactNode } from "react";
 import type { Bloc, TonEncadre } from "@/contenu/articles";
 import { ancres, insecables, petiteImage, placesDesAppels } from "@/lib/article";
 import { TexteRiche } from "./TexteRiche";
+import { Appli, Barres, Chiffres, Comparaison, Etapes, ListeInci } from "./Visuels";
 
 /**
  * Le corps d'un article, bloc par bloc.
@@ -16,13 +17,17 @@ import { TexteRiche } from "./TexteRiche";
  * Les titres portent leur ancre (`lib/article`, la même que lit le sommaire).
  * Les appels à télécharger du haut et du milieu se glissent avant les titres
  * que désigne `placesDesAppels` ; un bloc `cta` écrit dans l'article prend la
- * place du milieu. Le corps ne connaît pas le bouton : la page le dessine, par
- * `appel`.
+ * place du milieu. Le corps ne connaît pas ces deux boutons : la page les
+ * dessine, par `appel`. Les visuels (`etapes`, `comparaison`, `barres`,
+ * `chiffres`, `inci`, `appli`) sont dessinés par `Visuels.tsx` ; le bloc
+ * `appli` porte son propre bouton, d'où le `slug`.
  */
 export function CorpsArticle({
+  slug,
   blocs,
   appel,
 }: {
+  slug: string;
   blocs: readonly Bloc[];
   appel: (emplacement: "haut" | "milieu", texte?: string, bouton?: string) => ReactNode;
 }) {
@@ -35,7 +40,7 @@ export function CorpsArticle({
         <Fragment key={i}>
           {i === places.haut && appel("haut")}
           {i === places.milieu && appel("milieu")}
-          {b.type === "cta" ? appel("milieu", b.texte, b.bouton) : <Rendu bloc={b} id={ids[i]} />}
+          {b.type === "cta" ? appel("milieu", b.texte, b.bouton) : <Rendu bloc={b} id={ids[i]} slug={slug} />}
         </Fragment>
       ))}
     </>
@@ -69,8 +74,20 @@ const PASTILLES = {
   },
 } as const;
 
-function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" }>; id?: string }) {
+function Rendu({ bloc, id, slug }: { bloc: Exclude<Bloc, { type: "cta" }>; id?: string; slug: string }) {
   switch (bloc.type) {
+    case "etapes":
+      return <Etapes bloc={bloc} />;
+    case "comparaison":
+      return <Comparaison bloc={bloc} />;
+    case "barres":
+      return <Barres bloc={bloc} />;
+    case "chiffres":
+      return <Chiffres bloc={bloc} />;
+    case "inci":
+      return <ListeInci bloc={bloc} />;
+    case "appli":
+      return <Appli bloc={bloc} slug={slug} />;
     case "h2":
       return (
         <h2 id={id} className="mt-12 scroll-mt-28 text-balance text-[24px] font-bold leading-tight tracking-tight text-ink sm:text-[26px]">

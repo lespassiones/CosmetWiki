@@ -21,7 +21,7 @@
  * et `?m=<slug>` le média côté Play (ex. /dl?c=insta_bio&m=social). Sans `m` on
  * reste sur `qr_code`, valeur des QR déjà imprimés.
  * `?e=<emplacement>` dit d'où vient le clic dans un article du blog (`haut`,
- * `milieu`, `colonne`, `fin`, `barre`) : il part dans `utm_content` côté Play.
+ * `milieu`, `colonne`, `fin`, `barre`, `appli`) : il part dans `utm_content` côté Play.
  * Les appels des articles mènent à `/dl?c=<slug>&m=blog&e=<emplacement>`.
  * La logique de résolution vit dans `lib/storeLink.ts` (testée).
  */

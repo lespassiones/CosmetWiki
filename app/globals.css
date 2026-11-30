@@ -386,3 +386,64 @@
     background-size: 240px 240px;
   }
 }
+
+
+/* ------------------------------------------------------------------
+   Visuels d'article (components/blog/Visuels.tsx), 30/11/2026.
+   Des animations légères, en CSS seul, sans JavaScript :
+   - les barres poussent, les anneaux se remplissent et les cartes
+     montent quand elles entrent à l'écran, par les animations liées au
+     défilement (`animation-timeline: view()`). Un navigateur qui ne les
+     connaît pas affiche directement l'état final : rien ne reste caché ;
+   - le lecteur de code-barres de la maquette de l'app balaie en boucle,
+     et l'ingrédient vedette d'une liste pulse doucement ;
+   - rien ne bouge pour qui demande moins d'animations.
+   Hors de toute couche Tailwind : ces classes ne sont jamais purgées.
+   ------------------------------------------------------------------ */
+@keyframes cc-barre {
+  from { transform: scaleX(0); }
+}
+@keyframes cc-anneau {
+  from { stroke-dashoffset: 100; }
+}
+@keyframes cc-apparait {
+  from { opacity: 0; transform: translateY(14px); }
+}
+@keyframes cc-scan {
+  from { top: 14%; }
+  to { top: 82%; }
+}
+@keyframes cc-halo {
+  0% { box-shadow: 0 0 0 0 currentColor; }
+  70%, 100% { box-shadow: 0 0 0 7px transparent; }
+}
+
+.cc-barre {
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cc-scan {
+    animation: cc-scan 1.6s ease-in-out infinite alternate;
+  }
+  .cc-halo {
+    animation: cc-halo 2.2s ease-out infinite;
+  }
+  @supports (animation-timeline: view()) {
+    .cc-barre {
+      animation: cc-barre cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 40%;
+    }
+    .cc-anneau {
+      animation: cc-anneau cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 40%;
+    }
+    .cc-apparait {
+      animation: cc-apparait ease-out both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+}

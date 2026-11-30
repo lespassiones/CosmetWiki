@@ -15,7 +15,7 @@
  * | pages | chaque article et chaque page du blog repond 200, y compris les douze adresses d'avant la migration |
  * | referencement | titre (62 caracteres au plus), description, canonique absolue, un seul h1, pas de tiret cadratin visible |
  * | donnees structurees | JSON-LD valide ; `Article` et `BreadcrumbList` ; `FAQPage` avec autant de questions que l'article |
- * | appels | les cinq emplacements, chacun vers `/dl?c=<slug>&m=blog&e=<emplacement>` |
+ * | appels | les cinq emplacements (et `appli` quand l'article pose ce bloc), chacun vers `/dl?c=<slug>&m=blog&e=<emplacement>` |
  * | plan du site, flux | chaque article dans `/sitemap.xml` et dans `/blog/flux.xml` |
  * | /dl | Android vers Google Play (referrer), iPhone vers l'App Store (pt, ct), ordinateur vers le site, jamais en cache |
  * | mesure | PostHog sans cookie sans consentement, evenements `cta_clic` et `section_atteinte` branches |
@@ -155,10 +155,13 @@ for (const a of ARTICLES) {
     verifier(`${chemin} affiche sa FAQ`, html.includes('id="questions-frequentes"'));
   } else verifier(`${chemin} ne declare pas de FAQ qu'il n'affiche pas`, !faq);
 
-  // Les cinq appels, chacun vers `/dl?c=<slug>&m=blog&e=<emplacement>`.
+  // Les appels, chacun vers `/dl?c=<slug>&m=blog&e=<emplacement>` : les cinq
+  // de la page, plus le bouton du bloc `appli` quand l'article en pose un
+  // (il remplace alors l'appel du milieu, `placesDesAppels`).
   const places = placesDesAppels(a.blocs);
   const attendus = ['haut', 'colonne', 'fin', 'barre'];
   if (places.milieu !== null || a.blocs.some((b) => b.type === 'cta')) attendus.push('milieu');
+  if (a.blocs.some((b) => b.type === 'appli')) attendus.push('appli');
   for (const e of attendus) {
     verifier(
       `${chemin} porte l'appel « ${e} »`,

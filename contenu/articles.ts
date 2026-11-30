@@ -204,6 +204,64 @@ export type Image = Credit & {
 export type TonEncadre = "emeraude" | "rose" | "indigo" | "ambre" | "violet";
 
 /**
+ * La couleur d'un ingrédient ou d'une note, celle de l'app : `vert` (sûr),
+ * `jaune` (à surveiller), `orange` (pénalisé), `rouge` (à éviter). Pour un
+ * ingrédient, elle se lit dans la base (`cosme_check.ingredients`), jamais
+ * de mémoire.
+ */
+export type Couleur = "vert" | "jaune" | "orange" | "rouge";
+
+/** Les pictogrammes des étapes : des dessins simples au trait, jamais des photos. */
+export type Picto =
+  | "scan"
+  | "liste"
+  | "loupe"
+  | "flacon"
+  | "goutte"
+  | "soleil"
+  | "lune"
+  | "main"
+  | "coche"
+  | "alerte"
+  | "temps"
+  | "coeur";
+
+/** Une barre du bloc `barres`. */
+export type Barre = { libelle: string; valeur: number; couleur?: Couleur };
+
+/** Un chiffre du bloc `chiffres`. */
+export type Chiffre = {
+  valeur: number;
+  /**
+   * Le haut de l'échelle, facultatif : il dessine un anneau rempli à
+   * `valeur / sur`. `20` en fait une note de produit (« 11,32/20 »), à
+   * déclarer dans `notes` comme toute note.
+   */
+  sur?: number;
+  /** L'unité écrite après le chiffre : « % », « produits ». Avec « % », l'anneau se remplit sur 100. */
+  unite?: string;
+  /** Ce que dit le chiffre, en quelques mots. */
+  libelle: string;
+  couleur?: Couleur;
+};
+
+/** Un ingrédient du bloc `inci`. */
+export type IngredientInci = {
+  /** Le nom tel qu'il est écrit dans la liste (« Lanolin », « BHT »). */
+  nom: string;
+  couleur: Couleur;
+  /** Sa place dans la liste, facultative : « 1 » est le plus concentré. */
+  position?: number;
+  /** Une phrase courte sous le nom, facultative. */
+  note?: string;
+  /** L'ingrédient dont parle l'article : il est mis en valeur. */
+  vedette?: boolean;
+};
+
+/** Une ligne de l'écran dessiné dans le bloc `appli`. */
+export type LigneEcran = { nom: string; couleur: Couleur };
+
+/**
  * Un bloc d'article, dans l'ordre où il s'affiche.
  *
  * | `type` | ce qu'il rend |
@@ -218,6 +276,22 @@ export type TonEncadre = "emeraude" | "rose" | "indigo" | "ambre" | "violet";
  * | `fiche` | la carte d'une substance : nom, nom INCI, niveau de preuve, effet documenté, statut européen |
  * | `image` | une illustration, avec son crédit |
  * | `cta` | l'appel à télécharger du milieu, voir plus bas |
+ *
+ * Les **visuels** (30/11/2026 : des articles courts, très illustrés, qui
+ * expliquent l'idée par le dessin). Ils sont dessinés par
+ * `components/blog/Visuels.tsx`, légers (HTML et CSS, aucune image à
+ * charger), lisibles sans JavaScript, et s'animent doucement à l'entrée à
+ * l'écran sauf pour qui demande moins d'animations. Leurs textes sont courts :
+ * un visuel se lit d'un coup d'œil.
+ *
+ * | `type` | ce qu'il dessine |
+ * |---|---|
+ * | `etapes` | 2 à 5 étapes numérotées avec un pictogramme : un geste, une méthode, un ordre |
+ * | `comparaison` | deux colonnes face à face, rose puis vert : avant / après, mythe / réalité, à éviter / à préférer |
+ * | `barres` | un petit graphique en barres (notes, nombres de produits, pourcentages), source obligatoire |
+ * | `chiffres` | 1 à 3 chiffres clés en grand, en anneau quand il y a une échelle, source obligatoire |
+ * | `inci` | une liste d'ingrédients aux couleurs de l'app, l'ingrédient du sujet mis en valeur, source obligatoire |
+ * | `appli` | « Cosme Check fait ça pour toi » : une maquette de l'écran d'analyse, 2 ou 3 gestes de l'app et un bouton ; il prend la place de l'appel du milieu |
  */
 export type Bloc =
   | { type: "p"; texte: string }
@@ -260,7 +334,81 @@ export type Bloc =
    * sauras en dix secondes quels filtres elle contient »). Un seul par
    * article. Le bouton, lui, est toujours le même.
    */
-  | { type: "cta"; texte?: string; bouton?: string };
+  | { type: "cta"; texte?: string; bouton?: string }
+  | {
+      type: "etapes";
+      /** Un titre court au-dessus du schéma, facultatif (« En magasin, en 3 gestes »). */
+      titre?: string;
+      /** 2 à 5 étapes, dans l'ordre : un titre de quelques mots, une phrase courte au plus. */
+      etapes: readonly { titre: string; texte?: string; picto?: Picto }[];
+    }
+  | {
+      type: "comparaison";
+      titre?: string;
+      /** La colonne de gauche, en rose : ce qu'on évite, le mythe, l'avant. */
+      avant: { titre: string; points: readonly string[] };
+      /** La colonne de droite, en vert : ce qu'on fait, la réalité, l'après. */
+      apres: { titre: string; points: readonly string[] };
+      legende?: string;
+    }
+  | {
+      type: "barres";
+      titre: string;
+      /** 2 à 8 barres, dans l'ordre voulu (en général de la plus haute à la plus basse). */
+      barres: readonly Barre[];
+      /** L'unité écrite après chaque valeur : « % », « produits ». */
+      unite?: string;
+      /**
+       * Le haut de l'échelle, facultatif : la plus grande valeur par défaut.
+       * `20` pour des notes de produits, affichées « 11,32/20 » et à déclarer
+       * dans `notes` ; `100` pour des pourcentages.
+       */
+      sur?: number;
+      /** D'où viennent les chiffres (« Base Cosme Check, relevé du 30/11/2026 », une étude en lien). Obligatoire. */
+      legende: string;
+    }
+  | {
+      type: "chiffres";
+      /** 1 à 3 chiffres, côte à côte. */
+      elements: readonly Chiffre[];
+      /** D'où viennent les chiffres. Obligatoire. */
+      legende: string;
+    }
+  | {
+      type: "inci";
+      /** Le produit dont on montre la liste, facultatif. */
+      produit?: string;
+      /** 2 à 10 ingrédients, dans l'ordre de la liste. */
+      ingredients: readonly IngredientInci[];
+      /** D'où vient la liste et ses couleurs. Obligatoire. */
+      legende: string;
+    }
+  /**
+   * « Cosme Check fait ça pour toi » : ce que l'app fait pour le lecteur sur
+   * le sujet de l'article, avec une maquette de son écran d'analyse et un
+   * bouton vers les magasins (emplacement `appli`). Un par article. Il prend
+   * la place de l'appel du milieu : sans bloc `cta`, la page n'en pose pas
+   * d'autre au milieu.
+   *
+   * Sous le bouton, la page écrit toujours la même ligne, vraie : le
+   * téléchargement, le scan et la note de la composition sont gratuits.
+   */
+  | {
+      type: "appli";
+      /** Ce que l'app fait pour le lecteur, sur ce sujet (« Le BHT, l'app le repère pour toi »). */
+      titre: string;
+      /** 2 ou 3 gestes de l'app, une phrase courte chacun, tirés de ce que le site dit déjà de l'app. */
+      points: readonly string[];
+      /** Le libellé du bouton, « Essayer gratuitement » par défaut. */
+      bouton?: string;
+      /**
+       * L'écran dessiné, facultatif. Sans lui, la maquette montre un scan et
+       * trois lignes génériques (sûr, à surveiller, à éviter). `note` est une
+       * note de la base, déclarée dans `notes` ; les couleurs des lignes
+       * viennent de la base.
+       */
+      ecran?: { produit?: string; note?: number; lignes?: readonly LigneEcran[] };
+    };
 
 /** Une question de la FAQ : la phrase qu'on taperait dans Google, et une réponse directe. */
 export type QuestionArticle = { question: string; reponse: string };

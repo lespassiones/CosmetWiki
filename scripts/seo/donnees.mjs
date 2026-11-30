@@ -443,7 +443,7 @@ async function lirePosthog() {
 
   /*
     La position d'un appel dans un article. `AppelTelecharger` envoie
-    `source = <slug>-<emplacement>` (haut, milieu, colonne, fin, barre) : on
+    `source = <slug>-<emplacement>` (haut, milieu, colonne, fin, barre, appli) : on
     retire le slug de la page pour comparer les positions d'un article a
     l'autre. Un slug contient lui-meme des tirets, d'ou le retrait du slug
     connu plutot qu'un decoupage au dernier tiret, qui ne sert qu'en repli.

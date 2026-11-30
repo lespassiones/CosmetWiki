@@ -11,6 +11,7 @@ import { AppelTelecharger } from "./AppelTelecharger";
 import { BarreTelechargement, SommaireActif, SuiviLecture } from "./ArticleInteractif";
 import { CorpsArticle, Credit } from "./CorpsArticle";
 import { TexteRiche } from "./TexteRiche";
+import { BOUTON_ROSE } from "./Visuels";
 import { VuesArticle } from "./VuesArticle";
 
 /**
@@ -19,7 +20,7 @@ import { VuesArticle } from "./VuesArticle";
  */
 const TEXTES = {
   haut: "Tu veux savoir si un produit est fait pour ta peau ? Scanne-le avec Cosme Check : la réponse tombe en quelques secondes.",
-  hautBouton: "Télécharger Cosme Check",
+  hautBouton: "Essayer gratuitement",
   milieu:
     "Ce que tu viens de lire, Cosme Check le vérifie pour toi sur n'importe quel produit : scanne le code-barres, et l'app te dit, ingrédient par ingrédient, s'il te correspond.",
   milieuBouton: "Scanner mes produits",
@@ -36,10 +37,6 @@ const TEXTES = {
   barreBouton: "Télécharger",
 };
 
-/** Les classes du bouton plein du site, celui du hero et de l'en-tête. */
-const BOUTON_ROSE =
-  "inline-flex items-center justify-center gap-2 rounded-full bg-[#F43F5E] px-5 py-2.5 text-[14px] font-semibold text-white shadow-[0_8px_20px_-8px_rgba(244,63,94,0.55)] transition hover:bg-rose-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-300";
-
 /**
  * Une page d'article, sur le modèle de MemoryPilot et de RevealChat, dans la
  * charte de Cosme Check (bandeau photo, rose, encre).
@@ -51,7 +48,7 @@ const BOUTON_ROSE =
  * « À lire ensuite » passe dessous, et une barre de téléchargement se colle au
  * bas de l'écran.
  *
- * ## Les cinq appels à télécharger
+ * ## Les appels à télécharger
  *
  * Tous mènent à `/dl?c=<slug>&m=blog&e=<emplacement>` (`AppelTelecharger`),
  * et chacun se mesure à part (`cta_clic`, `source: '<slug>-<emplacement>'`) :
@@ -63,6 +60,7 @@ const BOUTON_ROSE =
  * | `colonne` | colonne de droite, toujours visible sur ordinateur | qui lit sur grand écran |
  * | `fin` | le bloc sombre après la FAQ | qui a tout lu |
  * | `barre` | collée en bas, sur téléphone et tablette | entre les deux |
+ * | `appli` | le bouton du bloc « Cosme Check fait ça pour toi », là où l'article le pose ; il remplace alors le `milieu` | qui vient de voir ce que l'app ferait pour lui |
  *
  * Le robot SEO lit ces chiffres chaque matin : un emplacement qui ne convertit
  * jamais est une hypothèse à tester, pas un emplacement sacré.
@@ -205,6 +203,7 @@ export function PageArticle({ article, liste }: { article: Article; liste: reado
                 ceux du texte comptent dans l'entonnoir de lecture. */}
             <div data-corps>
               <CorpsArticle
+                slug={article.slug}
                 blocs={article.blocs}
                 appel={(emplacement, texte, bouton) =>
                   emplacement === "haut" ? (
