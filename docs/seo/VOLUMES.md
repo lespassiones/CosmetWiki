@@ -674,3 +674,22 @@ Planificateur **de nouveau accessible** (`authuser=0` redirige vers `authuser=1`
 | skincare minimaliste | 10 à 100 | 0 % | 0 % | élevée |
 
 Suggestions Google du jour : « caudalie resveratrol lift sérum avis », « … creme cachemire », « … nuit », « … yeux », « resveratrol lift nouvelle gamme », « resveratrol c est quoi », « resveratrol caudalie pour quel âge », « resveratrol be skinceuticals », « resveratrol aroma zone ».
+
+## Mesure du 01/12/2026 (coffrets beauté, sujet du jour)
+
+Zones : France, Belgique, Suisse, Canada, Luxembourg, Monaco, Andorre, Nouvelle-Calédonie, Polynésie française (libellé « Andorre et 8 autres »). La Réunion ne sort que comme « région » de France (déjà comprise dans France) ; les autres départements d'outre-mer, pas essayés, sont dans le même cas. **Toutes les langues** : le bouton de langue est désactivé (« disabled » dans l'arbre d'accessibilité), comme le 29/11 ; aucun repli tenté, rien ne s'ouvre sur un bouton désactivé.
+
+| Requête | Volume | 3 mois | Sur un an | Concurrence | Note |
+|---|---|---|---|---|---|
+| coffret soin visage | 1 k à 10 k | **+900 %** | 0 % | élevée | sujet du jour |
+| coffret beauté | 1 k à 10 k | 0 % | 0 % | élevée | sujet du jour |
+| coffret beauté femme | 1 k à 10 k | 0 % | 0 % | élevée | |
+| coffret parfum femme | 1 k à 10 k | +900 % | +900 % | élevée | parfum : liste peu parlante, une section |
+| coffret cadeau beauté | 100 à 1 k | 0 % | 0 % | élevée | |
+| coffret noël beauté | 100 à 1 k | +900 % | 0 % | élevée | |
+| idée cadeau beauté | 100 à 1 k | 0 % | -90 % | élevée | |
+| cadeau beauté ado | 10 à 100 | 0 % | 0 % | élevée | |
+| ingrédients à éviter cosmétiques | 10 à 100 | 0 % | 0 % | | trop petit seul |
+| produits cosmétiques à éviter | 10 à 100 | 0 % | 0 % | | trop petit seul |
+
+Suggestions Google du jour : « coffret beauté ado fille », « coffret beauté fille 10 ans », « coffret beauté homme », « coffret soin visage enfant », « coffret soin visage homme parapharmacie », « coffret beauté femme enceinte », « coffret beauté femme nuxe », « coffret beauté femme rituals », « coffret beauty of joseon ».

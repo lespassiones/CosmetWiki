@@ -18,7 +18,7 @@ const article: Article = {
   chapo:
     "Pour analyser la composition d'un cosmétique, retourne le produit : la vérité est dans la **liste INCI**, au dos, pas dans les promesses du devant. Cinq étapes suffisent, et ++la plus utile tient en un seul mot à repérer++.",
   publieLe: "2026-10-21",
-  modifieLe: "2026-11-13",
+  modifieLe: "2026-12-01",
   minutes: 8,
   theme: "analyse composition cosmétique",
   motsCles: [
@@ -45,19 +45,29 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "La vraie composition, c'est la liste INCI. INCI veut dire « nomenclature internationale des ingrédients cosmétiques » : c'est la liste officielle, avec les mêmes noms dans tous les pays. Elle commence souvent par « Ingredients : » et elle est obligatoire sur tout cosmétique vendu en Europe ([règlement (CE) 1223/2009, article 19](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)).",
+        "La vraie composition, c'est la liste INCI. INCI veut dire « nomenclature internationale des ingrédients cosmétiques » : la liste officielle, la même dans tous les pays. Elle est obligatoire sur tout cosmétique vendu en Europe ([règlement (CE) 1223/2009, article 19](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)).",
+    },
+    {
+      type: "etapes",
+      titre: "Les 5 étapes en un coup d'œil",
+      etapes: [
+        { titre: "Retourne le produit", texte: "La liste INCI est au dos.", picto: "flacon" },
+        { titre: "Lis les cinq premiers", texte: "Ils font souvent l'essentiel du produit.", picto: "liste" },
+        { titre: "Trouve la ligne du 1 %", texte: "Après elle, tout est en petite dose.", picto: "loupe" },
+        { titre: "Repère parfum et allergènes", texte: "Parfum, Linalool, Limonene.", picto: "alerte" },
+        { titre: "Compare avec la promesse", texte: "L'actif vanté doit être bien placé.", picto: "coche" },
+      ],
     },
     {
       type: "p",
       texte:
-        "Elle est au dos, sur la boîte ou sur une notice quand le tube est trop petit. Les noms sont en latin ou en anglais : *Aqua* pour l'eau, *Butyrospermum Parkii Butter* pour le beurre de karité. Pas de panique, personne ne les connaît tous par cœur.",
+        "Les noms sont en latin ou en anglais : *Aqua* pour l'eau, *Butyrospermum Parkii Butter* pour le beurre de karité.",
     },
     {
       type: "liste",
       style: "alertes",
       items: [
         "Le devant du pot (« à l'aloe vera », « peau sensible », « naturel ») est de la publicité, pas une composition.",
-        "Une photo de produit sur un site peut dater : la formule change parfois sans que l'emballage change beaucoup.",
       ],
     },
 

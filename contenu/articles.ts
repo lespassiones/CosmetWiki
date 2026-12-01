@@ -101,6 +101,7 @@ import bakuchiol from "./articles/bakuchiol";
 import ceraveCremeHydratante from "./articles/cerave-creme-hydratante";
 import ceraveGelMoussant from "./articles/cerave-gel-moussant";
 import cienLidl from "./articles/cien-lidl";
+import coffretBeaute from "./articles/coffret-beaute";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -495,6 +496,7 @@ export const ARTICLES: readonly Article[] = [
   routineFoot,
   deodorantAluminium,
   antiImperfections,
+  coffretBeaute,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,
