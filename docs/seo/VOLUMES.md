@@ -693,3 +693,22 @@ Zones : France, Belgique, Suisse, Canada, Luxembourg, Monaco, Andorre, Nouvelle-
 | produits cosmétiques à éviter | 10 à 100 | 0 % | 0 % | | trop petit seul |
 
 Suggestions Google du jour : « coffret beauté ado fille », « coffret beauté fille 10 ans », « coffret beauté homme », « coffret soin visage enfant », « coffret soin visage homme parapharmacie », « coffret beauté femme enceinte », « coffret beauté femme nuxe », « coffret beauté femme rituals », « coffret beauty of joseon ».
+
+## Mesure du 02/12/2026 (crème pour le change sur le visage, sujet du jour)
+
+Zones : France, Belgique, Suisse, Luxembourg, Monaco, Andorre, Canada, Nouvelle-Calédonie, Polynésie française, Saint-Pierre-et-Miquelon (libellé « Andorre et 9 autres », dix zones, le plafond). **Toutes les langues** : le bouton de langue est désactivé, comme depuis le 29/11. Méthode : carte « Obtenir le volume » cliquée par coordonnées, dix mots tapés (un par ligne), « Commencer » cliqué, puis `window.__inc(nom)` réécrite (champ visible, événement `input`, clic sur « Inclure » de la ligne « pays » ou « territoire ») : neuf sur neuf ; « Enregistrer » cliqué par sa référence (`find`). La France seule donnait les mêmes ordres de grandeur, sauf « sudocrem » (1 k à 10 k en France, 10 k à 100 k sur dix zones : Belgique et Canada).
+
+| Requête | Volume | 3 mois | Sur un an | Concurrence | Note |
+|---|---|---|---|---|---|
+| mitosyl | 10 k à 100 k | 0 % | 0 % | élevée | marque traitée dans l'article du jour |
+| sudocrem | 10 k à 100 k | 0 % | 0 % | élevée | idem |
+| crème au zinc | 1 k à 10 k | 0 % | 0 % | élevée | (France seule : -90 % sur trois mois) |
+| oxyde de zinc | 1 k à 10 k | 0 % | 0 % | élevée | |
+| crème change | 100 à 1 k | 0 % | 0 % | élevée | |
+| bepanthen visage | 100 à 1 k | 0 % | 0 % | élevée | |
+| crème au zinc visage | 10 à 100 | + ∞ | + ∞ | élevée | la tendance démarre |
+| pâte à l'eau visage | 10 à 100 | 0 % | + ∞ | moyenne | |
+| crème de change visage | non vu | | | | buzz de moins de 72 h |
+| crème bébé visage | non vu | | | | |
+
+Suggestions Google du jour : « crème bébé visage adulte », « creme bebe visage froid », « pommade au zinc visage », « crème zinc visage pharmacie », « creme zinc visage bienfaits », « bepanthen visage avis », « bepanthen visage rides », « mitosyl visage », « mitosyl bouton visage » (sujet médical, écarté), « oxyde de zinc crème solaire danger ».

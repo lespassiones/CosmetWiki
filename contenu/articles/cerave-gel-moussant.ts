@@ -18,16 +18,17 @@ import type { Article } from "@/contenu/articles";
 const article: Article = {
   slug: "cerave-gel-moussant",
   titre: "Gel moussant CeraVe : on a lu les 9 nettoyants de la marque, et le mieux noté n'est pas le plus connu",
-  titreSeo: "CeraVe gel moussant : quel nettoyant choisir ?",
+  titreSeo: "Savon CeraVe, gel moussant : lequel choisir ?",
   resume:
-    "9 nettoyants CeraVe lus et notés : gel moussant, crème lavante, anti-imperfections. Une mousse à 16,52 sur 20, et une crème moussante à 60 ingrédients.",
+    "Quel savon CeraVe choisir ? On a lu et noté ses 9 nettoyants : gel moussant, crème lavante, anti-imperfections. Le mieux noté est une mousse à 16,52 sur 20.",
   chapo:
     "Le Gel Moussant CeraVe est un bon nettoyant pour peau normale à grasse : sans parfum, sans sulfate, noté 12,12 sur 20. Mais ce n'est pas le mieux noté de la marque. On a lu les neuf nettoyants vendus en pharmacie, et ++le premier de la liste est une mousse dont presque personne ne parle++.",
   publieLe: "2026-11-08",
-  modifieLe: "2026-11-08",
+  modifieLe: "2026-12-02",
   minutes: 8,
   theme: "cerave gel moussant",
   motsCles: [
+    "savon cerave",
     "cerave gel moussant",
     "cerave nettoyant",
     "cerave nettoyant visage",
