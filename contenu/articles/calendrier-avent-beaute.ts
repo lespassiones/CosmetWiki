@@ -20,7 +20,7 @@ const article: Article = {
   chapo:
     "Un calendrier de l'Avent beauté, ce n'est pas un produit : c'est **jusqu'à 24 compositions différentes**, souvent sans leur liste d'ingrédients sous les yeux. Avant d'ouvrir la première case, quatre réflexes évitent la mauvaise surprise de décembre, et ++le dernier change la façon d'ouvrir les cases++.",
   publieLe: "2026-10-22",
-  modifieLe: "2026-11-09",
+  modifieLe: "2026-12-04",
   minutes: 7,
   theme: "calendrier de l'avent beauté",
   motsCles: [
@@ -28,6 +28,7 @@ const article: Article = {
     "calendrier de l'avent beauté 2026",
     "calendrier de l'avent maquillage",
     "calendrier avent cosmétique",
+    "calendrier de l'avent cosmétique",
     "calendrier de l'avent beauté ado",
     "calendrier de l'avent maquillage enfant",
   ],
@@ -49,16 +50,29 @@ const article: Article = {
         "Un calendrier de l'Avent beauté contient surtout des **miniatures** : des soins, du maquillage, des produits pour le bain, parfois une bougie ou un accessoire. « 24 surprises » ne veut donc pas dire 24 cosmétiques. Une trousse, un bandeau ou un pinceau comptent aussi pour une case.",
     },
     {
+      type: "chiffres",
+      elements: [
+        { valeur: 59, libelle: "calendriers de l'Avent cosmétiques dans notre base" },
+        { valeur: 1, libelle: "seule liste d'ingrédients lue par fiche, pour tout le coffret", couleur: "orange" },
+        { valeur: 73, unite: "%", libelle: "de ces listes contiennent du parfum", couleur: "jaune" },
+      ],
+      legende: "Base Cosme Check, fiches actives dont le nom contient « calendrier de l'Avent », relevé du 2026-12-04.",
+    },
+    {
       type: "p",
       texte:
-        "Les calendriers sont partout depuis début octobre : en parfumerie, en pharmacie, au supermarché, chez Kruidvat en Belgique ou chez Pharmaprix au Québec. Les recherches suivent : ==« calendrier de l'avent beauté » a été multiplié par cent en trois mois== selon le Planificateur de mots clés de Google (relevé du 21/10/2026). Certaines marques disent combien de produits sont en taille normale. Le calendrier *Sephora Favorites* 2026 annonce 24 surprises dont 14 en taille standard ([fiche Manor](https://www.manor.ch/fr/p/10004201375)).",
+        "Une fiche de calendrier ne lit donc qu'une case sur 24. C'est le même piège que pour [les coffrets beauté](/blog/coffret-beaute) : pour savoir ce que tu mets sur ta peau, lis la miniature, pas la boîte.",
+    },
+    {
+      type: "p",
+      texte:
+        "Certaines marques disent combien de produits sont en taille normale. Le calendrier *Sephora Favorites* 2026 annonce 24 surprises dont 14 en taille standard ([fiche Manor](https://www.manor.ch/fr/p/10004201375)).",
     },
     {
       type: "liste",
       style: "coches",
       items: [
-        "Cherche la liste du contenu avant d'acheter : la plupart des marques la dévoilent, et les sites de bons plans la recopient.",
-        "Compte les vrais soins, le maquillage et les accessoires. C'est souvent très différent de ce que la boîte laisse croire.",
+        "Compte les vrais soins : souvent bien moins que ce que la boîte laisse croire.",
         "Regarde les contenances en ml. Un sérum de 5 ml dure environ deux semaines, une crème de 15 ml un peu plus.",
       ],
     },
