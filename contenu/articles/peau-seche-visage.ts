@@ -20,12 +20,14 @@ const article: Article = {
   chapo:
     "Une peau de visage qui tire en hiver manque surtout de gras pour retenir son eau : le froid dehors et le chauffage dedans fragilisent sa couche protectrice. Le bon réflexe tient en deux gestes, une crème qui attire et garde l'eau, et le soir une fine couche de vaseline sur les zones qui tirent. Mais en rayon, ++trois produits « peau sèche » sur quatre contiennent du parfum++.",
   publieLe: "2026-10-26",
-  modifieLe: "2026-11-16",
+  modifieLe: "2026-12-05",
   minutes: 9,
   theme: "peau sèche visage",
   motsCles: [
     "peau sèche visage",
     "peau sèche hiver",
+    "peau qui tiraille",
+    "peau qui tiraille visage",
     "crème peau sèche visage",
     "peau déshydratée",
     "peau sèche ou déshydratée",
@@ -43,7 +45,7 @@ const article: Article = {
     source: "https://commons.wikimedia.org/wiki/File:Ice_Crystals_on_Window_Pane.jpg",
   },
   blocs: [
-    { type: "h2", texte: "Pourquoi ta peau tire-t-elle plus en hiver ?" },
+    { type: "h2", texte: "Pourquoi ta peau tiraille-t-elle en hiver ?" },
     {
       type: "p",
       texte:
@@ -55,13 +57,24 @@ const article: Article = {
         "Une revue de dermatologues européens l'a résumé en 2016. ==Le froid et l'air sec affaiblissent la barrière de la peau== et la rendent plus réactive aux produits irritants ([Engebretsen et al., *Journal of the European Academy of Dermatology and Venereology*, 2016](https://doi.org/10.1111/jdv.13301)).",
     },
     {
-      type: "liste",
-      style: "alertes",
-      items: [
-        "Les douches longues et très chaudes dissolvent le gras de la peau.",
-        "Les nettoyants qui moussent fort, ou un savon de toilette sur le visage, font pareil.",
-        "Les gommages répétés abîment encore plus la barrière : une fois par semaine au plus, en douceur (voir comment [exfolier son visage](/blog/exfolier-visage)).",
-      ],
+      type: "comparaison",
+      titre: "Les gestes qui font tirailler, et leurs remplaçants",
+      avant: {
+        titre: "Ce qui fait tirailler",
+        points: [
+          "Une douche longue et très chaude, qui dissout le gras de la peau.",
+          "Un nettoyant qui mousse fort, ou un savon de toilette sur le visage.",
+          "Des gommages plusieurs fois par semaine.",
+        ],
+      },
+      apres: {
+        titre: "Ce qui aide",
+        points: [
+          "Une douche tiède et courte.",
+          "Un nettoyant doux, qui mousse peu.",
+          "Un gommage doux par semaine au plus ([comment exfolier son visage](/blog/exfolier-visage)).",
+        ],
+      },
     },
 
     { type: "h2", texte: "Peau sèche ou peau déshydratée : quelle différence ?" },
@@ -109,7 +122,16 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Ce duo est rare. Sur les ==178 crèmes visage « peau sèche »== de notre base (relevé du 16/11/2026), 166 ont de la glycérine, mais 59 seulement l'associent à un occlusif. Et ++11 seulement cochent le duo sans parfum++. Au rayon, cherche **Glycerin** en haut de la liste, **Petrolatum** ou **Paraffinum Liquidum** plus bas, et pas de **Parfum**.",
+        "Ce duo est rare : sur 178 crèmes visage « peau sèche », 59 seulement associent la glycérine à un occlusif, et ++11 sans parfum++ (relevé du 16/11/2026). Au rayon, cherche **Glycerin** en haut de la liste, **Petrolatum** ou **Paraffinum Liquidum** plus bas, et pas de **Parfum**.",
+    },
+    {
+      type: "chiffres",
+      elements: [
+        { valeur: 178, libelle: "crèmes visage « peau sèche » dans notre base" },
+        { valeur: 166, libelle: "contiennent de la glycérine, l'humectant de base" },
+        { valeur: 80, unite: "%", libelle: "contiennent aussi du parfum", couleur: "orange" },
+      ],
+      legende: "Base Cosme Check, crèmes visage actives dont le nom dit « peau sèche » ou « peaux sèches », relevé du 2026-12-05.",
     },
 
     { type: "h2", texte: "Le slugging, ça marche vraiment ?" },
@@ -144,7 +166,7 @@ const article: Article = {
       items: [
         "Peau grasse ou à boutons : passe ton tour, ou limite-toi aux ailes du nez et aux lèvres. La vaseline n'est pas [comédogène](/blog/comedogene) (elle ne bouche pas les pores sur les échelles classiques), mais un film épais sur tout le visage reste lourd.",
         "Le soir où tu mets un rétinol ou un acide exfoliant, ne slugue pas par-dessus : par prudence, un film occlusif peut faire piquer davantage un actif fort.",
-        "Une couche fine suffit, deux ou trois soirs par semaine, sur une taie d'oreiller que tu ne crains pas de tacher.",
+        "Une couche fine suffit, deux ou trois soirs par semaine.",
       ],
     },
 
@@ -170,7 +192,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "La bonne nouvelle : presque tous ont de la glycérine. La mauvaise : ==trois sur quatre sont parfumés==, alors qu'une barrière abîmée laisse passer plus facilement ce qui irrite. Pour les seuls soins visage (167 produits), c'est encore 62,9 %. Et les céramides, star des publicités, ne sont que dans un produit sur vingt-quatre.",
+        "Presque tous ont de la glycérine, mais ==trois sur quatre sont parfumés==, alors qu'une barrière abîmée laisse passer plus facilement ce qui irrite. Et les céramides, star des publicités, ne sont que dans un produit sur vingt-quatre.",
     },
     {
       type: "cta",
@@ -199,7 +221,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Les deux pots de vaseline se ressemblent, mais pas leurs listes. Le second ajoute du BHT, un antioxydant qui sert à conserver le produit, classé rouge dans Cosme Check : c'est lui qui fait chuter la note. C'est tout l'intérêt de [lire la composition](/blog/analyse-composition-cosmetique) plutôt que la marque. Et si tu as déjà une [crème Nivea](/blog/creme-nivea-composition) dans un placard, elle est riche en huile minérale : moins occlusive que la vaseline, mais elle peut dépanner.",
+        "Le second pot de vaseline ajoute du BHT, un antioxydant qui sert à conserver le produit, classé rouge dans Cosme Check : c'est lui qui fait chuter la note. C'est tout l'intérêt de [lire la composition](/blog/analyse-composition-cosmetique) plutôt que la marque.",
     },
 
     { type: "h2", texte: "Quelle routine pour une peau sèche en hiver ?" },

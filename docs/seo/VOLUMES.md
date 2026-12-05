@@ -712,3 +712,22 @@ Zones : France, Belgique, Suisse, Luxembourg, Monaco, Andorre, Canada, Nouvelle-
 | crème bébé visage | non vu | | | | |
 
 Suggestions Google du jour : « crème bébé visage adulte », « creme bebe visage froid », « pommade au zinc visage », « crème zinc visage pharmacie », « creme zinc visage bienfaits », « bepanthen visage avis », « bepanthen visage rides », « mitosyl visage », « mitosyl bouton visage » (sujet médical, écarté), « oxyde de zinc crème solaire danger ».
+
+## 2026-12-05 : buzz du jour (BYOMA, Dr.G, Yuka, hiver)
+
+Zone : **France seule** ; langue : **toutes les langues** (réglage par défaut de la page de résultats, non modifié ce jour faute de temps : à remesurer sur les dix zones en French si un de ces mots devient un sujet).
+
+| Requête | Volume | Variation 3 mois | Variation sur un an | Concurrence | Note |
+|---|---|---|---|---|---|
+| byoma | 10 k à 100 k | 0 % | 0 % | élevée | **sujet du jour** (`masque-byoma`) |
+| masque byoma | 1 k à 10 k | 0 % | **+9 900 %** | élevée | sujet du jour |
+| dr g | 10 k à 100 k | 0 % | 0 % | faible | ambigu (« dr g » sert à autre chose) ; marque coréenne de L'Oréal annoncée en France |
+| dr g creme | 10 à 100 | 0 % | 0 % | élevée | |
+| les petits prodiges | 1 k à 10 k | 0 % | 0 % | élevée | crème au kale « notée 100 sur Yuka » (Paris Select Book) ; absente de la base |
+| guerlain rouge g | 1 k à 10 k | +900 % | 0 % | élevée | étuis de rouge à lèvres viraux (WWD) |
+| peau qui tiraille | 100 à 1 k | 0 % | 0 % | élevée | section de `peau-seche-visage` (retouche du jour) |
+| creme corps peau seche | 100 à 1 k | -90 % | -90 % | élevée | |
+| avis yuka cosmetique | 10 à 100 | 0 % | 0 % | faible | une ligne de FAQ, pas un article |
+| acide hyaluronique a boire | 10 à 100 | 0 % | 0 % | élevée | complément alimentaire : hors sujet |
+
+Suggestions Google du jour : « byoma sephora », « byoma collagen mask », « byoma avis enfant », « byoma avis composition », « byoma avis yuka », « byoma avis dermatologue », « masque byoma collagene combien de fois par semaine », « masque byoma utilisation », « byoma masque peel off » ; « masque collagene peel off » renvoie vers Medicube et Biodance.

@@ -104,6 +104,7 @@ import cienLidl from "./articles/cien-lidl";
 import coffretBeaute from "./articles/coffret-beaute";
 import cremeDeChangeVisage from "./articles/creme-de-change-visage";
 import squalane from "./articles/squalane";
+import masqueByoma from "./articles/masque-byoma";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -501,6 +502,7 @@ export const ARTICLES: readonly Article[] = [
   coffretBeaute,
   cremeDeChangeVisage,
   squalane,
+  masqueByoma,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,

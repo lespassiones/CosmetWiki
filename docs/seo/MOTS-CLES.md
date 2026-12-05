@@ -70,6 +70,10 @@ Rappel des garde-fous : seulement ce que la personne a dit ou montré elle-même
 | Le massage du visage « +9 000 % » (Biba, 21/11/2026) | massage visage, kobido, gua sha | à mesurer ; Biba ne nomme pas la source du chiffre : vérifier avant d'écrire |
 | Nivea Q10 corps et anti-cellulite (suite de `nivea-q10`) | nivea q10 corps, nivea q10 cellulite | à mesurer ; 126 fiches corps, médiane 11,79 |
 | ~~La Volufiline, « l'ingrédient qui remplace les injections » ?~~ → `volufiline`, 2026-11-19 (classée buzz : ingrédient TikTok, liste The Ordinary lue, 210 fiches) | volufiline | 10 k à 100 k (22/10/2026), famille ingrédients ; jamais de promesse de volume, comparer à ce que disent les études |
+| ~~Le masque collagène BYOMA, le chouchou de TikTok~~ → `masque-byoma`, 2026-12-05 (8,27 ; alcool polyvinylique en 4e place ; 39 masques collagène à peler, 8,39 contre 15,98) | masque byoma, byoma, byoma avis composition | 10 k à 100 k (byoma), 1 k à 10 k (masque, +9 900 % sur un an), France |
+| Dr.G, la marque coréenne de L'Oréal, arrive en France (Paris Select Book, décembre 2026) | dr g, dr g red blemish | « dr g » 10 k à 100 k mais ambigu ; leçon K-beauty : préférer l'ingrédient ; vérifier la base |
+| Les Petits Prodiges, crème au kale « notée 100 sur Yuka » | les petits prodiges | 1 k à 10 k (France, 05/12) ; marque absente de la base au 05/12 |
+| Les étuis Rouge G de Guerlain, viraux à Noël (WWD) | guerlain rouge g | 1 k à 10 k, +900 % sur trois mois |
 | Les routines des joueurs du Mondial 2026 (suite de l'article foot) | skincare footballeur | seulement ce que les joueurs ont montré ; à mesurer |
 
 ## 2. Ingrédients et compositions décryptés (3 sur 10)
