@@ -731,3 +731,21 @@ Zone : **France seule** ; langue : **toutes les langues** (réglage par défaut 
 | acide hyaluronique a boire | 10 à 100 | 0 % | 0 % | élevée | complément alimentaire : hors sujet |
 
 Suggestions Google du jour : « byoma sephora », « byoma collagen mask », « byoma avis enfant », « byoma avis composition », « byoma avis yuka », « byoma avis dermatologue », « masque byoma collagene combien de fois par semaine », « masque byoma utilisation », « byoma masque peel off » ; « masque collagene peel off » renvoie vers Medicube et Biodance.
+
+## 2026-12-06 : « Trouver de nouveaux mots clés » du dimanche (famille ingrédients)
+
+Zone : **France seule** ; langue : **French** (réglages par défaut de l'écran de saisie, lus sous le champ). Neuf mots de départ : panthénol, allantoïne, liste inci, cosmétique bio, parabène, céramides, beurre de karité, huile de ricin, vitamine e crème. Tableau lu par `javascript_exec` (100 lignes, défilement accumulé).
+
+| Requête | Volume | Variation 3 mois | Variation sur un an | Concurrence | Note |
+|---|---|---|---|---|---|
+| huile de ricin | 10 k à 100 k | 0 % | 0 % | élevée | **sujet du jour** (`huile-de-ricin`) |
+| beurre de karité | 10 k à 100 k | 0 % | 0 % | élevée | prochain ingrédient candidat |
+| huile de ricin cils, huile de ricin pour les cils, huile de ricin cheveux, huile de ricin bienfaits (moyenne), huile de ricin pharmacie, huile de ricin bio, huile de ricin ongles, huile de castor, huile de carapate | 1 k à 10 k | 0 % | 0 % (cheveux : -90 %) | élevée | traîne du sujet du jour |
+| beurre de karité visage, beurre de karité pour le visage, beurre de karité cheveu, karité | 1 k à 10 k | 0 % | 0 % | élevée | |
+| panthénol | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 22/11 |
+| allantoïne, allantoine | 1 k à 10 k | 0 % | 0 % | faible | confirme le 22/11 |
+| cosmétique bio, cosmetique naturel, maquillage bio | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 19/10 |
+| céramide | 1 k à 10 k | 0 % | 0 % | élevée | au singulier ; « céramides » 100 à 1 k (29/10) |
+| avril cosmétique, endro cosmétique | 10 k à 100 k | 0 % | 0 % | moyenne à élevée | marques bio françaises ; « avril » absente de la première lecture de la base, à vérifier |
+
+Suggestions Google du jour : « huile de ricin cils », « cils et sourcils », « cils avis », « cils pharmacie », « cils avant après », « cils combien de temps », « cils comment appliquer », « cils résultat au bout de combien de temps », « cils combien de fois par semaine », « danger peau », « danger pour les cheveux », « c'est bon pour le visage », « est ce que ça marche », « est ce que l huile de ricin est toxique ».

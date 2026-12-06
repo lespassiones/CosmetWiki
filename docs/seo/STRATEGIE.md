@@ -62,6 +62,20 @@ Mesuré sur 28 jours au 31/10 : **33 clics Google pour tout le site, dont 4 vers
 
 Ce que ça change : Google est **plus lent** que prévu sur le blog (les pages sont vues, pas cliquées), l'app **plus forte** que prévu sans lui. Les fourchettes Google descendent ; celles des installations montent sur les « autres sources » ; la part du blog reste une hypothèse tant qu'aucun appel n'est cliqué. Les tableaux ci-dessous sont les fourchettes recalées ; celles du 19/10 sont gardées entre parenthèses pour mesurer l'écart.
 
+### Recalage du 06/12/2026 (premier dimanche de décembre, sept semaines après le départ)
+
+Mesuré sur 28 jours au 05/12 : **62 clics Google pour tout le site, dont 38 vers le blog** (contre 4 au 31/10), 8 234 affichages (1 417). Le blog a dépassé la médiane d'un mois (15) et s'approche de la haute (40) : les grandes marques notées (`revitalift` 5 clics, `volufiline` 5, `creme-nivea-composition` 4, `cerave-creme-hydratante` 4, `cien-lidl` 3) prennent leurs premiers clics, mais le taux de clic reste bas (0,5 % sur le blog) et aucune page ne passe sous la position 5 sur une requête à gros volume. **240 installations** (PostHog, iOS et Android), dans la fourchette haute ; **3 clics d'appel** seulement, dont 2 vers un magasin : la part du blog dans les installations reste invisible. 0 nouvel abonnement sur la période, 3 premium actifs.
+
+Ce que ça change : la pente Google est meilleure que le recalage du 01/11 (×9 en un mois), mais elle part de très bas ; la médiane à trois mois monte, celles à six et douze mois restent sous les fourchettes du 19/10 tant que le clic ne suit pas les affichages. Les installations venues du blog descendent : tant que les appels ne sont pas cliqués, aucune ne se démontre.
+
+| Horizon (depuis le 19/10) | Clics Google vers le blog (basse · médiane · haute) | Installations par mois, total (basse · médiane · haute) | dont venues du blog (médiane) |
+|---|---|---|---|
+| 3 mois (janvier 2027) | 80 · 200 · 500 (80 · 400 · 1 500) | 180 · 230 · 320 (160 · 205 · 320) | 3 (5) |
+| 6 mois (avril 2027) | 300 · 1 200 · 4 000 (500 · 2 500 · 9 000) | 200 · 270 · 450 (180 · 250 · 500) | 15 (30) |
+| 12 mois (octobre 2027) | 1 500 · 6 000 · 20 000 (3 000 · 12 000 · 40 000) | 240 · 350 · 800 (240 · 370 · 900) | 80 (120) |
+
+Entre parenthèses : les fourchettes du 01/11. Les tableaux ci-dessous restent ceux du 01/11, pour mesurer l'écart.
+
 ### Google (clics par mois vers le blog)
 
 | Horizon | Basse | Médiane | Haute |

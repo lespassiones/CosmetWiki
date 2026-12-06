@@ -18,9 +18,9 @@ const article: Article = {
   resume:
     "Routine skincare : l'ordre des soins matin et soir, les actifs à ne pas empiler, et ce que deux études de 2026 disent des routines virales.",
   chapo:
-    "L'ordre d'une routine skincare tient en trois gestes : nettoyer, mettre le soin qui agit, puis hydrater, avec la crème solaire en dernier le matin. Le reste, c'est souvent de l'empilement. En 2026, des dermatologues ont suivi 94 personnes dont la peau avait mal réagi à des produits vus sur les réseaux : ++près de deux sur trois mettaient plus de trois actifs à la fois++.",
+    "L'ordre d'une routine skincare tient en trois gestes : nettoyer, mettre le soin qui agit, puis hydrater, avec la crème solaire en dernier le matin. En 2026, des dermatologues ont suivi 94 personnes dont la peau avait mal réagi à des produits vus sur les réseaux : ++près de deux sur trois mettaient plus de trois actifs à la fois++.",
   publieLe: "2026-10-27",
-  modifieLe: "2026-11-29",
+  modifieLe: "2026-12-06",
   minutes: 9,
   theme: "routine skincare",
   motsCles: [
@@ -52,18 +52,17 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Pour le reste, une règle pratique suffit : ==du plus liquide au plus épais==. Un sérum fluide s'étale mal sur une crème riche ou sur une huile. Le soin le plus léger passe donc en premier, le plus gras en dernier.",
+        "Pour le reste, une règle pratique suffit : ==du plus liquide au plus épais==. Le soin le plus léger passe donc en premier, le plus gras en dernier. Le contour des yeux se place après le sérum et avant la crème.",
     },
     {
-      type: "tableau",
-      entetes: ["Étape", "Le matin", "Le soir"],
-      lignes: [
-        ["1. Nettoyer.", "De l'eau ou un nettoyant doux.", "Démaquiller si besoin, puis un nettoyant doux."],
-        ["2. Le soin qui agit.", "Un sérum si tu en as un, par exemple vitamine C ou niacinamide (la vitamine B3).", "Un seul actif fort : rétinol **ou** acide exfoliant."],
-        ["3. Hydrater.", "Ta crème hydratante.", "Ta crème, plus riche si ta peau tire."],
-        ["4. Protéger ou sceller.", "La crème solaire, toujours en dernier.", "Une huile ou un baume, seulement si ta peau en a besoin."],
+      type: "etapes",
+      titre: "Ta routine skincare en 4 gestes",
+      etapes: [
+        { titre: "Nettoyer", texte: "De l'eau le matin, un nettoyant doux le soir après démaquillage.", picto: "goutte" },
+        { titre: "Le soin qui agit", texte: "Un sérum le matin ; le soir, un seul actif fort : rétinol ou acide.", picto: "flacon" },
+        { titre: "Hydrater", texte: "Ta crème, plus riche le soir si ta peau tire.", picto: "main" },
+        { titre: "Protéger", texte: "Le matin, la crème solaire toujours en dernier.", picto: "soleil" },
       ],
-      legende: "Le contour des yeux se place après le sérum et avant la crème.",
     },
 
     { type: "h2", texte: "Crème solaire avant ou après la crème hydratante ?" },
@@ -87,12 +86,21 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "En octobre 2026, au congrès de l'Académie européenne de dermatologie (EADV), deux études ont enfoncé le clou ([EMJ, 1er octobre 2026](https://www.emjreviews.com/dermatology/news/korean-skincare-tiktok-videos-contain-misleading-claims-eadv-2026/)). Dans 38 vidéos virales sur les soins coréens et la « glass skin », la peau de verre, presque toutes contenaient une promesse trompeuse. Deux seulement parlaient de protection solaire. Aucune ne conseillait de voir un dermatologue.",
+        "En octobre 2026, au congrès de l'Académie européenne de dermatologie (EADV), deux études ont enfoncé le clou ([EMJ, 1er octobre 2026](https://www.emjreviews.com/dermatology/news/korean-skincare-tiktok-videos-contain-misleading-claims-eadv-2026/)). Dans 38 vidéos virales sur les soins coréens et la « glass skin », la peau de verre, presque toutes contenaient une promesse trompeuse. Deux seulement parlaient de protection solaire.",
     },
     {
       type: "p",
       texte:
-        "La seconde étude a suivi 94 personnes dont la peau avait mal réagi à des produits vus sur les réseaux. 63 % utilisaient plus de trois actifs à la fois. Les coupables les plus fréquents étaient les acides exfoliants (34 % des cas) et les rétinoïdes vendus sans ordonnance (27 %). On a relevé une irritation de contact chez 42 % d'entre elles, des boutons apparus ou aggravés chez 28 %, et de légères brûlures chimiques chez 7 %.",
+        "La seconde étude a suivi 94 personnes dont la peau avait mal réagi à des produits vus sur les réseaux. Les coupables les plus fréquents étaient les acides exfoliants (34 % des cas) et les rétinoïdes vendus sans ordonnance (27 %).",
+    },
+    {
+      type: "chiffres",
+      elements: [
+        { valeur: 26, unite: "%", libelle: "des routines TikTok du matin ont une crème solaire" },
+        { valeur: 63, unite: "%", libelle: "des peaux qui ont réagi cumulaient plus de trois actifs" },
+        { valeur: 42, unite: "%", libelle: "ont eu une irritation de contact" },
+      ],
+      legende: "Hales et al., Pediatrics, 2025 (100 vidéos) ; étude présentée à l'EADV, octobre 2026 (94 personnes).",
     },
     {
       type: "p",
