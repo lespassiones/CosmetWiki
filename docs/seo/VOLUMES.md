@@ -749,3 +749,20 @@ Zone : **France seule** ; langue : **French** (réglages par défaut de l'écran
 | avril cosmétique, endro cosmétique | 10 k à 100 k | 0 % | 0 % | moyenne à élevée | marques bio françaises ; « avril » absente de la première lecture de la base, à vérifier |
 
 Suggestions Google du jour : « huile de ricin cils », « cils et sourcils », « cils avis », « cils pharmacie », « cils avant après », « cils combien de temps », « cils comment appliquer », « cils résultat au bout de combien de temps », « cils combien de fois par semaine », « danger peau », « danger pour les cheveux », « c'est bon pour le visage », « est ce que ça marche », « est ce que l huile de ricin est toxique ».
+
+## 2026-12-07 : routine visage homme (sujet du jour)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, non modifiés ce jour faute de temps ; à remesurer sur toutes les zones en French si le sujet est repris).
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| crème visage homme | 1 k à 10 k | 0 % | 0 % | élevée | **sujet du jour** (`soin-visage-homme`) |
+| soin visage homme | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 06/11 |
+| l'oréal men expert | 1 k à 10 k | 0 % | 0 % | élevée | gamme notée dans l'article |
+| nivea men | 1 k à 10 k | 0 % | 0 % | élevée | gamme notée dans l'article |
+| routine visage homme | 100 à 1 k | **+900 %** | 0 % | élevée | |
+| hydra energetic | 100 à 1 k | 0 % | 0 % | élevée | |
+| crème solaire ski | 100 à 1 k | **+900 %** | 0 % | élevée | piste de saison (janvier, février) |
+| routine peau sensible | 100 à 1 k | 0 % | 0 % | élevée | piste routine suivante |
+
+Suggestions Google du jour : « routine visage homme 30 ans / 40 ans / 50 ans / débutant / noir / horace » ; « soin visage homme pharmacie / coffret / sephora / yves rocher » ; « crème visage homme peau sèche / peau grasse / anti âge / nuxe / biotherm / l'oréal / clarins / rituals ».

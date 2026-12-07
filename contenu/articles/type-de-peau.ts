@@ -21,7 +21,7 @@ const article: Article = {
   chapo:
     "Pour connaître ton type de peau, lave ton visage, n'applique rien et attends deux heures. Presse ensuite un mouchoir sur ton front, ton nez et tes joues : là où il marque du gras, ta peau en produit beaucoup. Simple, et pourtant ++la plupart des gens sous-estiment leur peau grasse++, selon une étude qui a mesuré le gras de leur visage.",
   publieLe: "2026-11-07",
-  modifieLe: "2026-11-28",
+  modifieLe: "2026-12-07",
   minutes: 9,
   theme: "type de peau",
   motsCles: [
@@ -74,14 +74,13 @@ const article: Article = {
         "Le test du mouchoir se fait chez toi, sans matériel, en deux heures. Le but est de voir ta peau telle qu'elle est, sans crème qui fausse le résultat.",
     },
     {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "**Lave ton visage** avec un nettoyant doux, rince à l'eau tiède et sèche en tapotant.",
-        "**N'applique rien** : ni crème, ni sérum, ni maquillage.",
-        "**Attends deux heures**, sans toucher ton visage.",
-        "**Presse un mouchoir en papier** (ou un papier matifiant) sur ton front, ton nez, ton menton, puis sur chaque joue.",
-        "**Regarde le papier à la lumière** : une tache grasse et transparente veut dire beaucoup de sébum à cet endroit.",
+      type: "etapes",
+      titre: "Le test du mouchoir en 4 gestes",
+      etapes: [
+        { titre: "Lave ton visage", texte: "Un nettoyant doux, de l'eau tiède, puis sèche en tapotant.", picto: "goutte" },
+        { titre: "N'applique rien", texte: "Ni crème, ni sérum, ni maquillage.", picto: "alerte" },
+        { titre: "Attends deux heures", texte: "Sans toucher ton visage.", picto: "temps" },
+        { titre: "Presse un mouchoir", texte: "Front, nez, menton, puis chaque joue : une tache grasse veut dire beaucoup de sébum.", picto: "main" },
       ],
     },
     {
