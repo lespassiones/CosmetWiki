@@ -9,6 +9,7 @@ import {
   MAX_PRODUCTS_PER_BATCH,
   MAX_PRODUCTS_PER_REQUEST,
   countInciIngredients,
+  isValidGtin,
   normalizeEan,
   validateBrandContact,
   validateBrandSubmission,
@@ -122,7 +123,7 @@ export function BrandWizard() {
       const d = JSON.parse(localStorage.getItem(DRAFT_KEY) ?? "null") as { contact?: Contact; products?: Product[] } | null;
       if (d?.contact) setContact(d.contact);
       if (d?.products?.length) {
-        setProducts(d.products.map((p) => ({ ...p, photoFront: undefined, photoInci: undefined })));
+        setProducts(d.products.map((p) => ({ ...p, noEan: false, photoFront: undefined, photoInci: undefined })));
         if (d.contact && validateBrandContact(d.contact).ok) setStep("products");
       }
     } catch {
@@ -184,8 +185,8 @@ export function BrandWizard() {
   function saveProduct(p: Product) {
     const r = validateProduct(p, contact);
     if (!r.ok) return setError({ field: r.field, message: r.error });
-    const ean = p.noEan ? "" : normalizeEan(p.ean);
-    if (ean && products.some((o) => o.id !== p.id && !o.noEan && normalizeEan(o.ean) === ean)) {
+    const ean = normalizeEan(p.ean);
+    if (ean && products.some((o) => o.id !== p.id && normalizeEan(o.ean) === ean)) {
       return setError({ field: "ean", message: "Ce code-barres est déjà dans votre liste." });
     }
     setProducts((list) => {
@@ -328,7 +329,7 @@ export function BrandWizard() {
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-[15px] font-semibold text-ink">{p.productName}</p>
                     <p className="truncate text-[13px] text-ink-subtle">
-                      {[p.noEan ? "Sans code-barres" : p.ean, p.volume, p.productType === "Autre" ? p.productTypeOther : p.productType]
+                      {[p.ean, p.volume, p.productType === "Autre" ? p.productTypeOther : p.productType]
                         .filter(Boolean)
                         .join(" · ")}
                     </p>
@@ -462,6 +463,8 @@ function ProductEditor({
   }, [error]);
 
   const inciCount = countInciIngredients(p.inci);
+  // Code-barres obligatoire : sans code valide, « Enregistrer » reste grisé.
+  const eanOk = isValidGtin(normalizeEan(p.ean));
 
   // Portail sur <body> : la page est un contexte d'empilement isolé (classe
   // `isolate`), sans portail le pied de page passerait par-dessus la fenêtre.
@@ -483,13 +486,14 @@ function ProductEditor({
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <TextField label="Code-barres (EAN)" required={!p.noEan} name="ean" value={p.ean} disabled={p.noEan}
+              <TextField label="Code-barres (EAN)" required name="ean" value={p.ean}
                 inputMode="numeric" maxLength={20} placeholder="3760..." error={error} onChange={(v) => set("ean", v)}
                 autoFocus={isNew && !!initial.productName} />
-              <label className="mt-2 inline-flex cursor-pointer items-center gap-2 text-[13px] text-ink-muted">
-                <input type="checkbox" checked={p.noEan} onChange={(e) => set("noEan", e.target.checked)} className="h-4 w-4 accent-[#F43F5E]" />
-                Sans code-barres
-              </label>
+              <p className={`mt-2 text-[13px] ${p.ean.trim() && !eanOk ? "text-[#E11D48]" : "text-ink-muted"}`}>
+                {p.ean.trim() && !eanOk
+                  ? "Code incomplet ou mal recopié (8, 12, 13 ou 14 chiffres)."
+                  : "Obligatoire : les chiffres sous les barres, sur l'emballage."}
+              </p>
             </div>
             <TextField label="Contenance" required name="volume" value={p.volume} maxLength={LIMITS.volume} placeholder="50 ml"
               error={error} onChange={(v) => set("volume", v)} />
@@ -578,7 +582,13 @@ function ProductEditor({
           <button type="button" onClick={onCancel} className="flex-1 rounded-full py-3 text-[15px] font-semibold text-ink ring-1 ring-black/[0.1] hover:bg-black/[0.03]">
             Annuler
           </button>
-          <button type="button" onClick={() => onSave(p)} className="flex-[2] rounded-full bg-[#F43F5E] py-3 text-[15px] font-semibold text-white transition hover:bg-[#E11D48]">
+          <button
+            type="button"
+            onClick={() => onSave(p)}
+            disabled={!eanOk}
+            title={eanOk ? undefined : "Indiquez d'abord un code-barres valide"}
+            className="flex-[2] rounded-full bg-[#F43F5E] py-3 text-[15px] font-semibold text-white transition hover:bg-[#E11D48] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-[#F43F5E]"
+          >
             Enregistrer le produit
           </button>
         </div>

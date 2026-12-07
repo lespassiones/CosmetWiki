@@ -48,9 +48,10 @@ describe("validateBrandSubmission", () => {
     expect(r.data.productUrl).toBeNull();
   });
 
-  it("produit sans code-barres : ean null", () => {
+  it("code-barres obligatoire, même avec l'ancienne case « sans code-barres »", () => {
     const r = validateBrandSubmission({ ...VALID, ean: "", noEan: "on" });
-    expect(r.ok && r.data.ean).toBeNull();
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.field).toBe("ean");
   });
 
   it("signale le bon champ en cas d'erreur", () => {

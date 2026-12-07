@@ -224,14 +224,12 @@ export function validateBrandSubmission(input: BrandSubmissionInput): Validation
   if (!productName) return fail("productName", "Indiquez le nom du produit.");
   if (productName.length > LIMITS.productName) return fail("productName", "Nom du produit trop long.");
 
-  const noEan = truthy(input.noEan);
-  let ean: string | null = null;
-  if (!noEan) {
-    ean = normalizeEan(str(input.ean));
-    if (!ean) return fail("ean", "Indiquez le code-barres, ou cochez « Sans code-barres ».");
-    if (!isValidGtin(ean)) {
-      return fail("ean", "Ce code-barres semble incomplet ou mal recopié.");
-    }
+  // Code-barres obligatoire depuis le 7 déc 2026 : c'est la clé du produit dans
+  // l'app (un scan doit retrouver la fiche). `noEan` est ignoré.
+  const ean = normalizeEan(str(input.ean));
+  if (!ean) return fail("ean", "Indiquez le code-barres (EAN) imprimé sur l'emballage.");
+  if (!isValidGtin(ean)) {
+    return fail("ean", "Ce code-barres semble incomplet ou mal recopié.");
   }
 
   const volume = str(input.volume);
