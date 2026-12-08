@@ -17,7 +17,7 @@ const article: Article = {
   chapo:
     "La crème Nivea, c'est surtout **de l'eau, de l'huile minérale et des cires** : un mélange simple qui hydrate en posant un film sur la peau. Elle ne protège pas du soleil et ne lisse pas les rides. On a lu ses 21 ingrédients, et ++la fin réserve une surprise++.",
   publieLe: "2026-10-19",
-  modifieLe: "2026-11-24",
+  modifieLe: "2026-12-08",
   minutes: 7,
   theme: "crème nivea",
   motsCles: [
@@ -147,10 +147,18 @@ const article: Article = {
         "Sept, écrits en toutes lettres : limonene, geraniol, hydroxycitronellal, linalool, citronellol, benzyl benzoate et cinnamyl alcohol. Un allergène, c'est une substance qui peut déclencher une réaction (rougeurs, démangeaisons) chez une personne devenue sensible. L'Europe oblige à les écrire dès 0,001 % dans un soin sans rinçage ([règlement (CE) 1223/2009, annexe III](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)), et le [règlement (UE) 2023/1545](https://eur-lex.europa.eu/eli/reg/2023/1545/oj) allonge encore la liste.",
     },
     {
+      type: "chiffres",
+      elements: [
+        { valeur: 7, libelle: "allergènes du parfum écrits dans la crème Nivea" },
+        { valeur: 56.9, unite: "%", libelle: "des crèmes « peau sensible » de notre base contiennent aussi du parfum" },
+      ],
+      legende: "Liste de la boîte bleue ; base Cosme Check, 547 crèmes hydratantes « peau sensible », relevé du 2026-12-08.",
+    },
+    {
       type: "liste",
       style: "alertes",
       items: [
-        "Peau qui réagit vite : préfère une crème **sans parfum**, comme dans notre [sélection par type de peau](/blog/meilleures-cremes-hydratantes-visage).",
+        "Peau qui réagit vite : préfère une crème **sans parfum**, et lis la liste même sur une [crème « peau sensible »](/blog/creme-peau-sensible), dont une sur deux en contient.",
         "Allergie connue à la lanoline ou à l'un des sept : passe ton chemin.",
         "Une rougeur qui ne part pas : arrête la crème et demande conseil à ton pharmacien.",
       ],

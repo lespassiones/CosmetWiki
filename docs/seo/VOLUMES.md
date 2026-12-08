@@ -766,3 +766,22 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | routine peau sensible | 100 à 1 k | 0 % | 0 % | élevée | piste routine suivante |
 
 Suggestions Google du jour : « routine visage homme 30 ans / 40 ans / 50 ans / débutant / noir / horace » ; « soin visage homme pharmacie / coffret / sephora / yves rocher » ; « crème visage homme peau sèche / peau grasse / anti âge / nuxe / biotherm / l'oréal / clarins / rituals ».
+
+## 2026-12-08 : peau sensible (famille routines)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** : le bouton de langue est grisé sur la page de résultats (« translate Toutes les langues », désactivé), la zone n'a pas été changée. À remesurer sur toutes les zones en French si le sujet est repris.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| toleriane | 1 k à 10 k | 0 % | 0 % | élevée | gamme notée dans `creme-peau-sensible` |
+| crème peau sensible | 100 à 1 k | 0 % | 0 % | élevée | **sujet du jour** (`creme-peau-sensible`) |
+| crème visage peau sensible | 100 à 1 k | 0 % | 0 % | élevée | |
+| crème hydratante peau sensible | 100 à 1 k | 0 % | 0 % | élevée | |
+| peau sensible | 100 à 1 k | 0 % | 0 % | faible | |
+| peau réactive | 100 à 1 k | 0 % | 0 % | élevée | |
+| crème sans parfum | 100 à 1 k | 0 % | 0 % | élevée | |
+| sensibio | 100 à 1 k | 0 % | 0 % | élevée | gamme notée dans l'article |
+| peau sensible que faire | 10 à 100 | -100 % | -100 % | | |
+| routine peau sensible visage | aucun volume | | | | |
+
+Suggestions Google du jour : « crème peau sensible pharmacie / visage / la roche posay / rougeur / avene / yves rocher / et seche / bebe / bioderma » ; « crème visage peau sensible réactive / rougeur / pharmacie / mixa / sans parfum / homme » ; « peau sensible au toucher / c'est quoi / def / et réactive » ; « toleriane dermo nettoyant / dermallergo / sensitive crème » ; « crème sans parfum visage / corps / pharmacie / avene ».
