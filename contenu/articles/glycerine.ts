@@ -23,7 +23,7 @@ const article: Article = {
   chapo:
     "La glycérine est un hydratant simple, bon marché et très bien étudié : elle attire l'eau dans la couche de surface de la peau et l'aide à se réparer. On la trouve dans ==8 crèmes hydratantes sur 10== de notre base. ++Ce n'est pas l'actif qu'on te vend, c'est souvent celui qui travaille.++",
   publieLe: "2026-11-05",
-  modifieLe: "2026-11-19",
+  modifieLe: "2026-12-09",
   minutes: 7,
   theme: "glycérine",
   motsCles: [
@@ -118,6 +118,14 @@ const article: Article = {
       legende: "Base Cosme Check, fiches actives, relevé du 05/11/2026.",
     },
     {
+      type: "chiffres",
+      elements: [
+        { valeur: 94.6, unite: "%", libelle: "des 8 685 crèmes mains en contiennent" },
+        { valeur: 56.8, unite: "%", libelle: "la placent dans les trois premiers ingrédients" },
+      ],
+      legende: "Base Cosme Check, rubrique crème pour les mains, fiches actives, relevé du 2026-12-09.",
+    },
+    {
       type: "p",
       texte:
         "Quand la glycérine est dans un produit, elle est en deuxième place dans un cas sur cinq, juste après l'eau. Une place haute veut dire une vraie dose. C'est l'inverse de beaucoup d'actifs à la mode, souvent cachés en fin de liste, comme le [peptide de cuivre](/blog/peptide-de-cuivre).",
@@ -151,7 +159,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "La crème mains Neutrogena tient en 13 ingrédients, dont la glycérine juste après l'eau : sa note est haute malgré le parfum. La crème CeraVe avec SPF perd des points à cause de ses filtres, pas de sa glycérine. La Nivea Soft contient de l'alcool dénaturé en quatrième place, qui peut dessécher les peaux fragiles. Pour lire une liste en entier, suis notre [méthode en 5 étapes](/blog/analyse-composition-cosmetique).",
+        "La crème mains Neutrogena tient en 13 ingrédients, dont la glycérine juste après l'eau : sa note est haute malgré le parfum ([huit crèmes mains notées](/blog/meilleure-creme-mains)). La crème CeraVe avec SPF perd des points à cause de ses filtres, pas de sa glycérine. La Nivea Soft contient de l'alcool dénaturé en quatrième place, qui peut dessécher les peaux fragiles. Pour lire une liste en entier, suis notre [méthode en 5 étapes](/blog/analyse-composition-cosmetique).",
     },
 
     { type: "h2", texte: "Quelle crème à la glycérine choisir pour le visage ?" },

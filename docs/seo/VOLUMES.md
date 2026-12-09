@@ -785,3 +785,22 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | routine peau sensible visage | aucun volume | | | | |
 
 Suggestions Google du jour : « crème peau sensible pharmacie / visage / la roche posay / rougeur / avene / yves rocher / et seche / bebe / bioderma » ; « crème visage peau sensible réactive / rougeur / pharmacie / mixa / sans parfum / homme » ; « peau sensible au toucher / c'est quoi / def / et réactive » ; « toleriane dermo nettoyant / dermallergo / sensitive crème » ; « crème sans parfum visage / corps / pharmacie / avene ».
+
+## 2026-12-09 : crème mains (famille comparatifs)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages du plan par défaut ; le bouton de langue reste sur « Toutes les langues », zones non élargies ce jour).
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| crème mains | 1 k à 10 k | 0 % | 0 % | élevée | **sujet du jour** (`meilleure-creme-mains`) |
+| crème pour les mains | 1 k à 10 k | 0 % | 0 % | élevée | |
+| meilleure crème mains | 1 k à 10 k | **+900 %** | 0 % | élevée | requête du `titreSeo` |
+| crème mains neutrogena | 1 k à 10 k | 0 % | 0 % | élevée | gamme notée, FAQ |
+| crème mains très sèches | 100 à 1 k | **+900 %** | 0 % | élevée | FAQ |
+| crème mains pharmacie | 100 à 1 k | **+900 %** | 0 % | élevée | FAQ |
+| crème mains l'occitane | 100 à 1 k | 0 % | 0 % | élevée | liste lue dans l'article |
+| crème de la mer | 100 à 1 k | 0 % | 0 % | élevée | confirme le relevé précédent |
+| déodorant sans aluminium efficace, meilleur déodorant sans aluminium | 10 à 100 | 0 % | 0 % | élevée | trop petit pour un article |
+| crème mains abîmées | aucun volume | | | | |
+
+Suggestions Google du jour : « crème mains yves rocher / l'occitane / neutrogena / pharmacie / la roche posay / rituals / chanel / caudalie / aroma zone / nuxe rêve de miel » ; « meilleure crème mains anti-âge / et ongles / que choisir / anti-taches / très sèches / abîmées / crevasses » ; « creme mains neutrogena que choisir / sans parfum / avis / concentrée / yuka » ; « crème mains très abîmées pharmacie ».
