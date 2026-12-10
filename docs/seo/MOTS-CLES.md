@@ -73,7 +73,9 @@ Rappel des garde-fous : seulement ce que la personne a dit ou montré elle-même
 | ~~Le masque collagène BYOMA, le chouchou de TikTok~~ → `masque-byoma`, 2026-12-05 (8,27 ; alcool polyvinylique en 4e place ; 39 masques collagène à peler, 8,39 contre 15,98) | masque byoma, byoma, byoma avis composition | 10 k à 100 k (byoma), 1 k à 10 k (masque, +9 900 % sur un an), France |
 | Dr.G, la marque coréenne de L'Oréal, arrive en France (Paris Select Book, décembre 2026) | dr g, dr g red blemish | « dr g » 10 k à 100 k mais ambigu ; leçon K-beauty : préférer l'ingrédient ; vérifier la base |
 | Les Petits Prodiges, crème au kale « notée 100 sur Yuka » | les petits prodiges | 1 k à 10 k (France, 05/12) ; marque absente de la base au 05/12 |
-| Les étuis Rouge G de Guerlain, viraux à Noël (WWD) | guerlain rouge g | 1 k à 10 k, +900 % sur trois mois |
+| ~~Les étuis Rouge G de Guerlain, viraux à Noël (WWD)~~ → `rouge-g-guerlain`, 2026-12-10 (100 fiches : ancienne formule avec BHT 7,61, velours 11,72, nouveau satin 16,33) | guerlain rouge g, rouge à lèvres guerlain, rouge g guerlain recharge | 1 k à 10 k (05 et 10/12/2026, France) |
+| Le coffret Fenty Beauty « Blushin' in Diamonds », cadeau star de Noël 2026 (Ouest-France, 09/12) | fenty beauty blush, fenty beauty coffret | à mesurer ; vérifier la marque dans la base |
+| La peau qui démange en hiver : l'ingrédient du gel douche (ELLE, Top Santé, 09 et 10/12) | gel douche peau sèche, peau qui gratte hiver | à mesurer ; famille routines, jamais de diagnostic |
 | Les routines des joueurs du Mondial 2026 (suite de l'article foot) | skincare footballeur | seulement ce que les joueurs ont montré ; à mesurer |
 
 ## 2. Ingrédients et compositions décryptés (3 sur 10)
@@ -222,3 +224,5 @@ Au 04/12/2026, sur les dix derniers par date (de `squalane` à `revitalift`, `ac
 Au 07/12/2026, sur les dix derniers par date (de `levres-gercees` à `soin-visage-homme`, `routine-peau-grasse` sort) : buzz 3 (Caudalie, crème de change, BYOMA), ingrédients 3 (lanoline, squalane, huile de ricin), routines 2 (lèvres gercées, soin visage homme), comparatifs 1 (sérum vitamine C), pratique 1 (coffret beauté). **Le mélange est juste.** Demain, `levres-gercees` sort : routines.
 
 Au 09/12/2026, sur les dix derniers par date (de `caudalie-resveratrol` à `meilleure-creme-mains`, `serum-vitamine-c` sort) : buzz 3 (Caudalie, crème de change, BYOMA), ingrédients 3 (lanoline, squalane, huile de ricin), routines 2 (soin visage homme, crème peau sensible), comparatifs 1 (crème mains), pratique 1 (coffret beauté). **Le mélange est juste.** Demain, `caudalie-resveratrol` sort : famille buzz. Pistes : « bloom skin » (NBC News, 08/12), crèmes solaires recalées par UFC-Que Choisir et vendues sur Temu et Shein, crème solaire au ski (100 à 1 k, +900 %).
+
+Au 10/12/2026, sur les dix derniers par date (de `lanoline` à `rouge-g-guerlain`, `caudalie-resveratrol` sort) : buzz 3 (crème de change, BYOMA, Rouge G), ingrédients 3 (lanoline, squalane, huile de ricin), routines 2 (soin visage homme, crème peau sensible), comparatifs 1 (crème mains), pratique 1 (coffret beauté). **Le mélange est juste.** Demain, `lanoline` sort : famille ingrédients. Pistes : panthénol (1 k à 10 k, 22/11), « hémi-squalane », l'ingrédient du gel douche qui assèche en hiver (presse du 09/12).

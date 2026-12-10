@@ -804,3 +804,19 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | crème mains abîmées | aucun volume | | | | |
 
 Suggestions Google du jour : « crème mains yves rocher / l'occitane / neutrogena / pharmacie / la roche posay / rituals / chanel / caudalie / aroma zone / nuxe rêve de miel » ; « meilleure crème mains anti-âge / et ongles / que choisir / anti-taches / très sèches / abîmées / crevasses » ; « creme mains neutrogena que choisir / sans parfum / avis / concentrée / yuka » ; « crème mains très abîmées pharmacie ».
+
+## 2026-12-10 : Rouge G de Guerlain (famille buzz)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes langues** (réglages par défaut du plan, comme les 07, 08 et 09/12 ; le bouton de langue n'a pas été retenté). Huit requêtes, sept lignes rendues (« rouge g guerlain » fusionnée avec « guerlain rouge g »).
+
+| Requête | Volume mensuel | 3 mois | 1 an | Concurrence | Remarque |
+|---|---|---|---|---|---|
+| guerlain rouge g | 1 k à 10 k | 0 % | 0 % | élevée | **sujet du jour** (`rouge-g-guerlain`) ; +900 % sur trois mois le 05/12 |
+| rouge à lèvres guerlain | 1 k à 10 k | 0 % | 0 % | élevée | mot-clé |
+| rouge à lèvres | 1 k à 10 k | 0 % | 0 % | élevée | tête générique, hors de portée |
+| bloom skin | 100 à 1 k | 0 % | -90 % | faible | tendance K-beauty (NBC News, 08/12), retombée en France |
+| crème de la mer avis | 10 à 100 | 0 % | 0 % | élevée | déjà traitée dans `creme-nivea-composition` |
+| rouge à lèvres composition | 10 à 100 | 0 % | 0 % | faible | |
+| rouge g de guerlain avis | 0 à 10 | | | | |
+
+Suggestions Google du jour : « rouge g guerlain teintes / écrin / bleu / recharge / sephora / satin / 521 » ; « guerlain rouge g satin / velvet / bleu astral / 258 / l'heure bleue / l'écrin double miroir / édition limitée ».

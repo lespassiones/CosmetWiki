@@ -16,7 +16,7 @@ const article: Article = {
   chapo:
     "Les **lip oils** sont devenus viraux sur TikTok, et ont rendu célèbre le Lip Glow Oil de Dior. Promesse : la brillance d'un gloss avec le soin d'un baume. ++Vrai sur le papier++, mais à condition de bien choisir.",
   publieLe: "2026-05-14",
-  modifieLe: "2026-11-06",
+  modifieLe: "2026-12-10",
   minutes: 4,
   theme: "lip oil",
   motsCles: [
@@ -121,7 +121,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Chez Dior, la note double selon la teinte. Les nouvelles finitions Glaze et Sparkly mettent l'huile de colza en troisième place et montent autour de 16. Le Pink classique, avec du menthol et de l'huile de menthe poivrée, reste à 7,73. Et la mieux notée du tableau est la plus simple : 11 ingrédients, deux vraies huiles en tête. ++Le prix ne dit rien de la liste.++",
+        "Chez Dior, la note double selon la teinte. Les nouvelles finitions Glaze et Sparkly mettent l'huile de colza en troisième place et montent autour de 16. Le Pink classique, avec du menthol et de l'huile de menthe poivrée, reste à 7,73. Et la mieux notée du tableau est la plus simple : 11 ingrédients, deux vraies huiles en tête. ++Le prix ne dit rien de la liste.++ Même logique chez Rhode, la marque de Hailey Bieber : on a [lu ses formules une à une](/blog/rhode-hailey-bieber-composition).",
     },
     {
       type: "cta",
