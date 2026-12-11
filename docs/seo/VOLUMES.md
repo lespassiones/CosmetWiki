@@ -820,3 +820,20 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | rouge g de guerlain avis | 0 à 10 | | | | |
 
 Suggestions Google du jour : « rouge g guerlain teintes / écrin / bleu / recharge / sephora / satin / 521 » ; « guerlain rouge g satin / velvet / bleu astral / 258 / l'heure bleue / l'écrin double miroir / édition limitée ».
+
+## 2026-12-11 : beurre de karité (famille ingrédients)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, comme du 07 au 10/12 ; bouton de langue non retenté).
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| beurre de karité | 10 k à 100 k | 0 % | 0 % | élevée | **sujet du jour** (`beurre-de-karite`) ; confirme le 06/12 |
+| beurre de karité visage | 1 k à 10 k | 0 % | -90 % | élevée | `titreSeo` et FAQ |
+| beurre de karité bienfaits | 1 k à 10 k | 0 % | 0 % | élevée | `titreSeo` |
+| beurre de karité comédogène | 100 à 1 k | **+900 %** | 0 % | **faible** | FAQ |
+| beurre de karité pur | 100 à 1 k | 0 % | 0 % | élevée | |
+| crème karité | 100 à 1 k | 0 % | 0 % | élevée | |
+| liste inci | 100 à 1 k | 0 % | 0 % | faible | confirme le 19/10 et le 06/12 |
+| gel douche karité | 10 à 100 | 0 % | 0 % | élevée | trop petit pour un titre |
+
+Suggestions Google du jour : « beurre de karité aroma zone / cheveux / bienfaits / bio / visage / pur / tatouage / brut / carrefour » ; « beurre de karité visage nuit / rides / avant après / taches brunes / tous les jours / peau grasse » ; « beurre de karité comédogène ou non / indice comédogène / boutons » ; « beurre de karité est il bon pour les cheveux / le visage / hydratant / comedogene ».

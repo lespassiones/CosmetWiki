@@ -23,7 +23,7 @@ const article: Article = {
   chapo:
     "L'acide glycolique est un exfoliant : il décolle les cellules mortes de la surface de la peau, qui paraît plus lisse et plus lumineuse. On l'a trouvé dans 4 700 produits de notre base. ++Les cheveux en contiennent plus que les soins anti-imperfections++, et dans les shampoings qui portent son nom, il arrive ==presque toujours en fin de liste==.",
   publieLe: "2026-11-15",
-  modifieLe: "2026-11-30",
+  modifieLe: "2026-12-11",
   minutes: 7,
   theme: "acide glycolique",
   motsCles: [
@@ -173,7 +173,7 @@ const article: Article = {
       items: [
         "Commence par un produit qui se rince, comme un nettoyant : c'est la façon la plus douce d'essayer.",
         "Pour un tonique ou un sérum, applique-le le soir, deux ou trois fois par semaine au début, sur une peau sèche. Grains ou acides, on compare les deux façons d'[exfolier son visage](/blog/exfolier-visage).",
-        "Ne l'empile pas le même soir avec du [rétinol](/blog/retinol) (un dérivé de la vitamine A) ou de l'acide salicylique.",
+        "Ne l'empile pas le même soir avec du [rétinol](/blog/retinol) (un dérivé de la vitamine A) ou de l'acide salicylique. L'[acide azélaïque](/blog/acide-azelaique), plus doux, peut prendre le relais les autres soirs.",
         "Termine par une crème simple : la [glycérine](/blog/glycerine) ou l'[urée](/blog/creme-uree) compensent bien.",
         "Le matin, mets une crème solaire, même en hiver : on t'explique comment dans [nos 7 erreurs](/blog/spf-50-visage-7-erreurs).",
       ],

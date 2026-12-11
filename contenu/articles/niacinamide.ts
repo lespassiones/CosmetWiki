@@ -18,7 +18,7 @@ const article: Article = {
   chapo:
     "La niacinamide, c'est la **vitamine B3** : un actif doux qui aide à limiter la brillance, atténuer les taches brunes et renforcer la peau. Elle ne fait pas ressortir les boutons et ne craint pas le soleil. Mais ++le sérum le plus dosé n'est pas forcément le meilleur++ : les études l'ont testée entre 2 et 5 %.",
   publieLe: "2026-10-20",
-  modifieLe: "2026-11-22",
+  modifieLe: "2026-12-11",
   minutes: 7,
   theme: "niacinamide",
   motsCles: [
@@ -141,7 +141,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Pour la vitamine C, on lit souvent qu'elles « s'annulent ». La revue de 2021 cite au contraire un essai où niacinamide et dérivé de vitamine C marchaient ensemble contre les taches. Si ta peau picote, le geste simple : vitamine C le matin, niacinamide le soir.",
+        "Pour la vitamine C, on lit souvent qu'elles « s'annulent ». La revue de 2021 cite au contraire un essai où niacinamide et dérivé de vitamine C marchaient ensemble contre les taches. Si ta peau picote : vitamine C le matin, niacinamide le soir. Idem avec l'[acide azélaïque](/blog/acide-azelaique).",
     },
     {
       type: "tableau",
