@@ -38,7 +38,7 @@ const article: Article = {
   chapo:
     "Yuka et INCI Beauty sont fiables sur un point : elles lisent la vraie liste d'ingrédients. Elles ne donnent pas la même note parce qu'elles n'appliquent pas la même règle. ++Et une règle compte plus que les autres : la place de l'ingrédient qui fâche.++",
   publieLe: "2026-11-21",
-  modifieLe: "2026-11-21",
+  modifieLe: "2026-12-12",
   minutes: 7,
   theme: "yuka ou inci beauty",
   motsCles: [
@@ -160,15 +160,20 @@ const article: Article = {
 
     { type: "h2", texte: "Comment lire une note d'appli en 30 secondes ?" },
     {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "Ouvre le détail, pas seulement la pastille. Cherche l'ingrédient rouge ou orange qui fait la note.",
-        "Regarde sa place. Dans les cinq premiers, il forme une bonne part du produit ; après le *Phenoxyethanol*, limité à 1 %, il est encore moins dosé.",
-        "Demande-toi s'il te concerne. Un parfum compte beaucoup pour une peau qui réagit vite, moins pour un shampoing rincé en dix secondes.",
-        "Compare dans le même rayon : un déodorant avec un déodorant, une crème avec une crème.",
-        "Une grossesse, une peau qui réagit fort, un doute sérieux : demande à ton pharmacien ou à un dermatologue, pas à une pastille.",
+      type: "etapes",
+      titre: "Une note d'appli, en 5 gestes",
+      etapes: [
+        { titre: "Ouvre le détail", texte: "Pas seulement la pastille : cherche l'ingrédient rouge ou orange qui fait la note.", picto: "loupe" },
+        { titre: "Regarde sa place", texte: "Dans les cinq premiers, il pèse lourd. Après le *Phenoxyethanol*, limité à 1 %, il est peu dosé.", picto: "liste" },
+        { titre: "Demande-toi s'il te concerne", texte: "Un parfum compte pour une peau qui réagit vite, moins dans un shampoing rincé.", picto: "coeur" },
+        { titre: "Compare dans le même rayon", texte: "Un déodorant avec un déodorant, une crème avec une crème.", picto: "flacon" },
+        { titre: "Un doute sérieux ? Demande", texte: "Grossesse, peau qui réagit fort : parles-en à ton pharmacien ou à un dermatologue.", picto: "alerte" },
       ],
+    },
+    {
+      type: "p",
+      texte:
+        "Et scanne le code-barres plutôt que de chercher le nom : un même nom cache souvent plusieurs versions, chacune avec sa liste. [Ce que disent vraiment les 13 chiffres](/blog/code-barre-cosmetique), on l'explique ici.",
     },
     {
       type: "p",

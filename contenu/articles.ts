@@ -111,6 +111,7 @@ import cremePeauSensible from "./articles/creme-peau-sensible";
 import meilleureCremeMains from "./articles/meilleure-creme-mains";
 import rougeGGuerlain from "./articles/rouge-g-guerlain";
 import beurreDeKarite from "./articles/beurre-de-karite";
+import codeBarreCosmetique from "./articles/code-barre-cosmetique";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -515,6 +516,7 @@ export const ARTICLES: readonly Article[] = [
   meilleureCremeMains,
   rougeGGuerlain,
   beurreDeKarite,
+  codeBarreCosmetique,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,

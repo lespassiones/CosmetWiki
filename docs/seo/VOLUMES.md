@@ -837,3 +837,20 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | gel douche karité | 10 à 100 | 0 % | 0 % | élevée | trop petit pour un titre |
 
 Suggestions Google du jour : « beurre de karité aroma zone / cheveux / bienfaits / bio / visage / pur / tatouage / brut / carrefour » ; « beurre de karité visage nuit / rides / avant après / taches brunes / tous les jours / peau grasse » ; « beurre de karité comédogène ou non / indice comédogène / boutons » ; « beurre de karité est il bon pour les cheveux / le visage / hydratant / comedogene ».
+
+## 2026-12-12 : code-barres des cosmétiques (famille Cosme Check pratique)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, comme du 07 au 11/12 ; bouton de langue non retenté). Deux listes.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| code barre cosmétique | 1 k à 10 k | 0 % | **+99 900 %** | faible | **sujet du jour** (`code-barre-cosmetique`) ; la hausse sur un an part sans doute de presque zéro |
+| scanner code barre | 1 k à 10 k | 0 % | 0 % | élevée | générique (toutes catégories) |
+| inci | 1 k à 10 k | 0 % | 0 % | faible | confirme le 19/10 |
+| code barre pays, code barre france, code barre 3 | 100 à 1 k | 0 % | 0 % | faible | FAQ « code barre 3 quel pays » |
+| liste inci | 100 à 1 k | 0 % | 0 % | faible | confirme |
+| quelcosmetic | 100 à 1 k | 0 % | 0 % | faible | l'app de l'UFC-Que Choisir : piste pratique ou comparatif |
+| application scanner code barre, code barre 34, code barre 80, gel douche qui gratte, inci c est quoi, ingrédients cosmétiques | 10 à 100 | | | | |
+| code barre 3337, code barre crème, code barre produit cosmétique, scanner code barre cosmétique, ingrédients indésirables cosmétiques, lire une étiquette cosmétique, trier sa trousse de toilette | aucun volume | | | | |
+
+Suggestions Google du jour : « code barre cosmétique / beauty of joseon / maquillage / esthétique », « scanner code barre produit cosmétique », « application code barre cosmetique » ; « code barre 3 quel pays / 34 / 39 / 376 quel pays » ; « code barre pays d'origine / 8 / 7 / 5 » ; « code barre produits français / produits cosmétiques ».
