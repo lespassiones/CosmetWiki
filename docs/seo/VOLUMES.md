@@ -854,3 +854,24 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | code barre 3337, code barre crème, code barre produit cosmétique, scanner code barre cosmétique, ingrédients indésirables cosmétiques, lire une étiquette cosmétique, trier sa trousse de toilette | aucun volume | | | | |
 
 Suggestions Google du jour : « code barre cosmétique / beauty of joseon / maquillage / esthétique », « scanner code barre produit cosmétique », « application code barre cosmetique » ; « code barre 3 quel pays / 34 / 39 / 376 quel pays » ; « code barre pays d'origine / 8 / 7 / 5 » ; « code barre produits français / produits cosmétiques ».
+
+## 2026-12-13 : Typology (famille buzz) et « Trouver de nouveaux mots clés » du dimanche
+
+Planificateur, **« Trouver de nouveaux mots clés »**, zone **France seule**, langue **French** (le formulaire l'affichait par défaut, « French (par défaut) · France » : première mesure en French depuis le 06/12, sans toucher au bouton de langue). Dix mots de départ : typology, typology avis, typology crème solaire, crème solaire minérale, fenty beauty, sephora kids, glass skin, dupe parfum, kobido, kiko. 100 idées lues.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| typology | 100 k à 1 M | **+900 %** | 0 % | élevée | confirme le 12/11 |
+| kiko | 100 k à 1 M | 0 % | 0 % | élevée | navigationnel |
+| typology avis | 10 k à 100 k | **+900 %** | 0 % | élevée | **sujet du jour** (`typology-avis`) |
+| fenty beauty | 10 k à 100 k | 0 % | 0 % | élevée | piste buzz (marque de star) |
+| glosskiko | 10 k à 100 k | 0 % | 0 % | élevée | piste « glass lips » (Paris Select Book, 10/12) |
+| sérum typology | 1 k à 10 k | **+900 %** | 0 % | élevée | `motsCles` |
+| typology avis dermatologue, sérum teinté typology, typology sephora, typology paris, typology ou acheter | 1 k à 10 k | 0 % | 0 % ou -90 % | élevée | |
+| crème solaire minérale, creme solaire minerale, cremes solaires minerales | 1 k à 10 k | 0 % | 0 % | élevée | piste ingrédients pour le printemps (filtres minéraux médiane 16,47 dans la base) |
+| glass skin, kobido, kobido visage, dupe parfum, parfum dupes, fenty beauty gloss | 1 k à 10 k | 0 % | 0 % | élevée ou moyenne | |
+| typology crème solaire, typology creme, typology vitamine c, typology acide hyaluronique, typology cernes, serum typology avis, produits typology | 100 à 1 k | 0 % | 0 % | élevée | |
+| écran solaire minéral, creme solaire minerale 50 | 100 à 1 k | 0 % ou -90 % | 0 % | élevée | |
+| sephora kids | aucune idée rendue | | | | toujours sans volume (14/11, 13/12) |
+
+Premiers résultats sur « typology avis » (recherche web) : Trustpilot, Custplace, la liste Typology de Que Choisir, deux blogs (dont un comparatif Typology ou The Ordinary) ; aucun ne lit toute la gamme.
