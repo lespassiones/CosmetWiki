@@ -875,3 +875,7 @@ Planificateur, **« Trouver de nouveaux mots clés »**, zone **France seule**, 
 | sephora kids | aucune idée rendue | | | | toujours sans volume (14/11, 13/12) |
 
 Premiers résultats sur « typology avis » (recherche web) : Trustpilot, Custplace, la liste Typology de Que Choisir, deux blogs (dont un comparatif Typology ou The Ordinary) ; aucun ne lit toute la gamme.
+
+## 2026-12-14 : pas de nouvelle mesure (panthénol, famille ingrédients)
+
+Planificateur non ouvert : les candidats du jour ont été mesurés le 06/12/2026 (France, French), moins de 60 jours : « panthénol » 1 k à 10 k (**sujet du jour**, `panthenol`), « allantoïne » 1 k à 10 k (concurrence faible ; 27 163 fiches en base), « céramide » 1 k à 10 k. Suggestions Google du jour : « panthenol est il dangereux », « … est il un alcool », « … est il naturel », « panthenol bienfaits peau », « panthenol b5 », « panthenol cream », « panthenol spray », « panthenol pour cheveux », « panthenol pink cream » ; « provitamine b5 visage / peau / danger / cheveux / bienfaits ».

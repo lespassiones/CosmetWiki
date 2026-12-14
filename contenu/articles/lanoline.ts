@@ -33,13 +33,13 @@ import type { Article } from "@/contenu/articles";
 const article: Article = {
   slug: "lanoline",
   titre: "Lanoline, danger ou pas ? On a lu 6 236 listes, et ce qui fait chuter leur note est juste à côté",
-  titreSeo: "Lanoline : c'est quoi, et est-ce un danger ?",
+  titreSeo: "Lanoline danger ? Non, sauf dans un cas précis",
   resume:
-    "La lanoline, c'est la graisse de la laine de mouton. On l'a trouvée dans 6 236 produits : ce qui fait chuter leur note, c'est souvent l'ingrédient d'à côté.",
+    "La lanoline n'est pas dangereuse : autorisée et classée verte, elle gêne surtout les peaux allergiques à la laine. Le vrai piège est l'ingrédient d'à côté.",
   chapo:
     "La lanoline, c'est la graisse naturelle de la laine de mouton : elle nourrit la peau et la protège du dessèchement. On l'a trouvée dans 6 236 produits de notre base, classée verte. ++Quand un produit à la lanoline est mal noté, c'est presque toujours à cause d'un autre ingrédient.++",
   publieLe: "2026-11-30",
-  modifieLe: "2026-11-30",
+  modifieLe: "2026-12-14",
   minutes: 7,
   theme: "Lanoline",
   motsCles: [

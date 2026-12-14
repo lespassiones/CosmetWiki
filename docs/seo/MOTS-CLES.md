@@ -84,6 +84,9 @@ Rappel des garde-fous : seulement ce que la personne a dit ou montré elle-même
 
 | Sujet | Requêtes | Volume |
 |---|---|---|
+| ~~Panthénol (provitamine B5) : sa place dans la liste trahit la dose~~ → `panthenol`, 2026-12-14 (70 413 listes, après le parfum dans 26,6 %, Pantene 94,7 %) | panthénol, provitamine b5, panthenol est il dangereux | 1 k à 10 k (06/12) |
+| Allantoïne : l'apaisant de synthèse né de l'urée | allantoïne, allantoine | 1 k à 10 k (06/12), concurrence faible ; 27 163 fiches en base ; prochain ingrédient candidat |
+| Céramides : ce que CeraVe met vraiment dans ses pots | céramide, céramides | 1 k à 10 k (06/12) ; recoupe les deux articles CeraVe |
 | ~~Acide azélaïque : l'actif qui monte, ce que disent les listes~~ → `acide-azelaique`, 2026-11-23 (481 produits, 21 noms trompeurs, azéloglycine) | acide azélaïque, acide azelaique the ordinary, creme acide azelaique | « acide azelaique » 10 k à 100 k, « acide azélaïque » 1 k à 10 k +900 % sur un an (France, French, 22/11/2026) ; suggestions restantes : « acide azélaïque et vitamine c », « et peroxyde de benzoyle » (médical : écarter) |
 | ~~Crème au collagène : le collagène passe-t-il la peau ?~~ | creme collagene visage, crème collagène | **publié le 25/11/2026** (`creme-collagene`) |
 | ~~Huile de ricin : verte, son cousin PEG-40 orange, et rien ne prouve qu'elle fait pousser les cils~~ → `huile-de-ricin`, 2026-12-06 (20 677 listes, 7 805 produits pour les lèvres, PEG-40 dans 27 481) | huile de ricin, huile de ricin cils, huile de ricin danger | 10 k à 100 k ; traîne 1 k à 10 k (06/12/2026, France, French) ; restent « huile de ricin cheveux » et « ongles » (une section, pas un article) |

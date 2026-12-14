@@ -113,6 +113,7 @@ import rougeGGuerlain from "./articles/rouge-g-guerlain";
 import beurreDeKarite from "./articles/beurre-de-karite";
 import codeBarreCosmetique from "./articles/code-barre-cosmetique";
 import typologyAvis from "./articles/typology-avis";
+import panthenol from "./articles/panthenol";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -519,6 +520,7 @@ export const ARTICLES: readonly Article[] = [
   beurreDeKarite,
   codeBarreCosmetique,
   typologyAvis,
+  panthenol,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,
