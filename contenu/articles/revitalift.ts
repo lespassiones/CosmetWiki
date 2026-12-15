@@ -35,7 +35,7 @@ const article: Article = {
   chapo:
     "Dans la gamme Revitalift de L'Oréal, ce n'est pas le nom Laser ou Filler qui fait la note, c'est le flacon. ==Les sérums ont une note médiane de 11,44, les crèmes de jour 7,56 (notes sur 20).== ++Et le mot « Laser » ne désigne aucun ingrédient.++",
   publieLe: "2026-11-24",
-  modifieLe: "2026-11-24",
+  modifieLe: "2026-12-15",
   minutes: 7,
   theme: "revitalift",
   motsCles: [
@@ -49,6 +49,7 @@ const article: Article = {
     "revitalift melasyl",
     "revitalift correcteur de poches instantané",
     "pro-xylane",
+    "revitalift avis que choisir",
   ],
   categorie: "Marques",
   couverture: {
@@ -160,13 +161,25 @@ const article: Article = {
         "Choisis d'abord la forme, ensuite le nom. La ligne **Filler** est mieux notée (médiane 11,4 sur 148 fiches), mais surtout parce qu'elle vend beaucoup de sérums. Sa crème de jour reste à 7,17, comme celle de Laser.",
     },
     {
-      type: "liste",
-      style: "coches",
-      items: [
-        "**Tu veux surtout hydrater et repulper** : Filler. L'acide hyaluronique est dans 146 fiches sur 148, en 12e place en général. Le sérum 1,5 % le met en 4e place. Il retient l'eau en surface, on l'explique dans [notre article sur l'acide hyaluronique](/blog/acide-hyaluronique).",
-        "**Tu veux un actif anti-âge plus marqué** : le sérum de nuit Laser au rétinol pur (11,56). Commence deux soirs par semaine, et jamais sans crème solaire le lendemain.",
-        "**Tu veux juste une bonne note** : prends un sérum, puis une crème simple par-dessus. Dans cette gamme, le sérum fait presque toujours mieux que la crème.",
-      ],
+      type: "comparaison",
+      avant: {
+        titre: "Laser",
+        points: [
+          "Pour un actif anti-âge plus marqué.",
+          "Pro-Xylane dans 66 fiches sur 136, ou rétinol pur dans le sérum de nuit.",
+          "Note médiane 7,81.",
+        ],
+      },
+      apres: {
+        titre: "Filler",
+        points: ["Pour hydrater et repulper.", "Acide hyaluronique dans 146 fiches sur 148.", "Note médiane 11,4, grâce aux sérums."],
+      },
+      legende: "Base Cosme Check, fiches Revitalift actives, relevé du 24/11/2026.",
+    },
+    {
+      type: "p",
+      texte:
+        "Avec le sérum au rétinol, commence deux soirs par semaine, et jamais sans crème solaire le lendemain. L'acide hyaluronique, lui, retient l'eau en surface : [on l'explique ici](/blog/acide-hyaluronique). Tu veux juste une bonne note ? Prends un sérum, puis une crème simple par-dessus.",
     },
     {
       type: "liste",
@@ -223,6 +236,11 @@ const article: Article = {
       question: "Revitalift laser avis : est-ce que ça marche ?",
       reponse:
         "Les crèmes Laser hydratent et contiennent des actifs connus : Pro-Xylane, peptides, rétinyl palmitate. Mais les études sur leur effet anti-rides viennent surtout de L'Oréal. Le sérum Laser X3 (11,9 sur 20) est mieux noté que la crème de jour (7,59) : si tu ne gardes qu'un produit, prends plutôt le sérum.",
+    },
+    {
+      question: "Revitalift avis Que Choisir : que dit le test ?",
+      reponse:
+        "Que Choisir a comparé [15 crèmes antirides](https://www.quechoisir.org/comparatif-creme-antiride-n103/), page mise à jour en septembre 2025. Deux Revitalift y sont : Filler et Multi-Lift. Les résultats sont réservés aux abonnés du magazine. Nous ne pouvons donc pas te donner leur note ici. Nos notes à nous viennent de la composition : 7,17 sur 20 pour la crème de jour Filler.",
     },
     {
       question: "Revitalift correcteur de poches instantané avis ?",

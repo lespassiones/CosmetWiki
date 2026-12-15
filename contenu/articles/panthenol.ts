@@ -35,7 +35,7 @@ const article: Article = {
   chapo:
     "Le panthénol, c'est la provitamine B5 : il attire l'eau et aide la peau à rester souple. On l'a trouvé dans 70 413 produits de notre base. ++Mais dans plus d'un sur quatre, il arrive après le parfum, donc en toute petite dose.++",
   publieLe: "2026-12-14",
-  modifieLe: "2026-12-14",
+  modifieLe: "2026-12-15",
   minutes: 3,
   theme: "Panthénol",
   motsCles: [
@@ -110,10 +110,10 @@ const article: Article = {
         { libelle: "La Roche-Posay, Cicaplast B5 Spray", valeur: 16.62 },
         { libelle: "La Roche-Posay, Hyalu B5 Ampoules", valeur: 16.6 },
         { libelle: "CicaBiafine, baume multi-réparateur", valeur: 16.3 },
-        { libelle: "Avène, Cicalfate+ Sérum", valeur: 16.29 },
+        { libelle: "Avène, Cicalfate+ Sérum", valeur: 16.17 },
         { libelle: "Pantene, shampooing Réparer et Protéger", valeur: 7.63 },
       ],
-      legende: "Base Cosme Check, notes relevées le 2026-12-14.",
+      legende: "Base Cosme Check, notes relevées les 2026-12-14 et 2026-12-15.",
     },
     {
       type: "appli",
@@ -180,7 +180,7 @@ const article: Article = {
     { produit: "La Roche-Posay, Cicaplast B5 Spray Concentré Réparateur Apaisant (100 ml)", ean: "3337875735742", note: 16.62, releveeLe: "2026-12-14" },
     { produit: "La Roche-Posay, Hyalu B5 Ampoules Anti-Âge", ean: "3337875729864", note: 16.6, releveeLe: "2026-12-14" },
     { produit: "CicaBiafine, Baume Multi-réparateur Apaisant (50 ml)", ean: "3574661627854", note: 16.3, releveeLe: "2026-12-14" },
-    { produit: "Avène, Cicalfate+ Sérum Restaurateur Intense (10 ml)", ean: "3282770393613", note: 16.29, releveeLe: "2026-12-14" },
+    { produit: "Avène, Cicalfate+ Sérum Restaurateur Intense (10 ml)", ean: "3282770393613", note: 16.17, releveeLe: "2026-12-15" },
     { produit: "Pantene, Shampooing Réparer et Protéger (270 ml)", ean: "4084500284838", note: 7.63, releveeLe: "2026-12-14" },
   ],
 };

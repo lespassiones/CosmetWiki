@@ -879,3 +879,26 @@ Premiers résultats sur « typology avis » (recherche web) : Trustpilot, Custpl
 ## 2026-12-14 : pas de nouvelle mesure (panthénol, famille ingrédients)
 
 Planificateur non ouvert : les candidats du jour ont été mesurés le 06/12/2026 (France, French), moins de 60 jours : « panthénol » 1 k à 10 k (**sujet du jour**, `panthenol`), « allantoïne » 1 k à 10 k (concurrence faible ; 27 163 fiches en base), « céramide » 1 k à 10 k. Suggestions Google du jour : « panthenol est il dangereux », « … est il un alcool », « … est il naturel », « panthenol bienfaits peau », « panthenol b5 », « panthenol cream », « panthenol spray », « panthenol pour cheveux », « panthenol pink cream » ; « provitamine b5 visage / peau / danger / cheveux / bienfaits ».
+
+## 2026-12-15 : Sol de Janeiro et marques cadeaux (famille buzz)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, zones non élargies ce jour). 18 requêtes, toutes rendues.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| sol de janeiro | 100 k à 1 M | **+900 %** | 0 % | élevée | **sujet du jour** (`sol-de-janeiro-avis`) |
+| brume sol de janeiro | 10 k à 100 k | **+900 %** | 0 % | élevée | sujet du jour |
+| creme sol de janeiro | 1 k à 10 k | 0 % | 0 % | élevée | |
+| sol de janeiro avis | 100 à 1 k | **+900 %** | 0 % | élevée | `titreSeo` |
+| sol de janeiro composition | 10 à 100 | 0 % | 0 % | élevée | |
+| charlotte tilbury | 10 k à 100 k | +900 % | 0 % | élevée | |
+| embryolisse, laneige, gisou | 10 k à 100 k | 0 % | 0 % | élevée | |
+| embryolisse avis | 1 k à 10 k | 0 % | 0 % | élevée | la requête « avis » la plus cherchée de la liste |
+| huile prodigieuse nuxe | 1 k à 10 k | +900 % | 0 % | élevée | |
+| summer fridays, summer fridays lip balm | 1 k à 10 k | 0 % | 0 % | élevée | |
+| rituals avis | 1 k à 10 k | 0 % | 0 % | élevée | |
+| fenty beauty blush | 100 à 1 k | +900 % | 0 % | élevée | |
+| brume parfumée corps, huile prodigieuse | 100 à 1 k | 0 % | 0 % | élevée | |
+| nuxe huile prodigieuse avis | 100 à 1 k | 0 % | -90 % | élevée | |
+
+Suggestions Google du jour : « sol de janeiro brume / coffret / vanilla maxxing / 62 / 68 / 40 / 48 / 59 » ; « sol de janeiro avis yuka / composition / brume / que choisir / creme / odeur / déodorant » ; « brume sol de janeiro danger / quelle est la meilleure / quelle odeur ».
