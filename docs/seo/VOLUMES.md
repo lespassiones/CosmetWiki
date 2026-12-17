@@ -902,3 +902,24 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | nuxe huile prodigieuse avis | 100 à 1 k | 0 % | -90 % | élevée | |
 
 Suggestions Google du jour : « sol de janeiro brume / coffret / vanilla maxxing / 62 / 68 / 40 / 48 / 59 » ; « sol de janeiro avis yuka / composition / brume / que choisir / creme / odeur / déodorant » ; « brume sol de janeiro danger / quelle est la meilleure / quelle odeur ».
+
+## 2026-12-17 : vaseline (famille ingrédients)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, zones non élargies, bouton de langue non retenté). 16 requêtes, toutes rendues.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| vaseline | 10 k à 100 k | 0 % | 0 % | élevée | **sujet du jour** (`vaseline`) |
+| vaseline danger, vaseline composition | 1 k à 10 k | 0 % | 0 % | **faible** | `titreSeo` |
+| vaseline visage | 1 k à 10 k | **+900 %** | 0 % | élevée | FAQ |
+| vaseline lèvres, vaseline pharmacie, huile de vaseline | 1 k à 10 k | 0 % | 0 % | élevée | |
+| petrolatum | 1 k à 10 k | 0 % | 0 % | faible | |
+| vaseline officinale | 100 à 1 k | +900 % | +900 % | élevée | |
+| vaseline cils | 100 à 1 k | 0 % | 0 % | moyenne | |
+| slugging | 100 à 1 k | 0 % | 0 % | faible | 1 k à 10 k le 26/10 : retombé |
+| vaseline cosmétique, vaseline ou glycérine | 10 à 100 | 0 % | 0 % | | |
+| allantoïne | 1 k à 10 k | 0 % | 0 % | faible | confirme le 06/12 |
+| céramides | 100 à 1 k | 0 % | 0 % | élevée | confirme |
+| embryolisse avis | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 15/12 |
+
+Suggestions Google du jour : « vaseline levre / sur plaie / action / officinale / sur le visage / danger / en tube / pharmacie » ; « vaseline danger cancer / visage / lèvre / bébé » ; « vaseline composition pétrole / chimique » ; « vaseline est elle hydratante » ; « vaseline ou cicalfate / homeoplasmine / labello ».

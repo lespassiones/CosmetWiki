@@ -35,7 +35,7 @@ const article: Article = {
   chapo:
     "Des lèvres gercées ont besoin d'un baume épais, sans parfum, posé souvent, et surtout qu'on arrête de les lécher. Le problème, c'est le rayon : ==4 baumes à lèvres sur 5 contiennent un parfum ou un arôme==, que les dermatologues déconseillent sur des lèvres abîmées. Et ++le baume avec SPF est souvent le plus mal noté de la trousse++.",
   publieLe: "2026-11-27",
-  modifieLe: "2026-11-27",
+  modifieLe: "2026-12-17",
   minutes: 7,
   theme: "lèvres gercées",
   motsCles: [
@@ -83,14 +83,14 @@ const article: Article = {
         "D'abord, arrêter de les lécher. La salive s'évapore et emporte l'eau des lèvres avec elle : elles finissent plus sèches qu'avant. Ensuite, sceller l'eau avec un produit épais. L'Académie américaine de dermatologie (AAD) donne une liste claire de ce qui marche ([AAD](https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips)).",
     },
     {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "**Pose un baume plusieurs fois par jour**, et toujours avant de sortir dans le froid.",
-        "**Le soir, mets une couche épaisse** de vaseline ou de baume gras, comme un masque de nuit.",
-        "**Choisis un produit sans parfum ni arôme** tant que les lèvres sont fendues.",
-        "**N'arrache pas les petites peaux** : tu rouvres la gerçure. Laisse le baume les ramollir.",
-        "**Oublie le gommage** sur des lèvres à vif. Il sert à prévenir, une fois par semaine, sur des lèvres en bon état.",
+      type: "etapes",
+      titre: "Les 5 gestes, du matin au soir",
+      etapes: [
+        { titre: "Pose un baume souvent", texte: "Plusieurs fois par jour, et toujours avant de sortir dans le froid.", picto: "flacon" },
+        { titre: "Le soir, une couche épaisse", texte: "De la vaseline ou un baume gras, comme un masque de nuit.", picto: "lune" },
+        { titre: "Choisis sans parfum", texte: "Ni parfum ni arôme tant que les lèvres sont fendues.", picto: "liste" },
+        { titre: "N'arrache pas les petites peaux", texte: "Tu rouvres la gerçure. Laisse le baume les ramollir.", picto: "alerte" },
+        { titre: "Oublie le gommage", texte: "Il sert à prévenir, une fois par semaine, sur des lèvres en bon état.", picto: "temps" },
       ],
     },
     {
@@ -125,7 +125,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "La vaseline est un cas à part. C'est l'occlusif le mieux prouvé, et l'AAD la recommande en premier. Cosme Check la classe orange, comme les huiles et cires minérales, pour son origine pétrolière : ++le débat porte sur l'environnement, pas sur tes lèvres++. On l'explique en détail dans notre article sur la [peau sèche du visage](/blog/peau-seche-visage).",
+        "La vaseline est un cas à part. C'est l'occlusif le mieux prouvé, et l'AAD la recommande en premier. Cosme Check la classe orange, comme les huiles et cires minérales, pour son origine pétrolière : ++le débat porte sur l'environnement, pas sur tes lèvres++. Attention au pot que tu prends : certains ajoutent du BHT, et [on a comparé leurs listes](/blog/vaseline). Pour le visage, vois la [peau sèche](/blog/peau-seche-visage).",
     },
 
     { type: "h2", texte: "Pourquoi ton baume à lèvres picote-t-il ?" },
