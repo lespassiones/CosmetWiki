@@ -14,13 +14,13 @@ import type { Article } from "@/contenu/articles";
 const article: Article = {
   slug: "cerave-creme-hydratante",
   titre: "Crème CeraVe : laquelle choisir ? On a lu 8 formules, et les « Intensif » perdent 4 points",
-  titreSeo: "CeraVe crème hydratante : laquelle choisir ?",
+  titreSeo: "CeraVe crème hydratante visage : avis, 8 notes",
   resume:
-    "8 crèmes CeraVe lues et notées, et ce que disent les tests de Que Choisir et Test-Achats : la SPF 50 mesurée autour de SPF 20 en 2026.",
+    "Notre avis sur la crème hydratante visage CeraVe : 8 formules lues et notées, et ce que disent Que Choisir et Test-Achats sur la SPF 50.",
   chapo:
     "La meilleure crème CeraVe dépend de ta peau. Mais les formules les plus simples sont les mieux notées : le **Gel-crème Oil Control**, la **Crème hydratante visage** et le **Lait Hydratant**, de 12,12 à 12,34 sur 20. Les versions « Intensif » et celles avec SPF tombent sous 8. On a lu les huit listes pour te dire pourquoi, et ++quand le moins bien noté reste le bon choix++.",
   publieLe: "2026-10-28",
-  modifieLe: "2026-11-11",
+  modifieLe: "2026-12-18",
   minutes: 7,
   theme: "cerave crème hydratante",
   motsCles: [

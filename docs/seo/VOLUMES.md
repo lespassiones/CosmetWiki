@@ -923,3 +923,25 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | embryolisse avis | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 15/12 |
 
 Suggestions Google du jour : « vaseline levre / sur plaie / action / officinale / sur le visage / danger / en tube / pharmacie » ; « vaseline danger cancer / visage / lèvre / bébé » ; « vaseline composition pétrole / chimique » ; « vaseline est elle hydratante » ; « vaseline ou cicalfate / homeoplasmine / labello ».
+
+## 2026-12-18 : huile de douche (famille routines)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, zones non élargies, bouton de langue non retenté). Deux séries, 28 requêtes ; « the ordinary routine », « lipikar huile lavante » et « huile lavante bébé » sans ligne rendue ou sans volume.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| huile de douche, huile lavante | 1 k à 10 k | 0 % | 0 % | élevée | **sujet du jour** (`huile-de-douche`) |
+| gel douche dove, gel douche le petit marseillais | 1 k à 10 k | 0 % | 0 % | élevée | marques notées dans le corps |
+| the ordinary niacinamide | 1 k à 10 k | 0 % | 0 % | élevée | piste ingrédient (« niacinamide ordinary », suggestion neuve du jour) |
+| gel douche peau sèche, gel douche sans savon, crème lavante, huile de douche nuxe, huile de douche avene | 100 à 1 k | 0 % | 0 % | élevée | |
+| crème solaire ski | 100 à 1 k | **+900 %** | 0 % | élevée | piste de saison (vacances de ski) |
+| crème solaire montagne | 100 à 1 k | 0 % | 0 % | élevée | |
+| routine peau mixte | 100 à 1 k | **+900 %** | 0 % | élevée | confirme le 06/11 |
+| the ordinary avis | 100 à 1 k | 0 % | 0 % | élevée | |
+| gel douche hiver | 10 à 100 | +900 % | +900 % | élevée | |
+| routine the ordinary, the ordinary peau grasse, the ordinary peau sèche, routine skincare ado, gel douche peau qui gratte, gel douche ou huile de douche, huile de douche peau sèche, huile de douche le petit marseillais, huile lavante atoderm | 10 à 100 | | | | |
+| routine hiver peau | aucun volume | | | | |
+
+Suggestions Google du jour : « huile de douche bioderma / rituals / svr / l'occitane / uriage / dexeryl / la roche posay » ; « huile de douche et gel douche difference », « avant ou apres gel douche », « remplace gel douche », « c'est un gel douche » ; « huile de douche pour peau tres seche / bebe / homme » ; « huile lavante svr / uriage / la roche posay / bioderma / avene / syndet ».
+
+Premiers résultats sur « huile de douche ou gel douche » (recherche web) : pages Dove, Aroma-Zone, Futura (comparatif), boutiques (Notino, Greenweez, Pharmashopi), meilleurtest.fr ; aucun ne lit les listes de plusieurs marques.

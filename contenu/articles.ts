@@ -116,6 +116,7 @@ import typologyAvis from "./articles/typology-avis";
 import panthenol from "./articles/panthenol";
 import solDeJaneiroAvis from "./articles/sol-de-janeiro-avis";
 import vaseline from "./articles/vaseline";
+import huileDeDouche from "./articles/huile-de-douche";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -525,6 +526,7 @@ export const ARTICLES: readonly Article[] = [
   panthenol,
   solDeJaneiroAvis,
   vaseline,
+  huileDeDouche,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,
