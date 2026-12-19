@@ -945,3 +945,19 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 Suggestions Google du jour : « huile de douche bioderma / rituals / svr / l'occitane / uriage / dexeryl / la roche posay » ; « huile de douche et gel douche difference », « avant ou apres gel douche », « remplace gel douche », « c'est un gel douche » ; « huile de douche pour peau tres seche / bebe / homme » ; « huile lavante svr / uriage / la roche posay / bioderma / avene / syndet ».
 
 Premiers résultats sur « huile de douche ou gel douche » (recherche web) : pages Dove, Aroma-Zone, Futura (comparatif), boutiques (Notino, Greenweez, Pharmashopi), meilleurtest.fr ; aucun ne lit les listes de plusieurs marques.
+
+## 2026-12-19 : cold cream (famille routines)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, zones non élargies, bouton de langue non retenté). Une série, 10 requêtes ; « crème cold cream visage » et « stick lèvres montagne » sans volume.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| cold cream, cold cream avène | 1 k à 10 k | 0 % | 0 % | élevée | **sujet du jour** (`cold-cream`) |
+| crème mixa, mixa crème visage | 1 k à 10 k | 0 % | 0 % | élevée | piste marque de grande surface (comme `cien-lidl`, `revitalift`) |
+| nuxe rêve de miel | 1 k à 10 k | 0 % | 0 % | élevée | piste marque, lèvres et mains en hiver |
+| crème visage hiver, crème visage froid, crème grand froid | 10 à 100 | **+900 %** | 0 % | élevée | génériques, trop petites |
+| crème cold cream visage, stick lèvres montagne | aucun volume | | | | |
+
+Suggestions Google du jour : « cold cream avene composition / avis / 100ml / mains / bebe / 40 ml » ; « cold cream gilbert / uriage / la roche posay / cooper / codex / mustela / weleda » ; « cold cream c'est quoi » ; « cold cream visage et corps / avene / weleda / bebe / enfant / bio » ; « soin peau seche visage », « peau seche visage que faire ».
+
+Premiers résultats sur « cold cream avène avis composition » (recherche web) : Vidal, Que Choisir (comparatifs crème mains et ingrédients indésirables), pharmacies en ligne, INCIDecoder, Skincarisma, ConsoBaby ; aucun ne compare la gamme Avène ni les autres marques.

@@ -35,7 +35,7 @@ const article: Article = {
   chapo:
     "Les premiers chiffres du code-barres d'une crème ne disent pas où elle a été fabriquée. Ils disent où la marque a pris son code. Mais ces 13 chiffres servent à autre chose de bien plus utile : retrouver la bonne liste d'ingrédients.",
   publieLe: "2026-12-12",
-  modifieLe: "2026-12-12",
+  modifieLe: "2026-12-19",
   minutes: 3,
   theme: "Code-barres",
   motsCles: [
@@ -112,11 +112,11 @@ const article: Article = {
       titre: "Un seul nom, trois notes",
       sur: 20,
       barres: [
-        { libelle: "Cicaplast Baume B5+", valeur: 12.27 },
+        { libelle: "Cicaplast Baume B5+", valeur: 12.29 },
         { libelle: "Cicaplast Baume B5 (40 ml)", valeur: 11.54 },
-        { libelle: "Cicaplast Baume B5+ SPF 50 (40 ml)", valeur: 7.69 },
+        { libelle: "Cicaplast Baume B5+ SPF 50 (40 ml)", valeur: 7.67 },
       ],
-      legende: "Base Cosme Check, notes relevées le 2026-12-12.",
+      legende: "Base Cosme Check, notes relevées le 2026-12-19.",
     },
     {
       type: "appli",
@@ -174,9 +174,9 @@ const article: Article = {
     },
   ],
   notes: [
-    { produit: "La Roche-Posay, Cicaplast Baume B5+", ean: "3337875816847", note: 12.27, releveeLe: "2026-12-12" },
-    { produit: "La Roche-Posay, Cicaplast Baume B5 (40 ml)", ean: "3337872412998", note: 11.54, releveeLe: "2026-12-12" },
-    { produit: "La Roche-Posay, Cicaplast Baume B5+ SPF 50 (40 ml)", ean: "3337875876940", note: 7.69, releveeLe: "2026-12-12" },
+    { produit: "La Roche-Posay, Cicaplast Baume B5+", ean: "3337875816847", note: 12.29, releveeLe: "2026-12-19" },
+    { produit: "La Roche-Posay, Cicaplast Baume B5 (40 ml)", ean: "3337872412998", note: 11.54, releveeLe: "2026-12-19" },
+    { produit: "La Roche-Posay, Cicaplast Baume B5+ SPF 50 (40 ml)", ean: "3337875876940", note: 7.67, releveeLe: "2026-12-19" },
   ],
 };
 

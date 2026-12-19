@@ -20,7 +20,7 @@ const article: Article = {
   chapo:
     "Une peau de visage qui tire en hiver manque surtout de gras pour retenir son eau : le froid dehors et le chauffage dedans fragilisent sa couche protectrice. Le bon réflexe tient en deux gestes, une crème qui attire et garde l'eau, et le soir une fine couche de vaseline sur les zones qui tirent. Mais en rayon, ++trois produits « peau sèche » sur quatre contiennent du parfum++.",
   publieLe: "2026-10-26",
-  modifieLe: "2026-12-05",
+  modifieLe: "2026-12-19",
   minutes: 9,
   theme: "peau sèche visage",
   motsCles: [
@@ -226,14 +226,14 @@ const article: Article = {
 
     { type: "h2", texte: "Quelle routine pour une peau sèche en hiver ?" },
     {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "**Le soir, nettoie en douceur** : un lait, une huile ou un gel sans savon, à l'eau tiède, sans frotter.",
-        "**Applique ta crème sur une peau encore un peu humide** : la glycérine a de l'eau à retenir.",
-        "**Deux ou trois soirs par semaine**, pose une fine couche de vaseline sur les zones qui tirent.",
-        "**Le matin**, de l'eau tiède suffit souvent, puis ta crème et une [crème solaire](/blog/spf-50-visage-7-erreurs) : le SPF (l'indice de protection contre les coups de soleil) compte aussi en hiver, surtout à la montagne.",
-        "**Les lèvres** : un baume à chaque sortie dans le froid.",
+      type: "etapes",
+      titre: "La peau sèche en hiver, en 5 gestes",
+      etapes: [
+        { titre: "Le soir, nettoie en douceur", texte: "Un lait, une huile ou un gel sans savon, à l'eau tiède, sans frotter.", picto: "lune" },
+        { titre: "Crème sur peau humide", texte: "La glycérine a de l'eau à retenir.", picto: "goutte" },
+        { titre: "Vaseline, 2 ou 3 soirs", texte: "Une fine couche sur les zones qui tirent.", picto: "flacon" },
+        { titre: "Le matin, crème et SPF", texte: "Le SPF, l'indice anti coups de soleil, compte aussi en hiver, surtout à la [montagne](/blog/spf-50-visage-7-erreurs).", picto: "soleil" },
+        { titre: "Avant de sortir dans le froid", texte: "Un baume sur les lèvres, un [cold cream](/blog/cold-cream) sur les joues qui tirent.", picto: "main" },
       ],
     },
     {
@@ -268,9 +268,9 @@ const article: Article = {
         "Raccourcis les douches chaudes, nettoie ton visage avec un produit doux sans savon, puis applique une crème à la glycérine sur la peau encore humide. Le soir, deux ou trois fois par semaine, ajoute une fine couche de vaseline sur les zones qui tirent. Préfère les crèmes sans parfum et garde la crème solaire le matin.",
     },
     {
-      question: "Peau sèche ou déshydratée : comment faire le test ?",
+      question: "Soin peau sèche visage : lequel choisir ?",
       reponse:
-        "Regarde ta peau en milieu de journée, sans rien mettre après le nettoyage du matin. Si elle ne brille nulle part et reste rugueuse, elle est plutôt sèche. Si elle brille sur le front ou le nez mais tire sur les joues, elle est plutôt déshydratée. Beaucoup de peaux sont un peu les deux en hiver.",
+        "Une crème qui associe un humectant, comme la glycérine, et un corps gras qui garde l'eau, comme le beurre de karité, la cire d'abeille ou la vaseline. Préfère une liste sans parfum. Dans le froid, un cold cream protège les joues ; regarde quand même sa liste, car certains contiennent du BHT, classé rouge.",
     },
     {
       question: "Slugging : vaseline ou crème Nivea ?",
