@@ -961,3 +961,25 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 Suggestions Google du jour : « cold cream avene composition / avis / 100ml / mains / bebe / 40 ml » ; « cold cream gilbert / uriage / la roche posay / cooper / codex / mustela / weleda » ; « cold cream c'est quoi » ; « cold cream visage et corps / avene / weleda / bebe / enfant / bio » ; « soin peau seche visage », « peau seche visage que faire ».
 
 Premiers résultats sur « cold cream avène avis composition » (recherche web) : Vidal, Que Choisir (comparatifs crème mains et ingrédients indésirables), pharmacies en ligne, INCIDecoder, Skincarisma, ConsoBaby ; aucun ne compare la gamme Avène ni les autres marques.
+
+## 2026-12-20 : Embryolisse (famille comparatifs), dimanche
+
+Planificateur, **« Trouver de nouveaux mots clés »**, zone **France seule**, langue **French** (réglages affichés par défaut, « France · French », zones non élargies). Dix mots de départ sur la famille la moins fournie (comparatifs) : embryolisse avis, embryolisse dupe, crème mixa, nuxe rêve de miel, meilleure eau micellaire, dupe crème, crème visage pharmacie, weleda skin food, crème de la mer, meilleur baume à lèvres. 1 426 idées, 101 lignes lues.
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| embryolisse avis, avis embryolisse, avis sur embryolisse | 1 k à 10 k | 0 % | 0 % | élevée | **sujet du jour** (`embryolisse-avis`), confirme le 15/12 en French |
+| crème mixa, creme mixa visage, mixa crème visage, crème visage mixa, creme hydratante mixa | 1 k à 10 k | 0 % | 0 % | élevée | piste marque de grande surface |
+| mixa creme corps, crème corps mixa, creme mixa autobronzante, creme bronzante mixa, effet soleil mixa | 1 k à 10 k | 0 % | 0 % à +900 % | élevée | autobronzant Mixa : piste d'été |
+| nuxe rêve de miel, reve de miel nuxe, nuxe baume a levres, baume a levres nuxe | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 19/12 |
+| weleda skin food, skinfood weleda | 1 k à 10 k | 0 % | 0 % | élevée | 16,1 à 16,4 dans la base, peu de contraste |
+| creme la mer | 1 k à 10 k | **+900 %** | 0 % | élevée | |
+| crème de la mer, la mer creme, la crème de la mer | 100 à 1 k | 0 % à +900 % | 0 % | élevée | |
+| meilleure eau micellaire, crème visage pharmacie (+900 %) | 100 à 1 k | | | élevée | |
+| meilleur baume à lèvres, meilleur baume a levre (+900 %), meilleur baume à lèvre pharmacie | 100 à 1 k | | | élevée | piste comparatif d'hiver |
+| mixa expert peau sensible, mixa intensif peaux sèches | 100 à 1 k | 0 % | 0 % | élevée | |
+| embryolisse dupe, dupe crème | non rendus | | | | trop petits |
+
+Suggestions Google du jour : « embryolisse avis dermatologue / forum / composition / peau grasse / creme / trustpilot » ; « embryolisse c'est quoi » ; « embryolisse ou erborian / kreme / typology / svr », « cerave ou embryolisse », « caudalie ou embryolisse » ; « embryolisse lait crème concentré 75ml / retinol like / matifiant / multi fonctions / leclerc ».
+
+Premiers résultats sur « embryolisse lait-crème concentré avis composition » (recherche web) : Vidal, Pharma GDD, INCIDecoder, Que Choisir, Notino ; aucun ne compare la gamme ni d'autres crèmes.

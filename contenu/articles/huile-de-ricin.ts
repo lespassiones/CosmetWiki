@@ -36,7 +36,7 @@ const article: Article = {
   chapo:
     "L'huile de ricin est un ingrédient sûr, classé vert dans l'app. ++Mais aucune étude publiée ne montre qu'elle fait pousser les cils.++ On a lu 20 677 listes qui en contiennent : la surprise est ailleurs.",
   publieLe: "2026-12-06",
-  modifieLe: "2026-12-06",
+  modifieLe: "2026-12-20",
   minutes: 3,
   theme: "Huile de ricin",
   motsCles: [
@@ -64,7 +64,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "C'est l'huile pressée des graines du ricin, une plante tropicale. Sur une étiquette, elle s'appelle *Ricinus Communis Seed Oil*. La graine contient un poison, la ricine, mais il ne passe pas dans l'huile vendue en cosmétique ([Cosmetic Ingredient Review, 2007](https://pubmed.ncbi.nlm.nih.gov/18080873/)).",
+        "C'est l'huile des graines du ricin, une plante tropicale. Sur une étiquette, elle s'appelle *Ricinus Communis Seed Oil*. La graine contient un poison, la ricine, mais il ne passe pas dans l'huile vendue en cosmétique ([Cosmetic Ingredient Review, 2007](https://pubmed.ncbi.nlm.nih.gov/18080873/)).",
     },
     {
       type: "chiffres",
@@ -75,17 +75,12 @@ const article: Article = {
       ],
       legende: "Base Cosme Check, fiches actives, relevé du 2026-12-06.",
     },
-    {
-      type: "p",
-      texte:
-        "Elle est épaisse et brillante : c'est pour ça qu'on la trouve surtout dans les rouges et les baumes, comme la [lanoline](/blog/lanoline) des [lèvres gercées](/blog/levres-gercees).",
-    },
 
     { type: "h2", texte: "Pourquoi un produit « au ricin » peut-il avoir une note basse ?" },
     {
       type: "p",
       texte:
-        "Parce que le ricin a un cousin transformé, le *PEG-40 Hydrogenated Castor Oil*. C'est la même huile, modifiée pour devenir un émulsifiant, qui mélange l'eau et l'huile. Lui est classé orange, et il est encore plus courant.",
+        "Parce que le ricin a un cousin transformé, le *PEG-40 Hydrogenated Castor Oil*. C'est la même huile, modifiée pour devenir un émulsifiant, qui mélange l'eau et l'huile.",
     },
     {
       type: "comparaison",
@@ -96,7 +91,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Exemple avec un sérum cils de grande marque : le ricin n'arrive qu'en 12e place. Avant lui, le PEG-40 et le méthylparabène, un conservateur autorisé jusqu'à 0,4 % ([règlement (CE) 1223/2009](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32009R1223), annexe V) mais classé rouge par l'app.",
+        "Dans ce sérum cils de grande marque, le ricin n'arrive qu'en 12e place. Avant lui, le PEG-40 et le méthylparabène, un conservateur autorisé jusqu'à 0,4 % ([règlement (CE) 1223/2009](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32009R1223), annexe V) mais classé rouge par l'app.",
     },
     {
       type: "inci",
@@ -134,7 +129,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Rien ne le prouve : nous n'avons trouvé aucun essai clinique publié. Elle gaine les cils et les fait briller, ce qui les rend plus visibles. Les soins cils au ricin sont d'ailleurs bien notés : médiane 16,49 contre 12,25 sans.",
+        "Rien ne le prouve : nous n'avons trouvé aucun essai clinique publié. Elle gaine les cils et les fait briller, ce qui les rend plus visibles.",
     },
     {
       type: "barres",
@@ -152,7 +147,25 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Les sérums qui allongent vraiment misent souvent sur autre chose : un analogue de prostaglandine, cousin de collyres pour le glaucome. Notre base en compte dans 36 soins cils. L'Anses a reçu en 2025 le cas d'un changement de couleur des yeux ([Anses, 2025](https://www.anses.fr/en/content/eyelash-growth-serums-may-change-your-eye-colour)).",
+        "Les sérums qui allongent vraiment misent souvent sur un analogue de prostaglandine, cousin de collyres pour le glaucome. L'Anses a reçu en 2025 le cas d'un changement de couleur des yeux ([Anses, 2025](https://www.anses.fr/en/content/eyelash-growth-serums-may-change-your-eye-colour)).",
+    },
+
+    { type: "h2", texte: "Huile de ricin sur le visage : rides, taches, cernes ?" },
+    {
+      type: "p",
+      texte:
+        "Elle nourrit les zones sèches, mais aucune étude publiée ne montre qu'elle efface rides, taches ou cernes. Contre les taches, mise sur [la crème solaire](/blog/spf-50-visage-7-erreurs).",
+    },
+    {
+      type: "comparaison",
+      avant: {
+        titre: "Ce qu'on lit en ligne",
+        points: ["Elle efface les rides.", "Elle éclaircit les taches brunes.", "Elle dégonfle poches et cernes."],
+      },
+      apres: {
+        titre: "Ce qu'elle fait vraiment",
+        points: ["Elle nourrit et adoucit la peau sèche.", "Son film brillant lisse l'aspect, pas la ride.", "Aucune étude sur les taches ou les cernes."],
+      },
     },
 
     { type: "h2", texte: "Comment utiliser l'huile de ricin sur les cils ?" },
