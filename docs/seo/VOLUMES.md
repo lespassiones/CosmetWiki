@@ -983,3 +983,23 @@ Planificateur, **« Trouver de nouveaux mots clés »**, zone **France seule**, 
 Suggestions Google du jour : « embryolisse avis dermatologue / forum / composition / peau grasse / creme / trustpilot » ; « embryolisse c'est quoi » ; « embryolisse ou erborian / kreme / typology / svr », « cerave ou embryolisse », « caudalie ou embryolisse » ; « embryolisse lait crème concentré 75ml / retinol like / matifiant / multi fonctions / leclerc ».
 
 Premiers résultats sur « embryolisse lait-crème concentré avis composition » (recherche web) : Vidal, Pharma GDD, INCIDecoder, Que Choisir, Notino ; aucun ne compare la gamme ni d'autres crèmes.
+
+## 2026-12-21 : Topicrem (famille buzz)
+
+Planificateur, **« Obtenir le volume de recherche et les prévisions »**, zone **France seule**, langue **toutes les langues** (réglages affichés par défaut, non élargis ; la langue n'a pas été retentée ce jour).
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| topicrem | 10 k à 100 k | 0 % | 0 % | élevée | **sujet du jour** (`topicrem-avis`) |
+| topicrem ac control | 100 à 1 k | 0 % | 0 % | élevée | |
+| topicrem avis | 100 à 1 k | 0 % | 0 % | moyenne | |
+| topicrem ac | 10 à 100 | 0 % | 0 % | élevée | |
+| it cosmetics cc cream | 1 k à 10 k | 0 % | 0 % | élevée | piste buzz (Marie Claire, 19/12 : « vendue toutes les 12 secondes ») ; 45 fiches CC+ de 1,59 à 8,06 |
+| cc crème | 1 k à 10 k | **+900 %** | 0 % | élevée | |
+| note yuka cosmétique | 10 à 100 | 0 % | 0 % | faible | |
+| yuka 100 100 | 10 à 100 | 0 % | 0 % | moyenne | |
+| crème 100 yuka, cc creme it cosmetics | non rendus | | | | |
+
+Suggestions Google du jour : « topicrem ac control avis / serum / soin matifiant / gel nettoyant / sérum intensif / soin equilibrant / creme hydratante compensatrice » ; « topicrem est ce une bonne marque », « topicrem est pour quel type de peau », « topicrem est fabriqué où », « topicrem est il eclaircissant » ; « topicrem mela / ultra hydratant / cica / da protect ».
+
+Premiers résultats sur « topicrem avis ac control soin équilibrant » (recherche web) : pharmacies en ligne (Pharma GDD, Pharmao, Easypara, Redcare), Vidal, Que Choisir, Skinsort ; aucun ne compare la gamme ni n'explique la note Yuka.

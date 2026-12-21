@@ -39,8 +39,8 @@ const article: Article = {
   chapo:
     "Le meilleur sérum vitamine C, c'est celui qui met la vitamine C en haut de sa liste, et le parfum nulle part. On a lu les 858 sérums de notre base : ==sans parfum, leur note médiane est de 16,09 ; avec, elle tombe à 11,9==. Et en chemin, on a trouvé ++un sérum de pharmacie et un sérum de supermarché qui partagent 25 ingrédients++.",
   publieLe: "2026-11-28",
-  modifieLe: "2026-11-28",
-  minutes: 7,
+  modifieLe: "2026-12-21",
+  minutes: 8,
   theme: "sérum vitamine C",
   motsCles: [
     "sérum vitamine c",
@@ -169,7 +169,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Dans le même groupe, deux sérums font autrement. Le *LiftActiv 16 % Vitamine C Pure* de Vichy n'a ni parfum ni alcool : 12,21. Le *Skin Renewing Vitamin C* de CeraVe n'a pas de parfum non plus : 12,08. La marque a d'autres bonnes listes, comparées dans notre article sur la [crème hydratante CeraVe](/blog/cerave-creme-hydratante). Les deux restent pénalisés par d'autres ingrédients jaunes ou orange.",
+        "Dans le même groupe, le *LiftActiv* de Vichy et le sérum [CeraVe](/blog/cerave-creme-hydratante) n'ont pas de parfum : 12,21 et 12,08. D'autres ingrédients jaunes ou orange les retiennent.",
     },
     {
       type: "cta",
@@ -177,12 +177,28 @@ const article: Article = {
         "Ton sérum vitamine C, scanne-le : Cosme Check te dit en dix secondes s'il contient du parfum, de l'alcool, et où se cache la vitamine C.",
     },
 
-    { type: "h2", texte: "Les sérums vitamine C notés, du meilleur au moins bon" },
+    { type: "h2", texte: "Meilleur sérum vitamine C en pharmacie : lequel choisir ?" },
     {
       type: "p",
       texte:
-        "Voici treize sérums que l'on trouve en pharmacie, en parfumerie ou en grande surface, du Québec à la Belgique. La note lit toute la formule, pas seulement la vitamine C.",
+        "En pharmacie et en parapharmacie, le meilleur sérum vitamine C de notre sélection est le Caudalie Vinergetic C+. Avec du parfum, la note tombe sous 8.",
     },
+    {
+      type: "barres",
+      titre: "Six sérums de pharmacie, six notes",
+      sur: 20,
+      barres: [
+        { libelle: "Caudalie, Vinergetic C+", valeur: 16.63 },
+        { libelle: "Vichy, LiftActiv 16 % Vitamine C Pure", valeur: 12.21 },
+        { libelle: "CeraVe, Skin Renewing Vitamin C", valeur: 12.08 },
+        { libelle: "SkinCeuticals, C E Ferulic", valeur: 12.03 },
+        { libelle: "Avène, A-Oxitive Sérum (parfum)", valeur: 7.6 },
+        { libelle: "La Roche-Posay, Pure Vitamin C12 (parfum)", valeur: 7.51 },
+      ],
+      legende: "Base Cosme Check, notes relevées le 28/11/2026 et contrôlées le 21/12/2026.",
+    },
+
+    { type: "h2", texte: "Les sérums vitamine C notés, du meilleur au moins bon" },
     {
       type: "tableau",
       entetes: ["Sérum", "Vitamine C (place)", "Parfum", "Note (sur 20)"],

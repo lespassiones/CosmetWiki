@@ -24,7 +24,7 @@ const article: Article = {
   chapo:
     "L'acide hyaluronique est un hydratant : il attire l'eau et la garde à la surface de la peau, qui paraît plus souple et plus lisse. Il ne comble pas les rides comme une injection. Et dans les 5 753 produits de notre base qui l'affichent dans leur nom, ++trois sur quatre contiennent d'abord de la glycérine++.",
   publieLe: "2026-11-03",
-  modifieLe: "2026-11-28",
+  modifieLe: "2026-12-21",
   minutes: 7,
   theme: "acide hyaluronique",
   motsCles: [
@@ -157,13 +157,13 @@ const article: Article = {
         ["Avène, Hyaluron Activ B3 Sérum Concentré Repulpant.", "5e sur 8.", "non.", "16,41 sur 20."],
         ["Vichy, Minéral 89 Gel Sorbet Mat Hydratant.", "11e sur 21.", "non.", "16,34 sur 20."],
         ["Caudalie, Vinohydra Sérum Hyaluronique.", "15e sur 23.", "oui.", "16,31 sur 20."],
-        ["The Ordinary, Hyaluronic Acid 2% + B5.", "2e sur 17.", "non.", "15,93 sur 20."],
         ["CeraVe, Sérum Hydratant à l'Acide Hyaluronique.", "6e sur 24.", "non.", "12,09 sur 20."],
+        ["The Ordinary, Hyaluronic Acid 2% + B5.", "2e sur 17.", "non.", "11,87 sur 20."],
         ["L'Oréal Paris, Revitalift Filler Sérum Revolumisant.", "8e sur 24.", "oui.", "11,52 sur 20."],
         ["Garnier, Hyaluronic Aloe Sérum Repulpant.", "10e sur 15.", "oui.", "11,34 sur 20."],
         ["Nivea, Hyaluron Cellular Filler + Fermeté Crème de Jour FPS 15.", "19e sur 33.", "oui.", "7,6 sur 20."],
       ],
-      legende: "Listes et notes relevées dans la base Cosme Check le 03/11/2026.",
+      legende: "Listes et notes relevées dans la base Cosme Check le 03/11/2026 (The Ordinary relevé à nouveau le 21/12/2026).",
     },
     {
       type: "p",
@@ -245,8 +245,8 @@ const article: Article = {
     {
       produit: "The Ordinary, Hyaluronic Acid 2% + B5 (60 ml)",
       ean: "0769915194982",
-      note: 15.93,
-      releveeLe: "2026-11-03",
+      note: 11.87,
+      releveeLe: "2026-12-21",
     },
     {
       produit: "CeraVe, Sérum Hydratant avec Acide Hyaluronique (30 ml)",
