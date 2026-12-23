@@ -120,6 +120,7 @@ import huileDeDouche from "./articles/huile-de-douche";
 import coldCream from "./articles/cold-cream";
 import embryolisseAvis from "./articles/embryolisse-avis";
 import topicremAvis from "./articles/topicrem-avis";
+import ceramides from "./articles/ceramides";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -533,6 +534,7 @@ export const ARTICLES: readonly Article[] = [
   coldCream,
   embryolisseAvis,
   topicremAvis,
+  ceramides,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,

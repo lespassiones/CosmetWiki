@@ -1003,3 +1003,23 @@ Planificateur, **« Obtenir le volume de recherche et les prévisions »**, zone
 Suggestions Google du jour : « topicrem ac control avis / serum / soin matifiant / gel nettoyant / sérum intensif / soin equilibrant / creme hydratante compensatrice » ; « topicrem est ce une bonne marque », « topicrem est pour quel type de peau », « topicrem est fabriqué où », « topicrem est il eclaircissant » ; « topicrem mela / ultra hydratant / cica / da protect ».
 
 Premiers résultats sur « topicrem avis ac control soin équilibrant » (recherche web) : pharmacies en ligne (Pharma GDD, Pharmao, Easypara, Redcare), Vidal, Que Choisir, Skinsort ; aucun ne compare la gamme ni n'explique la note Yuka.
+
+## 2026-12-23 : céramides (famille ingrédients)
+
+Planificateur, **« Obtenir le volume de recherche et les prévisions »**, zone **France seule**, langue **toutes les langues** (réglages affichés par défaut, non élargis ; la langue n'a pas été retentée ce jour).
+
+| requête | volume | 3 mois | sur un an | concurrence | note |
+|---|---|---|---|---|---|
+| céramide | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 06/12 ; **sujet du jour** (`ceramides`) |
+| céramides | 100 à 1 k | 0 % | 0 % | élevée | confirme |
+| crème céramide | 10 à 100 | 0 % | 0 % | élevée | |
+| cerave céramides, crème allantoine | non rendus | | | | |
+| allantoïne | 1 k à 10 k | 0 % | 0 % | faible | confirme ; prochain ingrédient candidat |
+| allantoine visage | 10 à 100 | 0 % | 0 % | élevée | |
+| aroma zone acide hyaluronique | 1 k à 10 k | 0 % | 0 % | élevée | buzz du 22/12 (sérum 3,5 % « score parfait Yuka », Head Topics) ; marque absente de la base |
+| sérum acide hyaluronique aroma zone | 1 k à 10 k | 0 % | 0 % | élevée | |
+| les petits prodiges | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 05/12 ; crème Repulpante Fermeté 100 sur Yuka (Paris Select Book, 22/12) |
+
+Suggestions Google du jour : « céramides c'est quoi », « ceramide crème visage », « céramides cheveux », « céramides végétales », « céramide np », « céramide bienfaits visage », « céramides aroma zone » ; « creme ceramide mixa / svr / dr jart / cosrx » ; « mixa ceramide protect avis / ingredients » ; « ceramide peau grasse / sèche / noire / sensible ».
+
+Premiers résultats sur « céramide crème visage c'est quoi » (recherche web) : Sephora, Notino, Galeries Lafayette, Lookfantastic, pharmacies en ligne ; aucun ne dit où les céramides sont rangés dans la liste ni combien de produits ont le trio complet.

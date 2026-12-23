@@ -34,7 +34,7 @@ const article: Article = {
   chapo:
     "Une crème « peau sensible » n'est pas forcément sans parfum. Sur 547 crèmes hydratantes qui portent ce mot dans leur nom, ++311 en contiennent++. Bonne nouvelle : ça se repère en dix secondes au dos du tube.",
   publieLe: "2026-12-08",
-  modifieLe: "2026-12-08",
+  modifieLe: "2026-12-23",
   minutes: 3,
   theme: "Crème peau sensible",
   motsCles: [
@@ -150,7 +150,7 @@ const article: Article = {
       titre: "Ta routine peau sensible en 3 gestes",
       etapes: [
         { titre: "Nettoie en douceur", texte: "Un nettoyant sans parfum, de l'eau tiède, et tu tamponnes sans frotter.", picto: "goutte" },
-        { titre: "Hydrate avec une liste courte", texte: "Cherche « parfum » à la fin de la liste : absent, c'est bon signe.", picto: "loupe" },
+        { titre: "Hydrate avec une liste courte", texte: "Sans parfum, et si possible avec des [céramides](/blog/ceramides) : seules 30 crèmes « sensible » sur 600 en ont.", picto: "loupe" },
         { titre: "Teste avant d'adopter", texte: "Une noisette au creux du coude, matin et soir, sept à dix jours.", picto: "temps" },
       ],
     },
@@ -172,6 +172,11 @@ const article: Article = {
       question: "Crème peau sensible pharmacie : laquelle choisir ?",
       reponse:
         "Le rayon ne garantit rien : en pharmacie comme au supermarché, on trouve des crèmes « peau sensible » avec et sans parfum. Retourne le tube, vérifie que « parfum » ou « fragrance » n'apparaît pas, et préfère une liste courte. Toleriane Sensitive et Sensibio Rich, par exemple, n'en contiennent pas. Scanne-le pour voir sa note.",
+    },
+    {
+      question: "Quelle crème hydratante pour peau sensible ?",
+      reponse:
+        "Une crème sans parfum, à la liste courte, qui garde l'eau dans la peau : glycérine en haut de liste, et si possible des céramides, les lipides qui tiennent la peau. Dans notre base, le soin de nuit apaisant Nivea (16,58) coche ces cases, sans parfum. Teste-la une semaine au creux du coude.",
     },
     {
       question: "Crème visage peau sensible sans parfum : comment la reconnaître ?",
