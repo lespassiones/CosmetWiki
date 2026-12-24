@@ -18,7 +18,7 @@ import type { ZodType } from "zod";
 /**
  * Extracts a JSON object from an LLM response that may be wrapped in
  * markdown fences (```json ... ```) or include leading/trailing prose.
- * Same as `extractJsonObject` in lib/ai/webSearch.ts but reusable.
+ * Reusable by every LLM caller.
  */
 function extractJsonBlock(text: string): unknown {
   const trimmed = text.trim();
