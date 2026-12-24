@@ -14,6 +14,10 @@ for (const { source, headers: liste } of headers) {
   const lignes = liste.flatMap(({ key, value }) => (key === "Cache-Control" ? [`! ${key}`, `${key}: ${value}`] : [`${key}: ${value}`]));
   regles.push(`${chemin}\n${lignes.map((l) => `  ${l}`).join("\n")}`);
 }
+// Sans « utf-8 », un lecteur de llms.txt peut abîmer les accents.
+for (const [motif, type] of [["/*.txt", "text/plain"], ["/*.html", "text/html"], ["/*.js", "application/javascript"]]) {
+  regles.push(`${motif}\n  ! Content-Type\n  Content-Type: ${type}; charset=utf-8`);
+}
 regles.push("https://cosmecheck.mrenabler.workers.dev/*\n  X-Robots-Tag: noindex, nofollow");
 for (const l of regles.join("\n").split("\n")) if (l.length > 2000) throw new Error("Ligne de _headers au-delà de 2 000 caractères");
 writeFileSync(".open-next/assets/_headers", regles.join("\n\n") + "\n");
