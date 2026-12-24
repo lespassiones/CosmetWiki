@@ -1023,3 +1023,26 @@ Planificateur, **« Obtenir le volume de recherche et les prévisions »**, zone
 Suggestions Google du jour : « céramides c'est quoi », « ceramide crème visage », « céramides cheveux », « céramides végétales », « céramide np », « céramide bienfaits visage », « céramides aroma zone » ; « creme ceramide mixa / svr / dr jart / cosrx » ; « mixa ceramide protect avis / ingredients » ; « ceramide peau grasse / sèche / noire / sensible ».
 
 Premiers résultats sur « céramide crème visage c'est quoi » (recherche web) : Sephora, Notino, Galeries Lafayette, Lookfantastic, pharmacies en ligne ; aucun ne dit où les céramides sont rangés dans la liste ni combien de produits ont le trio complet.
+
+
+## 2026-12-24 : liste INCI (famille pratique)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (le bouton de langue est grisé sur la page des résultats ; zones non élargies ce jour).
+
+| Requête | Volume mensuel | Trois mois | Un an | Concurrence | Remarque |
+|---|---|---|---|---|---|
+| inci | 1 k à 10 k | 0 % | 0 % | faible | confirme le 19/10 ; **sujet du jour** (`liste-inci`) ; une part de la demande vise l'app INCI Beauty |
+| liste inci | 100 à 1 k | 0 % | 0 % | faible | confirme |
+| inci c est quoi, inci cosmétique, composition cosmétique | 10 à 100 | | | faible | |
+| aqua parfum | 100 à 1 k | 0 % | 0 % | élevée | intention parfum (le produit), pas la liste |
+| lire étiquette cosmétique, ordre des ingrédients cosmétique | aucun volume | | | | |
+| application cosmétique | 100 à 1 k | 0 % | 0 % | faible | confirme le 19/10 et le 25/10 |
+| cadeau beauté | 100 à 1 k | 0 % | 0 % | élevée | |
+| trousse de toilette | 10 k à 100 k | 0 % | 0 % | élevée | intention d'achat (la trousse elle-même), pas un sujet |
+| scanner produit beauté | 10 à 100 | | | faible | |
+| quelcosmetic avis | 10 à 100 | -100 % | -100 % | | |
+| application scanner cosmétique, skincare enfant, routine skincare enfant, cosmétique enfant | aucun volume | | | | les enfants et la beauté (Le Devoir, 22/12) restent sans volume mesurable |
+
+Suggestions Google du jour : « inci beauty », « inci application », « inci naturel », « inci def » ; « liste inci cosmétique / analyse / def / pdf » ; « comment lire une liste inci » ; « inci c'est quoi ».
+
+Premiers résultats sur « liste INCI c'est quoi comment lire » (recherche web) : consoGlobe, Futura, Greenweez, L'info durable, Cosmébio : des règles générales, aucune liste réellement comptée, aucun ne se sert du parfum comme repère chiffré.

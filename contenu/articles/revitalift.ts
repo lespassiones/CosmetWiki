@@ -35,7 +35,7 @@ const article: Article = {
   chapo:
     "Dans la gamme Revitalift de L'Oréal, ce n'est pas le nom Laser ou Filler qui fait la note, c'est le flacon. ==Les sérums ont une note médiane de 11,44, les crèmes de jour 7,56 (notes sur 20).== ++Et le mot « Laser » ne désigne aucun ingrédient.++",
   publieLe: "2026-11-24",
-  modifieLe: "2026-12-15",
+  modifieLe: "2026-12-24",
   minutes: 7,
   theme: "revitalift",
   motsCles: [
@@ -76,7 +76,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "C'est le même schéma que chez Nivea, où [les crèmes de nuit Q10 ont deux fois la note des crèmes de jour](/blog/nivea-q10). Mais ici, la raison est différente : il n'y a presque jamais de filtre solaire en cause. Et la boîte bleue de Nivea, elle, se contente de 21 ingrédients ([on les a lus un par un](/blog/creme-nivea-composition)).",
+        "C'est le même schéma que chez Nivea, où [les crèmes de nuit Q10 ont deux fois la note des crèmes de jour](/blog/nivea-q10). Même chose chez Cien, la marque de Lidl : [la crème de nuit Q10 double la note de celle de jour](/blog/cien-lidl). Mais ici, la raison est différente : il n'y a presque jamais de filtre solaire en cause. Et la boîte bleue de Nivea, elle, se contente de 21 ingrédients ([on les a lus un par un](/blog/creme-nivea-composition)).",
     },
 
     { type: "h2", texte: "Pourquoi les crèmes Revitalift sont-elles moins bien notées que les sérums ?" },

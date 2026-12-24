@@ -32,7 +32,7 @@ const article: Article = {
   chapo:
     "Oui, Cien est une bonne marque pour le visage : dans notre base, ses crèmes visage ont une note médiane plus haute que celles de Nivea, La Roche-Posay, Avène ou CeraVe. Mais il y a un piège. ++Dès qu'une crème Cien contient un filtre solaire, sa note est divisée par deux.++",
   publieLe: "2026-11-18",
-  modifieLe: "2026-11-18",
+  modifieLe: "2026-12-24",
   minutes: 7,
   theme: "cien lidl",
   motsCles: [
@@ -61,6 +61,15 @@ const article: Article = {
       type: "p",
       texte:
         "Pour les soins du visage et des mains, oui, si on juge la liste des ingrédients. Cien est la marque de cosmétiques de Lidl. Notre base en compte ==1 797 fiches==, vendues en France, en Belgique, en Suisse et ailleurs en Europe. On les a toutes relues le 18/11/2026, rayon par rayon.",
+    },
+    {
+      type: "chiffres",
+      elements: [
+        { valeur: 1797, libelle: "produits Cien lus dans notre base" },
+        { valeur: 16.15, libelle: "note médiane de ses crèmes visage" },
+        { valeur: 12.05, libelle: "note médiane de tout le rayon crèmes visage" },
+      ],
+      legende: "Base Cosme Check, fiches actives, notes médianes, relevé du 2026-11-18.",
     },
     {
       type: "p",
