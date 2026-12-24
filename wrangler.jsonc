@@ -8,17 +8,16 @@
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "cosmecheck" }],
   "images": { "binding": "IMAGES" },
   "version_metadata": { "binding": "VERSION" },
-  "workers_dev": true,
+  "workers_dev": false,
   "preview_urls": false,
   "observability": { "enabled": true },
-  // À la bascule : décommenter, et passer workers_dev à false.
-  // "routes": [
-  //   { "pattern": "www.cosme-check.com", "custom_domain": true },
-  //   { "pattern": "cosme-check.com", "custom_domain": true }
-  // ],
-  // À la bascule aussi, une fois les crons de Vercel arrêtés (sinon les relances bêta partent deux fois).
-  // Heures UTC, comme chez Vercel. Attention : chez Cloudflare 1 = dimanche, d'où MON.
-  // "triggers": { "crons": ["0 8 * * *", "0 3 * * MON"] },
+  // Les enregistrements DNS « proxied » de la zone amènent les visiteurs ici ; le domaine nu renvoie vers www (règle de zone).
+  "routes": [
+    { "pattern": "www.cosme-check.com/*", "zone_name": "cosme-check.com" },
+    { "pattern": "cosme-check.com/*", "zone_name": "cosme-check.com" }
+  ],
+  // Heures UTC. Attention : chez Cloudflare 1 = dimanche, d'où MON.
+  "triggers": { "crons": ["0 8 * * *", "0 3 * * MON"] },
   // Lien « voir la fiche » des mails internes (app/api/marques).
   "vars": { "ADMIN_APP_URL": "https://admin.cosme-check.com" },
   "secrets": {

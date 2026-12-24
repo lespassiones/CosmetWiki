@@ -470,7 +470,7 @@ git push
 npm run seo:publie -- <adresses des pages créées ou retouchées>
 ```
 
-Le commit se termine par la ligne `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. Vercel met en ligne au push. `seo:publie` attend que les pages répondent, puis les annonce à Bing par IndexNow (pour une page retouchée, ajoute `--contient "<une phrase neuve>"`). Google, lui, lit le plan du site, et l'étape 7 lui demande en plus de passer.
+Le commit se termine par la ligne `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. Le PC met en ligne sur Cloudflare dans les 25 minutes qui suivent le push (tâche Windows `Hermes\sites`, toutes les 10 minutes). `seo:publie` attend que les pages répondent, puis les annonce à Bing par IndexNow (pour une page retouchée, ajoute `--contient "<une phrase neuve>"`). Google, lui, lit le plan du site, et l'étape 7 lui demande en plus de passer.
 
 ### 7. Demander l'indexation à Google
 

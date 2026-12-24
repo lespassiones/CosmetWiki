@@ -18,8 +18,8 @@
  *
  * Annoncer une page avant qu'elle soit en ligne fait explorer une 404, que le
  * moteur retient. Or un push sur main ne met la page en ligne qu'une fois le
- * deploiement Vercel termine, une a quelques minutes plus tard. Ce script
- * interroge donc chaque adresse toutes les 20 secondes, 12 minutes au plus
+ * deploiement Cloudflare termine par le PC, 10 a 30 minutes plus tard. Ce script
+ * interroge donc chaque adresse toutes les 20 secondes, 40 minutes au plus
  * (`--minutes` pour changer), et n'annonce que ce qui repond 200.
  *
  * ## `--contient` pour un article retravaille
@@ -62,7 +62,7 @@ const INTERVALLE_MS = 20 * 1000;
 const args = process.argv.slice(2);
 const contient = option(args, 'contient', null);
 const aBlanc = args.includes('--dry-run');
-const minutes = Number.parseFloat(option(args, 'minutes', '12'));
+const minutes = Number.parseFloat(option(args, 'minutes', '40'));
 const demandes = positionnels(args, ['contient', 'minutes']);
 
 /** Les hotes qui designent ce site ; tous sont ramenes a `SITE`. */
@@ -131,7 +131,7 @@ function lancerIndexNow(adresses) {
 async function main() {
   if (demandes.length === 0 || !(minutes > 0)) {
     console.error(
-      'Usage : apres-publication.mjs <adresse ou chemin> [...] [--contient "<texte>"] [--minutes 12] [--dry-run]',
+      'Usage : apres-publication.mjs <adresse ou chemin> [...] [--contient "<texte>"] [--minutes 40] [--dry-run]',
     );
     return 2;
   }
