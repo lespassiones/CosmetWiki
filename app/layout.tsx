@@ -148,7 +148,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Suspense>
         <RecoveryRedirect />
         <PWARegister />
-        <Analytics />
+        {/* Mesure propre à Vercel : son script n'existe pas ailleurs. PostHog mesure partout. */}
+        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   );

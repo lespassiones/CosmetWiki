@@ -6,6 +6,8 @@ if (!process.env.STRIPE_SECRET_KEY) {
 
 export const stripe = new Stripe(process.env.STRIPE_SECRET_KEY, {
   apiVersion: "2026-06-24.dahlia",
+  // Sur Cloudflare, le client par défaut (node:https) reste figé : passer par fetch.
+  httpClient: Stripe.createFetchHttpClient(),
 });
 
 export const STRIPE_PRICES = {

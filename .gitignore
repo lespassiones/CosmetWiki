@@ -43,6 +43,11 @@ yarn-error.log*
 data/scraping_cache/
 data/raw/
 
+# Cloudflare (OpenNext)
+.open-next/
+.wrangler/
+.dev.vars*
+
 # Vercel
 .vercel/
 

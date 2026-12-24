@@ -29,7 +29,6 @@ import { NextResponse, type NextRequest } from "next/server";
 
 import { campaignSlug, contentSlug, mediumSlug, storeUrlFor } from "@/lib/storeLink";
 
-export const runtime = "edge";
 export const dynamic = "force-dynamic";
 
 export function GET(req: NextRequest) {

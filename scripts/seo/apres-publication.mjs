@@ -172,7 +172,7 @@ async function main() {
   let code = 0;
   if (attente.length > 0) {
     console.log(`\nJamais en ligne apres ${minutes} min : ${attente.map((c) => `${c} (${derniers.get(c)})`).join(', ')}`);
-    console.log('Ces pages ne sont pas annoncees. Verifier le deploiement Vercel puis relancer pour elles.');
+    console.log('Ces pages ne sont pas annoncees. Verifier le deploiement (GitHub, onglet Actions) puis relancer pour elles.');
     code = 1;
   }
   let indexNow = 'rien a annoncer';

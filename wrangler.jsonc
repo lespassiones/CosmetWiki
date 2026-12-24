@@ -1,0 +1,39 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cosmecheck",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS", "html_handling": "none", "not_found_handling": "none" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "cosmecheck" }],
+  "images": { "binding": "IMAGES" },
+  "version_metadata": { "binding": "VERSION" },
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  // À la bascule : décommenter, et passer workers_dev à false.
+  // "routes": [
+  //   { "pattern": "www.cosme-check.com", "custom_domain": true },
+  //   { "pattern": "cosme-check.com", "custom_domain": true }
+  // ],
+  // À la bascule aussi, une fois les crons de Vercel arrêtés (sinon les relances bêta partent deux fois).
+  // Heures UTC, comme chez Vercel. Attention : chez Cloudflare 1 = dimanche, d'où MON.
+  // "triggers": { "crons": ["0 8 * * *", "0 3 * * MON"] },
+  // Lien « voir la fiche » des mails internes (app/api/marques).
+  "vars": { "ADMIN_APP_URL": "https://admin.cosme-check.com" },
+  "secrets": {
+    "required": [
+      "SUPABASE_SERVICE_ROLE_KEY",
+      "BREVO_API_KEY",
+      "BREVO_LIST_ALL_ID",
+      "BREVO_LIST_NEWSLETTER_ID",
+      "BREVO_BETA_LIST_ID",
+      "BREVO_TPL_BETA_ACCESS",
+      "BREVO_TPL_BETA_RELANCE",
+      "BREVO_TPL_BETA_FEEDBACK",
+      "BREVO_TPL_BETA_MERCI",
+      "BETA_INVITE_SECRET",
+      "CRON_SECRET"
+    ]
+  }
+}
