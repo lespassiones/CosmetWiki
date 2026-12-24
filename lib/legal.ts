@@ -4,10 +4,6 @@
  * Cosme Check change (création société, changement d'adresse, etc.).
  */
 
-// L'hébergeur déclaré est celui qui a construit la page : Vercel pose VERCEL au build, Cloudflare non.
-// À retirer quand le projet Vercel n'existera plus.
-const SUR_VERCEL = Boolean(process.env.VERCEL);
-
 export const LEGAL = {
   siteName: "Cosme Check",
   siteUrl: "https://www.cosme-check.com",
@@ -28,17 +24,11 @@ export const LEGAL = {
 
   // Hébergeurs - déclaration obligatoire (LCEN, art. 6).
   // `host` = hébergeur du site web ; `dbHost` = hébergeur de la base de données.
-  host: SUR_VERCEL
-    ? {
-        name: "Vercel Inc.",
-        address: "340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis",
-        website: "https://vercel.com",
-      }
-    : {
-        name: "Cloudflare, Inc.",
-        address: "101 Townsend St., San Francisco, CA 94107, États-Unis",
-        website: "https://www.cloudflare.com",
-      },
+  host: {
+    name: "Cloudflare, Inc.",
+    address: "101 Townsend Street, San Francisco, CA 94107, États-Unis",
+    website: "https://www.cloudflare.com",
+  },
   dbHost: {
     name: "Supabase Inc.",
     address:
@@ -54,19 +44,12 @@ export const LEGAL = {
       location: "États-Unis / Union européenne (Francfort)",
       website: "https://supabase.com/privacy",
     },
-    SUR_VERCEL
-      ? {
-          name: "Vercel Inc.",
-          role: "Hébergement du site et analytics anonymes",
-          location: "États-Unis",
-          website: "https://vercel.com/legal/privacy-policy",
-        }
-      : {
-          name: "Cloudflare, Inc.",
-          role: "Hébergement et distribution du site",
-          location: "États-Unis, réseau mondial",
-          website: "https://www.cloudflare.com/privacypolicy/",
-        },
+    {
+      name: "Cloudflare, Inc.",
+      role: "Hébergement et distribution du site",
+      location: "États-Unis, réseau mondial",
+      website: "https://www.cloudflare.com/privacypolicy/",
+    },
     {
       name: "Google LLC",
       role: "Authentification optionnelle « Se connecter avec Google »",
@@ -105,5 +88,5 @@ export const LEGAL = {
     },
   ],
 
-  lastUpdated: SUR_VERCEL ? "23 octobre 2026" : "24 décembre 2026",
+  lastUpdated: "24 décembre 2026",
 } as const;

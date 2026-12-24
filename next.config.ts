@@ -2,9 +2,9 @@ import type { NextConfig } from "next";
 import { retiredRedirects } from "./lib/retiredRoutes";
 
 // Content-Security-Policy — inventaire des origines réelles :
-//   Scripts  : 'self' + inline Next.js hydration + Vercel Analytics
+//   Scripts  : 'self' + inline Next.js hydration
 //              'unsafe-eval' requis par le runtime webpack de Next.js (module registry)
-//   Connect  : Supabase REST + Realtime WS + Vercel Analytics beacon
+//   Connect  : Supabase REST + Realtime WS
 //   Images   : Supabase Storage, incibeauty.com, data: (canvas), blob: (caméra)
 //   Fonts    : 'self' — Inter est self-hosted via next/font
 //   Workers  : 'self' + blob: (certaines implémentations SW)
@@ -17,11 +17,11 @@ const POSTHOG_HOSTS = "https://eu.i.posthog.com https://eu-assets.i.posthog.com"
 
 const CSP = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://va.vercel-scripts.com ${POSTHOG_HOSTS}`,
+  `script-src 'self' 'unsafe-inline' 'unsafe-eval' ${POSTHOG_HOSTS}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://*.supabase.co https://incibeauty.com https://*.incibeauty.com",
   "font-src 'self'",
-  `connect-src 'self' https://*.supabase.co wss://*.supabase.co https://va.vercel-scripts.com ${POSTHOG_HOSTS}`,
+  `connect-src 'self' https://*.supabase.co wss://*.supabase.co ${POSTHOG_HOSTS}`,
   "worker-src 'self' blob:",
   "frame-ancestors 'none'",
   "base-uri 'self'",
@@ -62,7 +62,6 @@ const config: NextConfig = {
       "@supabase/supabase-js",
       "@supabase/ssr",
       "openai",
-      "@vercel/analytics",
     ],
   },
   // Silence the "Serializing big strings (Nkib) impacts deserialization
@@ -105,7 +104,7 @@ const config: NextConfig = {
       // existing links and bookmarks working.
       { source: "/analyser", destination: "/", permanent: true },
       // Anciennes URLs (web app connectée, fiches ingrédient, recherche) :
-      // appliquées par le routage Vercel, AUCUNE fonction exécutée. Elles
+      // appliquées par le routage, sans rendre de page. Elles
       // vivaient dans une middleware qui tournait sur chaque page vue et
       // pesait 43 % du CPU facturé (cf. lib/retiredRoutes.ts).
       ...retiredRedirects(),

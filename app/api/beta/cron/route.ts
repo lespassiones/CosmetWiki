@@ -4,8 +4,8 @@ import { sendBetaTemplateEmail } from "@/lib/brevo";
 import { safeEqual } from "@/lib/safeEqual";
 
 /**
- * GET /api/beta/cron - CRON quotidien du programme bêta (vercel.json).
- * Vercel l'appelle avec `Authorization: Bearer ${CRON_SECRET}`.
+ * GET /api/beta/cron - CRON quotidien du programme bêta (`cloudflare/worker.mjs`).
+ * Le Worker l'appelle avec `Authorization: Bearer ${CRON_SECRET}`.
  *
  * 1. Synchronise les états via la RPC cosme_check_beta_sync_states :
  *    compte créé (auth.users) + a testé (≥1 activité app).
@@ -29,7 +29,7 @@ export const maxDuration = 120;
 
 const MAX_SENDS_PER_RUN = 100;
 // Unité des délais de relance. En prod : jours. Pour TESTER le parcours en
-// quelques minutes, poser BETA_RELANCE_UNIT=minutes sur Vercel → les délais
+// quelques minutes, poser BETA_RELANCE_UNIT=minutes sur le Worker → les délais
 // (2, 3, 5) comptent alors en minutes au lieu de jours. Retirer la variable
 // après le test pour revenir au comportement normal.
 const UNIT_MS = process.env.BETA_RELANCE_UNIT === "minutes" ? 60 * 1000 : 24 * 60 * 60 * 1000;

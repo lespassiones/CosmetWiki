@@ -1,7 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import { SITE_URL } from "@/lib/siteUrl";
 import { PWARegister } from "@/components/PWARegister";
 import { PostHogInit } from "@/components/PostHogInit";
@@ -34,7 +33,7 @@ import "./globals.css";
  * l'unique page d'atterrissage est `/auth/reset-password` sur ce site.
  */
 
-// Self-host Inter on the Vercel edge: zero FOUT, no fonts.googleapis.com
+// Self-host Inter with the site: zero FOUT, no fonts.googleapis.com
 // round-trip on first visit. We expose it as a CSS variable so the existing
 // Tailwind `font-sans` / `font-display` chain (and globals.css) can reference
 // it via `var(--font-inter)`.
@@ -148,8 +147,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Suspense>
         <RecoveryRedirect />
         <PWARegister />
-        {/* Mesure propre à Vercel : son script n'existe pas ailleurs. PostHog mesure partout. */}
-        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   );
