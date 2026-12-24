@@ -48,7 +48,7 @@ Liste complète, mobile ET web (sauf mention contraire, tout existe des deux cô
 
 ## Compte, crédits, premium
 - **Crédits** : chaque fonctionnalité IA débite un crédit ; épuisé → page Offre.
-- **Premium (RevenueCat)** : paywall, essai gratuit, plans mensuel/annuel.
+- **Premium (RevenueCat)** : paywall, plans mensuel/annuel, essai gratuit de 3 jours sur l'annuel seulement (nouveaux abonnés, depuis le 24/12/2026).
 - **Auth** : email + mot de passe, Google (Apple Sign-In à ajouter côté iOS).
 
 ## Contenu & conformité

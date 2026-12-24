@@ -43,6 +43,8 @@ export type PricingPlan = {
   currency: "EUR";
   /** Ligne secondaire sous le prix (équivalent mensuel, périodicité). */
   subLabel: string;
+  /** Essai gratuit du plan, ou `null` s'il n'en a pas (voir `TRIAL_NOTICE`). */
+  trialLabel: string | null;
   /** Pastille d'accroche, ou `null` si le plan n'en porte pas. */
   badge: string | null;
   /** Plan mis en avant visuellement (un seul à la fois). */
@@ -72,6 +74,7 @@ export const PRICING_PLANS: readonly PricingPlan[] = [
     priceCents: 5999,
     currency: "EUR",
     subLabel: "soit 5,00 €/mois",
+    trialLabel: "Essai gratuit 3 jours",
     badge: "Économise 50 %",
     featured: true,
     stripePriceEnv: "STRIPE_PRICE_PREMIUM_YEARLY",
@@ -85,6 +88,7 @@ export const PRICING_PLANS: readonly PricingPlan[] = [
     priceCents: 999,
     currency: "EUR",
     subLabel: "par mois",
+    trialLabel: null,
     badge: null,
     featured: false,
     stripePriceEnv: "STRIPE_PRICE_PREMIUM_MONTHLY",
@@ -110,7 +114,13 @@ export const FREE_BENEFITS: readonly string[] = [
   "Crédits quotidiens offerts",
 ] as const;
 
-export const TRIAL_LABEL = "Essai gratuit 3 jours";
+/**
+ * L'essai de 3 jours existe depuis le 24/12/2026 sur l'App Store et Google
+ * Play, UNIQUEMENT sur l'annuel et pour les nouveaux abonnés. Le mensuel n'en a
+ * pas : ne jamais citer l'essai sans le dire.
+ */
+export const TRIAL_NOTICE =
+  "L'essai gratuit de 3 jours vaut pour l'abonnement annuel, si tu t'abonnes pour la première fois.";
 export const BILLING_NOTICE =
   "Renouvellement automatique sauf annulation avant la fin de la période. Sans engagement, annulable en un tap depuis les réglages de ton téléphone.";
 

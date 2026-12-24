@@ -314,7 +314,7 @@ Demande de l'utilisateur du 30/11/2026 : **des articles courts, avec peu de text
 
 #### L'app mise en avant
 
-**Ce qui est vraiment gratuit** (vérifié le 30/11/2026 dans le code de l'app, écran « Crédits & fonctionnalités », section « Toujours gratuit », et sur le site, `lib/pricingPlans.ts`) : **télécharger l'app** (iPhone et Android), **scanner un produit** (code-barres, photo, lien ou liste INCI), **voir la note de sa composition et le détail ingrédient par ingrédient**, les alertes sur les ingrédients qu'on veut éviter, la routine et l'historique. Ce qui n'est **pas** gratuit tout court : l'analyse personnalisée « pour toi » (la compatibilité avec ta peau), le conseiller beauté, les alternatives, les comparaisons, l'analyse d'une promesse. Elles consomment des crédits, offerts chaque jour en petit nombre (n'écris jamais ce nombre, il change dans les réglages). **Il n'y a plus d'essai gratuit** de Premium : retiré des magasins le 31/10/2026 et de l'app le 10/11/2026.
+**Ce qui est vraiment gratuit** (vérifié le 30/11/2026 dans le code de l'app, écran « Crédits & fonctionnalités », section « Toujours gratuit », et sur le site, `lib/pricingPlans.ts`) : **télécharger l'app** (iPhone et Android), **scanner un produit** (code-barres, photo, lien ou liste INCI), **voir la note de sa composition et le détail ingrédient par ingrédient**, les alertes sur les ingrédients qu'on veut éviter, la routine et l'historique. Ce qui n'est **pas** gratuit tout court : l'analyse personnalisée « pour toi » (la compatibilité avec ta peau), le conseiller beauté, les alternatives, les comparaisons, l'analyse d'une promesse. Elles consomment des crédits, offerts chaque jour en petit nombre (n'écris jamais ce nombre, il change dans les réglages). **L'essai gratuit de Premium** est revenu le 24/12/2026, sur l'App Store et Google Play : 3 jours, **sur l'abonnement annuel seulement**, pour les **nouveaux abonnés** ; le mensuel n'en a pas (`lib/pricingPlans.ts`, affiché dans la section tarifs de l'accueil). Ce n'est pas un sujet d'article : un article ne vend pas l'abonnement, il montre ce qui est gratuit pour tout le monde.
 
 **Où, et combien.**
 
@@ -326,7 +326,7 @@ Demande de l'utilisateur du 30/11/2026 : **des articles courts, avec peu de text
 
 **Les formulations permises** (à varier, pas partout) : « Teste-la sur ton produit », « Essaie-la chez toi, sur ta trousse de toilette », « Essayer gratuitement », « Essayer gratuitement, sans frais », « Télécharge-la gratuitement », « Scanne-le gratuitement », « l'app te montre en dix secondes… ». « Gratuit » ne s'écrit **que** pour télécharger, scanner, voir la note et le détail des ingrédients. Pour la compatibilité avec ta peau ou les conseils : « l'app te dit… », sans « gratuit ».
 
-**Les formulations interdites**, que `seo:verifier` bloque en partie : un prix, « abonnement », « Premium », « payer », un paywall, « essai gratuit », « 3 jours offerts », « illimité », « sans limite » (les CGU de l'app parlent d'un quota quotidien) dans un appel ; une fonction que le site ne décrit pas ; une célébrité ou quiconque présenté comme utilisateur de l'app.
+**Les formulations interdites**, que `seo:verifier` bloque en partie : un prix, « abonnement », « Premium », « payer », un paywall, « essai gratuit », « 3 jours offerts » (vrais pour le seul abonnement annuel, donc trompeurs dans un article), « illimité », « sans limite » (les CGU de l'app parlent d'un quota quotidien) dans un appel ; une fonction que le site ne décrit pas ; une célébrité ou quiconque présenté comme utilisateur de l'app.
 
 #### Le modèle d'un article
 
@@ -438,7 +438,7 @@ Le vérificateur bloque, et tu ne cherches jamais à le contourner :
 - **une célébrité (ou n'importe qui) présentée comme utilisatrice de Cosme Check** ; et un article « Célébrités » sans au moins deux sources ;
 - **le tiret cadratin et le demi-cadratin** ;
 - **les liens internes cassés, les images sans crédit ni licence, les articles mal enregistrés** ;
-- **un « essai gratuit »** (ou « période d'essai », « 3 jours offerts », « Premium gratuit ») n'importe où dans l'article : il n'existe plus ;
+- **un « essai gratuit »** (ou « période d'essai », « 3 jours offerts », « Premium gratuit ») n'importe où dans l'article : il existe, mais seulement sur l'abonnement annuel et pour les nouveaux abonnés, et un article ne vend pas l'abonnement ;
 - **un paywall dans un appel** : « Premium », « abonnement », « payer », « essai » (le nom ; « Essaie-la » et « Essayer gratuitement » restent permis), « illimité », « sans limite » dans un bloc `cta` ou `appli` ;
 - **un visuel mal formé** : une couleur ou un pictogramme inconnus, un `barres`, `chiffres` ou `inci` sans `legende` (sans source), une valeur qui n'est pas un nombre ; et, comme dans le texte, une note sur 20 dessinée qui n'est pas dans `notes`.
 

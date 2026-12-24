@@ -36,7 +36,7 @@ const MESSAGES: Record<string, { title: string; subtitle: string }> = {
   premium: {
     title: "Premium se prend dans l'app",
     subtitle:
-      "L'abonnement se gère directement dans l'application, avec 3 jours d'essai gratuit. Télécharge Cosme Check sur l'App Store ou Google Play.",
+      "L'abonnement se gère directement dans l'application. L'annuel commence par 3 jours d'essai gratuit si tu t'abonnes pour la première fois. Télécharge Cosme Check sur l'App Store ou Google Play.",
   },
 };
 

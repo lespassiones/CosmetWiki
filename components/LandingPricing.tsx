@@ -24,13 +24,17 @@ import {
   FREE_BENEFITS,
   PREMIUM_BENEFITS,
   PRICING_PLANS,
-  TRIAL_LABEL,
+  TRIAL_NOTICE,
   type BillingPeriod,
 } from "@/lib/pricingPlans";
 
 const MODAL_TITLE = "Premium se prend dans l'app";
-const MODAL_SUBTITLE =
-  "Télécharge Cosme Check, crée ton profil en quelques secondes et démarre ton essai gratuit de 3 jours. Tu peux annuler en un tap.";
+const MODAL_SUBTITLE: Record<BillingPeriod, string> = {
+  yearly:
+    "Télécharge Cosme Check, crée ton profil en quelques secondes et démarre ton essai gratuit de 3 jours avec l'abonnement annuel. Tu peux annuler en un tap.",
+  monthly:
+    "Télécharge Cosme Check, crée ton profil en quelques secondes et choisis l'abonnement mensuel. Tu peux annuler en un tap.",
+};
 
 export function LandingPricing() {
   const [period, setPeriod] = useState<BillingPeriod>("yearly");
@@ -134,7 +138,7 @@ export function LandingPricing() {
                 </span>
               </div>
               <p className="mt-1.5 text-[13px] font-medium text-emerald-700">
-                {plan.subLabel} · {TRIAL_LABEL}
+                {[plan.subLabel, plan.trialLabel].filter(Boolean).join(" · ")}
               </p>
 
               <ul className="mt-6 flex-1 space-y-3">
@@ -148,10 +152,10 @@ export function LandingPricing() {
               <DownloadAppButton
                 campaign={`tarifs_${plan.period}`}
                 modalTitle={MODAL_TITLE}
-                modalSubtitle={MODAL_SUBTITLE}
+                modalSubtitle={MODAL_SUBTITLE[plan.period]}
                 className="mt-7 w-full rounded-full bg-gradient-to-br from-[#F43F5E] to-[#E11D48] py-3 text-[14px] font-semibold text-white shadow-[0_12px_28px_-10px_rgba(244,63,94,0.55),inset_0_1px_0_rgba(255,255,255,0.30)] transition hover:brightness-110 active:scale-[0.99]"
               >
-                Commencer l&apos;essai gratuit
+                {plan.trialLabel ? "Commencer l'essai gratuit" : "Passer Premium"}
               </DownloadAppButton>
               <p className="mt-2.5 text-center text-[12px] text-ink-muted">
                 L&apos;abonnement se prend dans l&apos;application.
@@ -162,7 +166,7 @@ export function LandingPricing() {
 
         <FadeInSection>
           <p className="mx-auto mt-7 max-w-[46rem] text-center text-[12px] leading-relaxed text-ink-muted/80">
-            {BILLING_NOTICE}
+            {TRIAL_NOTICE} {BILLING_NOTICE}
           </p>
         </FadeInSection>
       </div>

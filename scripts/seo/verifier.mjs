@@ -37,7 +37,7 @@
  * | un prix ; une note de produit absente de la base ou differente | un terme technique jamais explique |
  * | une celebrite presentee comme utilisatrice de Cosme Check | le vouvoiement, un adjectif qui presume le genre du lecteur |
  * | le tiret cadratin ; un lien interne casse ; une image sans credit ni licence | moins de 3 liens internes, de 3 h2, pas de FAQ, pas de source |
- * | un « essai gratuit » (il n'existe plus) ; un paywall dans un appel | le format court : longueur, visuels, un bloc `appli`, pas de pave de texte |
+ * | un « essai gratuit » (annuel seulement) ; un paywall dans un appel | le format court : longueur, visuels, un bloc `appli`, pas de pave de texte |
  * | un visuel mal forme (couleur, legende de source absente) | un visuel trop bavard, « gratuit » colle a une fonction qui consomme des credits |
  *
  * Le **format court et visuel** (demande du 30/11/2026) ne vaut que pour les
@@ -188,12 +188,12 @@ const PRIX = /\d+([.,]\d+)?\s?(€|euros?\b|EUR\b|\$|USD\b|dollars?\b|£)|(€|\
 const NOTE_SUR_20 = /(?<![\d.,])(\d{1,2}(?:[.,]\d{1,2})?)\s?(?:\/\s?|sur\s)20\b/g;
 
 /**
- * L'essai gratuit de Premium n'existe plus : retire des magasins le
- * 31/10/2026 et de l'ecran de l'app le 10/11/2026 (`OnboardingPaywall.tsx`
- * de l'app). Un article qui le promet ment au lecteur. Ce qui est gratuit
- * pour de vrai : telecharger l'app, scanner un produit, lire la note de sa
- * composition (ecran « Credits & fonctionnalites », section « Toujours
- * gratuit »).
+ * L'essai gratuit de Premium (3 jours, revenu le 24/12/2026) ne vaut que pour
+ * l'abonnement annuel des nouveaux abonnes (`lib/pricingPlans.ts`) : un article
+ * qui le promet tout court trompe le lecteur, et un article ne vend pas
+ * l'abonnement. Ce qui est gratuit pour tout le monde : telecharger l'app,
+ * scanner un produit, lire la note de sa composition (ecran « Credits &
+ * fonctionnalites », section « Toujours gratuit »).
  */
 const ESSAI_GRATUIT =
   /\bessai(s)? gratuits?\b|\bp[ée]riode d['’]essai\b|\bjours? d['’]essai\b|\b\d+\s?jours? (offerts?|gratuits?)\b|\bpremium (gratuit|offert)\w*/i;
@@ -600,7 +600,7 @@ for (const { qui, nom, fichier, source, a } of articles) {
     if (trou) signaler(qui, `texte laisse a ecrire, ${ou} : « ${trou[0]} »`);
     const essai = texte.match(ESSAI_GRATUIT);
     if (essai) {
-      signaler(qui, `${ou} : « ${essai[0]} » (l'essai gratuit de Premium n'existe plus depuis le 31/10/2026 ; ce qui est gratuit : telecharger, scanner, lire la note de la composition)`);
+      signaler(qui, `${ou} : « ${essai[0]} » (l'essai gratuit ne vaut que pour l'abonnement annuel des nouveaux abonnes : pas dans un article ; ce qui est gratuit pour tous : telecharger, scanner, lire la note de la composition)`);
     }
     if (/\((cta|appli)\)$/.test(ou)) {
       const pay = texte.match(PAYWALL);
