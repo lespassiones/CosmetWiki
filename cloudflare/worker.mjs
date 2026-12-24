@@ -26,6 +26,12 @@ function entetesSurs(request) {
   return h;
 }
 
+/** Next encode l'AVIF aux 5/8 de la qualité demandée (image-optimizer.js) ; OpenNext l'oublie et sort des images 50 % plus lourdes. */
+const commeNext = (image) => ({
+  transform: (o) => commeNext(image.transform(o)),
+  output: (o) => image.output(o.format === "image/avif" ? { ...o, quality: Math.round((o.quality * 5) / 8) } : o),
+});
+
 /** Images redimensionnées : gardées au bord du réseau jusqu'au prochain déploiement, original servi si le service refuse. */
 async function image(request, env, ctx, url) {
   const accepte = request.headers.get("accept") ?? "";
@@ -36,7 +42,7 @@ async function image(request, env, ctx, url) {
 
   let r = null;
   try {
-    r = await site.fetch(request, env, ctx);
+    r = await site.fetch(request, { ...env, IMAGES: { input: (flux) => commeNext(env.IMAGES.input(flux)) } }, ctx);
   } catch (e) {
     console.error("[image]", e);
   }
