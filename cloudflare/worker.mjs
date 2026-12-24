@@ -90,6 +90,10 @@ export default {
     return r;
   },
 
+  /**
+   * Une tâche par passage : l'échec de l'une ne touche pas l'autre. IndexNow refuse souvent les adresses de sortie
+   * partagées de Cloudflare (429) : la route répond 502 et ce passage finit en erreur, visible dans les journaux.
+   */
   async scheduled(evenement, env, ctx) {
     const chemin = TACHES[evenement.cron];
     if (!chemin) throw new Error(`Cron inconnu : ${evenement.cron}`);

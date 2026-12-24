@@ -2,8 +2,8 @@
  * /api/indexnow - notifie Bing/Yandex/DuckDuckGo qu'une ou plusieurs URLs
  * doivent être (re-)crawlées immédiatement, via le protocole IndexNow.
  *
- * Protégé par le header `Authorization: Bearer <INDEXNOW_SECRET>` (env var
- * à définir dans Vercel). Sans ce secret, le endpoint renvoie 401 - sinon
+ * Protégé par le header `Authorization: Bearer <INDEXNOW_SECRET>` (secret
+ * du Worker). Sans ce secret, le endpoint renvoie 401 - sinon
  * n'importe qui pourrait spammer IndexNow en notre nom et faire blacklister
  * notre clé.
  *
@@ -16,8 +16,8 @@
  *   2. POST /api/indexnow
  *      body : { "sync": true }
  *      → soumet TOUTES les URLs du sitemap en cours (pages + articles).
- *        Pratique après un gros changement, à appeler depuis un cron Vercel
- *        ou manuellement avec curl après chaque déploiement.
+ *        Pratique après un gros changement, à appeler
+ *        manuellement avec curl après chaque déploiement.
  */
 import { NextResponse, type NextRequest } from "next/server";
 import { submitToIndexNow } from "@/lib/indexnow";
@@ -98,11 +98,10 @@ export async function POST(req: NextRequest) {
 }
 
 /**
- * GET = déclencheur du cron Vercel (vercel.json → /api/indexnow, hebdo).
- * Vercel envoie ses crons en GET avec `Authorization: Bearer <CRON_SECRET>`
- * (header injecté automatiquement quand la variable d'env CRON_SECRET est
- * définie sur le projet). On accepte aussi INDEXNOW_SECRET pour pouvoir
- * déclencher une synchro à la main avec curl.
+ * GET = déclencheur du cron hebdomadaire du Worker (`cloudflare/worker.mjs`),
+ * qui envoie `Authorization: Bearer <CRON_SECRET>`. On accepte aussi
+ * INDEXNOW_SECRET pour pouvoir déclencher une synchro à la main avec curl.
+ * Refus d'IndexNow (429, panne) : 502, et le cron du Worker finit en erreur.
  * Effet : soumet TOUTES les URLs du site (pages + articles) à
  * IndexNow → Bing / DuckDuckGo / Yandex recrawlent sous quelques heures.
  */

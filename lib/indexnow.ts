@@ -58,7 +58,9 @@ export async function submitToIndexNow(urls: string[]): Promise<IndexNowResult> 
   });
 
   if (allowed.length === 0) {
-    return { ok: true, submitted: 0, batches: 0, statuses: [], errors: [] };
+    // Rien n'est parti : ne pas le faire passer pour un envoi réussi.
+    const errors = urls.length > 0 ? [`aucune URL du domaine ${host}`] : [];
+    return { ok: errors.length === 0, submitted: 0, batches: 0, statuses: [], errors };
   }
 
   const batches: string[][] = [];
@@ -89,7 +91,10 @@ export async function submitToIndexNow(urls: string[]): Promise<IndexNowResult> 
       // IndexNow renvoie :
       //   200 OK              - URLs reçues
       //   202 Accepted        - clé en cours de vérification (1er appel)
-      //   400/403/422/429    - erreurs côté requête
+      //   400/403/422/429    - erreurs côté requête. Depuis le Worker, 429 est
+      //                         fréquent (adresses de sortie partagées de
+      //                         Cloudflare) : l'envoi sûr est celui du robot SEO,
+      //                         depuis le PC (`npm run indexnow`).
       if (res.ok || res.status === 202) {
         submitted += batch.length;
       } else {
