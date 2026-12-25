@@ -1046,3 +1046,26 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 Suggestions Google du jour : « inci beauty », « inci application », « inci naturel », « inci def » ; « liste inci cosmétique / analyse / def / pdf » ; « comment lire une liste inci » ; « inci c'est quoi ».
 
 Premiers résultats sur « liste INCI c'est quoi comment lire » (recherche web) : consoGlobe, Futura, Greenweez, L'info durable, Cosmébio : des règles générales, aucune liste réellement comptée, aucun ne se sert du parfum comme repère chiffré.
+
+
+## 2026-12-25 : Charlotte Tilbury Magic Cream (famille buzz)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (bouton de langue grisé, comme depuis le 23/12 ; zones non élargies ce jour).
+
+| Requête | Volume mensuel | Trois mois | Un an | Concurrence | Remarque |
+|---|---|---|---|---|---|
+| charlotte tilbury magic cream | 100 à 1 k | -90 % | 0 % | élevée | **sujet du jour** (`charlotte-tilbury-magic-cream`) ; tête « charlotte tilbury » 10 k à 100 k, +900 % (15/12) |
+| magic cream charlotte tilbury avis, charlotte tilbury avis, crème charlotte tilbury, magic cream | 100 à 1 k | 0 % | 0 % | élevée | |
+| charlotte tilbury magic water cream | 10 à 100 | | | élevée | |
+| huile prodigieuse or | 100 à 1 k | +900 % | 0 % | élevée | à joindre à « huile prodigieuse nuxe » (15/12) |
+| laneige lip mask | 100 à 1 k | +900 % | 0 % | élevée | |
+| medicube | 10 k à 100 k | 0 % | +900 % | élevée | leçon K-beauty ; `medicube-zero-pore-pad` existe |
+| eos vanilla cashmere | aucun volume | | | | |
+| dior lip glow, clinique moisture surge, kiehl's ultra facial cream, drunk elephant | 1 k à 10 k | 0 % | 0 % (drunk elephant -90 %) | élevée | |
+| glow recipe, rare beauty blush | 1 k à 10 k | +900 % | 0 % | élevée | candidats buzz suivants |
+| laneige | 10 k à 100 k | 0 % | 0 % | élevée | confirme le 15/12 |
+| crème de la mer, dior lip glow oil, nuxe crème prodigieuse | 100 à 1 k | 0 % | 0 % | élevée | |
+
+Suggestions Google du jour : « magic cream charlotte tilbury avis / composition / yuka / que choisir / sephora / nocibe », « charlotte tilbury magic cream dupe / refill / ingredients », « charlotte tilbury avis yuka / composition / test animaux ».
+
+Premiers résultats sur « charlotte tilbury magic cream avis composition » : pages de la marque et de Sephora, aucune composition lue ni comparée en français.

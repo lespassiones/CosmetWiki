@@ -26,18 +26,19 @@ import type { Article } from "@/contenu/articles";
 const article: Article = {
   slug: "masque-byoma",
   titre: "Masque BYOMA au collagène : le chouchou de TikTok a 8,27, sa crème 16,63. On a lu pourquoi",
-  titreSeo: "Masque BYOMA collagène : avis composition",
+  titreSeo: "BYOMA collagène : masque ou crème ? Avis",
   resume:
-    "Le masque collagène BYOMA qui fait le buzz sur TikTok obtient 8,27 dans l'app. La faute au film qui se pèle, pas au collagène : on a lu sa liste.",
+    "Chez BYOMA, le collagène est dans le masque, pas dans une crème. Ce masque viral obtient 8,27, la crème hydratante 16,63 : on a lu pourquoi.",
   chapo:
     "Le masque Bio-Collagen de BYOMA obtient 8,27 dans l'app, deux fois moins que la meilleure crème de la marque. ++Ce n'est pas le collagène qui coince, c'est le film qui se pèle.++ On a lu sa liste, et 39 masques du même genre.",
   publieLe: "2026-12-05",
-  modifieLe: "2026-12-05",
+  modifieLe: "2026-12-25",
   minutes: 3,
   theme: "Masque BYOMA",
   motsCles: [
     "masque byoma",
     "masque byoma collagene",
+    "byoma creme collagene",
     "byoma masque",
     "masque byoma avis",
     "byoma avis composition",
@@ -164,6 +165,11 @@ const article: Article = {
     },
   ],
   faq: [
+    {
+      question: "Byoma crème collagène ?",
+      reponse:
+        "Dans notre base, BYOMA ne vend pas de crème au collagène : le produit au collagène de la marque est le masque Bio-Collagen, noté 8,27. Sa crème la mieux notée, la Moisturizing Gel-Cream, est notée 16,63 et mise sur les céramides. Si tu cherches la texture d'une crème avec du collagène, regarde la liste avant d'acheter.",
+    },
     {
       question: "Masque BYOMA collagène : combien de fois par semaine ?",
       reponse:
