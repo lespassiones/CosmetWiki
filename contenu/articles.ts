@@ -104,6 +104,7 @@ import cienLidl from "./articles/cien-lidl";
 import coffretBeaute from "./articles/coffret-beaute";
 import cremeDeChangeVisage from "./articles/creme-de-change-visage";
 import squalane from "./articles/squalane";
+import skinimalisme from "./articles/skinimalisme";
 import masqueByoma from "./articles/masque-byoma";
 import huileDeRicin from "./articles/huile-de-ricin";
 import soinVisageHomme from "./articles/soin-visage-homme";
@@ -520,6 +521,7 @@ export const ARTICLES: readonly Article[] = [
   coffretBeaute,
   cremeDeChangeVisage,
   squalane,
+  skinimalisme,
   masqueByoma,
   huileDeRicin,
   soinVisageHomme,
