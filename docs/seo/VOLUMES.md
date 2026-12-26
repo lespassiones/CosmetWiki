@@ -1069,3 +1069,11 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 Suggestions Google du jour : « magic cream charlotte tilbury avis / composition / yuka / que choisir / sephora / nocibe », « charlotte tilbury magic cream dupe / refill / ingredients », « charlotte tilbury avis yuka / composition / test animaux ».
 
 Premiers résultats sur « charlotte tilbury magic cream avis composition » : pages de la marque et de Sephora, aucune composition lue ni comparée en français.
+
+## 2026-12-26
+
+Planificateur non ouvert : le sujet du jour et ses variantes ont été mesurés il y a moins de 60 jours (« huile prodigieuse nuxe » 1 k à 10 k, +900 %, 15/12 ; « huile prodigieuse », « nuxe huile prodigieuse avis » 100 à 1 k, 15/12 ; « huile prodigieuse or » 100 à 1 k, +900 %, 25/12 ; France, toutes les langues). Sujet du jour : `huile-prodigieuse-nuxe`.
+
+Suggestions Google du jour : « huile prodigieuse nuxe 100ml / composition / florale / 50ml / cheveux / or / coffret / avis / roll on / avis que choisir » ; « huile prodigieuse or nuxe avis / utilisation / florale / roll on ».
+
+Premiers résultats sur « huile prodigieuse nuxe avis composition » (recherche web) : la marque, Sephora, pharmacies en ligne (Pharma GDD, Pharmacie des Drakkars), avis clients ; aucune page ne compare les listes des versions (classique, Or, ancienne Or).

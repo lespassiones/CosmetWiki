@@ -15,13 +15,13 @@ import type { Article } from "@/contenu/articles";
 const article: Article = {
   slug: "medicube-zero-pore-pad",
   titre: "Medicube Zero Pore Pad : on a lu les 47 ingrédients du disque viral (et ton pot n'a peut-être pas la même note)",
-  titreSeo: "Medicube Zero Pore Pad : avis et composition",
+  titreSeo: "Medicube Zero Pore Pad : matin ou soir ? Avis",
   resume:
-    "Acide lactique, acide salicylique, 7 huiles essentielles : on a lu la liste des disques Medicube Zero Pore Pad, notés de 12,16 à 16,16 selon le pot.",
+    "Plutôt le soir, deux ou trois fois par semaine : les disques Medicube Zero Pore Pad contiennent deux acides exfoliants. Notés de 12,16 à 16,16 selon le pot.",
   chapo:
     "Les Medicube Zero Pore Pad sont des disques imbibés de deux acides qui exfolient : l'acide lactique et l'acide salicylique. Ce duo peut aider contre les points noirs, à condition de ne pas en abuser. Mais leur liste cache aussi ==sept huiles essentielles==. Et selon le code-barres de ton pot, la même liste d'ingrédients obtient ++12,16 ou 16,16 sur 20++ dans Cosme Check.",
   publieLe: "2026-11-02",
-  modifieLe: "2026-11-30",
+  modifieLe: "2026-12-26",
   minutes: 7,
   theme: "medicube zero pore pad",
   motsCles: [

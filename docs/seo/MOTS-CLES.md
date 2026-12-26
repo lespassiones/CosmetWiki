@@ -82,7 +82,7 @@ Rappel des garde-fous : seulement ce que la personne a dit ou montré elle-même
 | La peau qui démange en hiver : l'ingrédient du gel douche (ELLE, Top Santé, 09 et 10/12) | gel douche peau sèche, peau qui gratte hiver | à mesurer ; famille routines, jamais de diagnostic |
 | ~~Sol de Janeiro : brumes et crèmes, l'ancienne Bum Bum Cream contre la nouvelle~~ → `sol-de-janeiro-avis`, 2026-12-15 (211 fiches, brumes 11,28) | sol de janeiro avis, brume sol de janeiro, crème sol de janeiro | 100 k à 1 M (marque), 10 k à 100 k (brume), +900 % (15/12/2026) |
 | ~~Embryolisse : le Lait-Crème Concentré, composition lue~~ → `embryolisse-avis`, 2026-12-20 (comparatifs ; 7,46 contre 16,62 pour le Sensitive) | embryolisse, embryolisse avis | 10 k à 100 k et **1 k à 10 k** (15/12/2026) ; 151 fiches, médiane 11,71 ; marque de pharmacie française : prochain buzz ou comparatif |
-| Huile Prodigieuse de Nuxe : ancienne et nouvelle formule, Or contre classique | huile prodigieuse nuxe, huile prodigieuse | 1 k à 10 k (+900 %, 15/12/2026) ; classique 16,15 à 16,51, plusieurs fiches « Or » à 12,25 |
+| ~~Huile Prodigieuse de Nuxe : ancienne et nouvelle formule, Or contre classique~~ → `huile-prodigieuse-nuxe`, 2026-12-26 (80 fiches, 15 au polymère Castor Oil/IPDI, médiane 12,18 contre 16,33) | huile prodigieuse nuxe, huile prodigieuse | 1 k à 10 k (+900 %, 15/12/2026) ; « huile prodigieuse or » 100 à 1 k (+900 %, 25/12/2026) |
 | Summer Fridays, le baume à lèvres (7,28 à 7,52, un rouge) face à la crème (16,63) | summer fridays, summer fridays lip balm | 1 k à 10 k chacun (15/12/2026) ; 74 fiches |
 | ~~Charlotte Tilbury~~ (→ `charlotte-tilbury-magic-cream`, 2026-12-25), Laneige, Gisou | les noms | 10 k à 100 k chacun (15/12/2026) ; médianes 8,12, 7,92, 11,21 ; « laneige lip mask » 100 à 1 k, +900 % (25/12) |
 | Glow Recipe, le blush liquide Rare Beauty | glow recipe, rare beauty blush | 1 k à 10 k chacun, +900 % sur trois mois (25/12/2026) ; Rare Beauty = célébrité : deux sources obligatoires |
@@ -274,3 +274,5 @@ Au 25/12/2026, sur les dix derniers par date (de `panthenol` à `charlotte-tilbu
 
 
 Au 25/12/2026, hors passage : `skinimalisme` (routines), écrit à la demande de Brian. Ne pas refaire « skinimalisme », « routine skincare pas chère » ni « budget beauté ».
+
+Au 26/12/2026, sur les dix derniers par date (de `sol-de-janeiro-avis` à `huile-prodigieuse-nuxe`, `panthenol` sort, `skinimalisme` compté à part) : buzz 4 (Sol de Janeiro, Topicrem, Charlotte Tilbury, Nuxe), ingrédients 2 (vaseline, céramides), routines 2 (huile de douche, cold cream), comparatifs 1 (Embryolisse), pratique 1 (liste INCI). **Le mélange penche** : la famille ingrédients aurait dû passer aujourd'hui, le buzz a été pris pour le pic de saison de l'Huile Prodigieuse (le lendemain de Noël). Demain sort `sol-de-janeiro-avis` (buzz) : le prochain article est **un ingrédient**, allantoïne en tête (1 k à 10 k, concurrence faible).
