@@ -1077,3 +1077,28 @@ Planificateur non ouvert : le sujet du jour et ses variantes ont été mesurés 
 Suggestions Google du jour : « huile prodigieuse nuxe 100ml / composition / florale / 50ml / cheveux / or / coffret / avis / roll on / avis que choisir » ; « huile prodigieuse or nuxe avis / utilisation / florale / roll on ».
 
 Premiers résultats sur « huile prodigieuse nuxe avis composition » (recherche web) : la marque, Sephora, pharmacies en ligne (Pharma GDD, Pharmacie des Drakkars), avis clients ; aucune page ne compare les listes des versions (classique, Or, ancienne Or).
+
+## 2026-12-27 : acide tranexamique (famille ingrédients), et « Trouver de nouveaux mots clés » du dimanche
+
+Planificateur, zone **France seule**, langue **French** (réglages par défaut de l'écran de saisie, lus sous le champ ; zones non élargies ce jour). Dix mots de départ dans « Trouver de nouveaux mots clés » : allantoïne, oxyde de zinc, parabène, cosmétique bio, octocrylène, phénoxyéthanol, acide lactique, alpha arbutin, acide tranexamique, huile de jojoba. Puis « Obtenir le volume » sur dix variantes de l'acide tranexamique.
+
+| Requête | Volume mensuel | Trois mois | Un an | Concurrence | Remarque |
+|---|---|---|---|---|---|
+| acide tranexamique | **10 k à 100 k** | 0 % | **+900 %** | élevée | **sujet du jour** (`acide-tranexamique`) ; une part de la demande vise le médicament (suggestions « exacyl », « nom commercial ») |
+| tranexamic acid | 1 k à 10 k | 0 % | 0 % | faible | |
+| serum acide tranexamique | 100 à 1 k | 0 % | 0 % | élevée | |
+| acide tranexamique the ordinary | 100 à 1 k | -90 % | -90 % | élevée | |
+| acide tranexamique sérum, … visage, … la roche posay, … danger | 10 à 100 | 0 % | 0 % | | |
+| acide tranexamique taches, acide tranexamique ou niacinamide | aucun volume | | | | |
+| allantoïne, allantoine | 1 k à 10 k | 0 % | 0 % | faible | confirme le 21/12 |
+| oxyde de zinc | 1 k à 10 k | 0 % | 0 % | élevée | confirme |
+| cosmétique bio, cosmetique bio, cosmétiques bio, maquillage bio | 1 k à 10 k | 0 % | 0 % | élevée | confirme le 19/10 |
+| phénoxyéthanol | 1 k à 10 k | 0 % | 0 % | faible | **neuf** : piste ingrédient qui inquiète |
+| alpha arbutin | 1 k à 10 k | 0 % | 0 % | élevée | **neuf** ; « arbutine » 100 à 1 k |
+| huile de jojoba, huile jojoba, … cheveux, … visage | 1 k à 10 k | 0 % | 0 % | élevée | **neuf** |
+| cosmetique naturel | 1 k à 10 k | 0 % | -90 % | élevée | |
+| acide lactique | 1 k à 10 k | -90 % | -90 % | faible | intention sportive mêlée |
+| parabène, octocrylène | 100 à 1 k | 0 % | 0 % | faible | confirme pour parabène |
+| avril cosmétique, endro cosmétique | 10 k à 100 k | 0 % | 0 % | élevée | marques bio françaises : piste comparatif ou marque |
+
+Suggestions Google du jour : « acide tranexamique peau / exacyl / nom commercial / serum / creme / autre nom / peau pharmacie / the ordinary / peau avant après / ampoule » ; « … et vitamine c / et niacinamide / et grossesse / et rétinol / et azelaique / et alpha arbutin » ; « … ou vitamine c », « … ou acide azelaique » ; « … peau danger / peau noire / peau sensible / peau aroma zone ».
