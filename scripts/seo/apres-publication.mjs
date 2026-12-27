@@ -90,6 +90,11 @@ async function verifier(chemin) {
       { redirect: 'manual', headers: { 'Cache-Control': 'no-cache' } },
       20000,
     );
+    // Le site n'a pas de page 404 : une adresse absente emmene ailleurs, avec cette marque (cloudflare/absente.mjs).
+    if (r.headers.has('x-page-absente')) {
+      await r.body?.cancel();
+      return { ok: false, detail: 'pas encore en ligne' };
+    }
     if (r.status >= 300 && r.status < 400) {
       await r.body?.cancel();
       return { ok: false, detail: `${r.status} vers ${r.headers.get('location')}` };

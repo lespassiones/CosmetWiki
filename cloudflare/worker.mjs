@@ -2,6 +2,7 @@
 // ce que l'hébergeur doit garantir : adresse du visiteur, hôte unique, cache des images, tâches planifiées.
 // Les fichiers de public/ et de _next/static partent sans passer ici (en-têtes : cloudflare/preparer.mjs).
 import site from "../.open-next/worker.js";
+import { absente } from "./absente.mjs";
 import { adresseStable } from "./adresse.mjs";
 
 // Next remplace Request à la première visite : on garde celui de Cloudflare.
@@ -70,16 +71,20 @@ export default {
     if (url.hostname === "cosme-check.com") return Response.redirect(`https://${HOTE}${url.pathname}${url.search}`, 307);
     if (url.protocol === "http:" && url.hostname === HOTE) return Response.redirect(`https://${HOTE}${url.pathname}${url.search}`, 308);
 
-    // Une adresse mal écrite (« %E0%A4%A ») : 400, sans réveiller le site.
+    // Jamais de page 404 pour une personne : une adresse inconnue mène à une vraie page.
+    const jamaisPerdue = (r) =>
+      absente(request, r, () => site.fetch(new Requete(`https://${HOTE}/sitemap.xml`), env, ctx));
+
+    // Une adresse mal écrite (« %E0%A4%A ») : ailleurs ou 400, sans la donner au site.
     try {
       decodeURIComponent(url.pathname);
     } catch {
-      return new Response("400 Bad Request", { status: 400 });
+      return jamaisPerdue(new Response("400 Bad Request", { status: 400 }));
     }
 
     const sure = new Requete(request, { headers: entetesSurs(request) });
     const estImage = url.pathname === "/_next/image";
-    const reponse = estImage ? await image(sure, env, ctx, url) : await site.fetch(sure, env, ctx);
+    const reponse = estImage ? await image(sure, env, ctx, url) : await jamaisPerdue(await site.fetch(sure, env, ctx));
     const r = new Response(reponse.body, reponse);
 
     // Next parle ici au cache d'un hébergeur (« s-maxage ») : le navigateur, lui, redemande la page à chaque visite.
