@@ -2,7 +2,7 @@
 // section, then asks GPT-4o-mini (primary) to EXTRACT (not generate) the
 // ingredient list. Mistral kept as a fallback in case OpenAI is unavailable.
 
-import { hasOpenAI, openai } from "@/lib/ai/client";
+import { AI_MODEL, demanderIA, hasOpenAI } from "@/lib/ai/client";
 
 /**
  * Compress a page HTML down to a token-cheap excerpt the LLM can chew on.
@@ -113,8 +113,8 @@ ${ctx}
   if (hasOpenAI()) {
     try {
       const r = await Promise.race([
-        openai().chat.completions.create({
-          model: "gpt-4o-mini",
+        demanderIA({
+          model: AI_MODEL,
           temperature: 0,
           max_tokens: 1500,
           messages: [{ role: "user", content: prompt }],

@@ -15,7 +15,7 @@
  * actifs les plus concentrés.
  */
 import crypto from "node:crypto";
-import { AI_MODEL, callWithFallback, getCached, hasMistral, hasOpenAI, openai, setCached } from "./client";
+import { AI_MODEL, callWithFallback, getCached, hasMistral, hasOpenAI, demanderIA, setCached } from "./client";
 import { stripLongDashes } from "./sanitize";
 import {
   AGAINST_MAX,
@@ -611,7 +611,7 @@ export async function generatePersonalBlocks(input: PersonalInput): Promise<Pers
         // SELF-CONSISTENCY : 3 appels parallèles (seeds distincts, temp basse),
         // consensus majoritaire 2/3 — parité exacte avec l'edge mobile.
         const callOnce = (seed: number) =>
-          openai().chat.completions.create({
+          demanderIA({
             model: AI_MODEL,
             temperature: 0.2,
             seed,

@@ -20,7 +20,7 @@ import {
   callWithFallback,
   hasMistral,
   hasOpenAI,
-  openai,
+  demanderIA,
 } from "./client";
 import { NO_LONG_DASHES_RULE, stripLongDashes } from "./sanitize";
 import {
@@ -450,7 +450,7 @@ export async function extractPromisesFromDescription(
       timeoutMs: 30_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL,
           temperature: 0.1,
           max_tokens: 2000,
@@ -571,7 +571,7 @@ Retourne JSON strict.`;
       timeoutMs: 10_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL,
           temperature: 0,
           max_tokens: 80,
@@ -837,7 +837,7 @@ export async function exploreOpenPromise(
       timeoutMs: 20_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL,
           temperature: 0.2,
           max_tokens: 1200,
@@ -984,7 +984,7 @@ export async function generateConclusion(
       timeoutMs: 15_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL,
           temperature: 0.3,
           max_tokens: 250,
@@ -1088,7 +1088,7 @@ B. CHERCHER HONNÊTEMENT. Pour chaque vraie promesse d'effet, tu cherches réell
 
 ═══ CE QUI EST UNE PROMESSE (dans "promises") ═══
 Une phrase VÉRIFIABLE par un ingrédient : soit un EFFET sur la zone d'application (peau, cheveux, lèvres, ongles, dents, cuir chevelu…), soit la PRÉSENCE ou l'ABSENCE d'un ingrédient précis.
-Ex : "hydrate 24h", "apaise les rougeurs", "nourrit", "raffermit", "anti-frisottis", "enrichi en niacinamide" (présence), "sans sulfate" (absence). Sois EXHAUSTIF : n'en oublie aucune, ne les fusionne pas à tort (voir doublons).
+Ex : "hydrate 24h", "apaise les rougeurs", "nourrit", "raffermit", "anti-frisottis", "enrichi en niacinamide" (présence), "aux huiles d'argan et de jojoba" (présence, à vérifier même si une seule des deux est dans la liste), "sans sulfate" (absence). Sois EXHAUSTIF : n'en oublie aucune, ne les fusionne pas à tort (voir doublons).
 
 ═══ CE QUI N'EST PAS UNE PROMESSE (dans "unverifiable") ═══
 Tout ce qu'AUCUN ingrédient ne peut confirmer ni infirmer :
@@ -1096,7 +1096,8 @@ Tout ce qu'AUCUN ingrédient ne peut confirmer ni infirmer :
 - PUBLIC : "convient à toute la famille", "dès 3 ans", "convient à tous types de peau".
 - TEXTURE / SENSORIEL : "texture fondante", "fini non gras et non collant", "parfum frais", "odeur de vanille", "sensation de fraîcheur".
 - USAGE : "appliquer matin et soir", "laisser poser 5 min", "masser jusqu'à pénétration".
-- TOLÉRANCE : "non comédogène", "non photosensibilisant", "hypoallergénique", "testé dermatologiquement".
+- TOLÉRANCE : "non comédogène", "non photosensibilisant", "hypoallergénique", "testé dermatologiquement" (jamais dans "promises", même si aucun ingrédient ne les contredit).
+- DÉLAI seul : "résultat visible en 4 semaines", "dès 14 jours".
 - CERTIF / MARKETING VAGUE : "vegan", "bio", "99 % d'origine naturelle", "efficacité prouvée", "innovant", "longue durée" seul.
 reason ∈ {sensoriel, composition, certification, marketing_general, autre}. Ces claims NE SONT NI des promesses ratées NI "non_demontree" : ils vont en "unverifiable" et n'ont jamais d'"actif manquant".
 
@@ -1114,7 +1115,7 @@ found_slugs = UNIQUEMENT des slugs présents dans la liste fournie (jamais inven
 - "tenue" : ≥1 ingrédient pertinent (pas seulement en toute fin de liste) soutient la promesse.
 - "partielle" : soutien faible (un seul actif secondaire, ou en trace).
 - "non_demontree" : vraie promesse d'EFFET qui devrait correspondre à un type d'actif connu mais qu'AUCUN ingrédient ne soutient → found_slugs vide + 1 à 3 actifs attendus dans "missing".
-- "contredite" : "sans X" alors que X est présent dans la liste.
+- "contredite" : UNIQUEMENT une absence, "sans X" alors que X est présent dans la liste. Un ingrédient annoncé mais introuvable dans la liste ("au rétinol", "à l'acide hyaluronique") est "non_demontree", JAMAIS "contredite".
 score 0-100 = couverture (tenue 70-100, partielle 30-55, non_demontree 0).
 
 ═══ RETROUVER L'INGRÉDIENT (avant tout non_demontree) ═══
@@ -1259,11 +1260,12 @@ async function runExtractionPass(
   try {
     return await callWithFallback<CoherenceAnalysis | null>({
       feature: "categorize",
+      model: AI_MODEL_COHERENCE,
       userId: userId ?? null,
       timeoutMs: 20_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL_COHERENCE,
           temperature: 0.1,
           max_tokens: 2000,
@@ -1315,11 +1317,12 @@ async function reviewCoherencePass(
   try {
     return await callWithFallback<CoherenceAnalysis | null>({
       feature: "categorize",
+      model: AI_MODEL_COHERENCE,
       userId: userId ?? null,
       timeoutMs: 25_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL_COHERENCE,
           temperature: 0,
           max_tokens: 2000,

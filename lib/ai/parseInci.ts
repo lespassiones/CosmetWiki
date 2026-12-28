@@ -17,7 +17,7 @@ import {
   hasMistral,
   hasOpenAI,
   logAI,
-  openai,
+  demanderIA,
   setCached,
 } from "./client";
 
@@ -106,7 +106,7 @@ async function callMistral(text: string, signal: AbortSignal): Promise<string[]>
 }
 
 async function callOpenAI(text: string): Promise<string[]> {
-  const r = await openai().chat.completions.create({
+  const r = await demanderIA({
     model: AI_MODEL,
     temperature: 0,
     response_format: { type: "json_object" },
@@ -182,6 +182,7 @@ export async function parseInciWithAI(
         feature: "parse_inci",
         provider: "openai",
         status: "success",
+        model: AI_MODEL,
         duration_ms: Date.now() - t0,
         user_id: userId ?? null,
       });
@@ -194,6 +195,7 @@ export async function parseInciWithAI(
         feature: "parse_inci",
         provider: "openai",
         status: "error",
+        model: AI_MODEL,
         duration_ms: Date.now() - t0,
         user_id: userId ?? null,
       });

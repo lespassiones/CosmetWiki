@@ -10,7 +10,7 @@
  * Cached permanently per normalized input so repeat searches are free.
  */
 import crypto from "node:crypto";
-import { AI_MODEL, callWithFallback, getCached, hasOpenAI, openai, setCached } from "./client";
+import { AI_MODEL, callWithFallback, getCached, hasOpenAI, demanderIA, setCached } from "./client";
 
 export type ProductQueryNormalization =
   | { kind: "query"; query: string; confidence: number }
@@ -59,7 +59,7 @@ Donne le JSON.`;
       userId: userId ?? null,
       timeoutMs: 6000,
       primary: async () => {
-        const r = await openai().chat.completions.create({
+        const r = await demanderIA({
           model: AI_MODEL,
           temperature: 0,
           response_format: { type: "json_object" },

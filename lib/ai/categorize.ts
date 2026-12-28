@@ -3,7 +3,7 @@
  * of the first 5 ingredients.
  */
 import crypto from "node:crypto";
-import { AI_MODEL, callWithFallback, getCached, hasOpenAI, openai, setCached } from "./client";
+import { AI_MODEL, callWithFallback, getCached, hasOpenAI, demanderIA, setCached } from "./client";
 
 export type ProductCategory =
   | "creme_visage"
@@ -71,7 +71,7 @@ JSON attendu : { "category": "<valeur>" }`;
       userId: userId ?? null,
       timeoutMs: 6000,
       primary: async () => {
-        const r = await openai().chat.completions.create({
+        const r = await demanderIA({
           model: AI_MODEL,
           temperature: 0,
           response_format: { type: "json_object" },

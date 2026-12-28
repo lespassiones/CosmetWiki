@@ -14,7 +14,7 @@
  *     when they haven't.
  */
 import crypto from "node:crypto";
-import { AI_MODEL, callWithFallback, getCached, hasMistral, hasOpenAI, openai, setCached } from "./client";
+import { AI_MODEL, callWithFallback, getCached, hasMistral, hasOpenAI, demanderIA, setCached } from "./client";
 import { NO_LONG_DASHES_RULE, stripLongDashes } from "./sanitize";
 import type { ColorRating } from "@/lib/supabase";
 
@@ -313,7 +313,7 @@ export async function generateSynthesis(input: SynthesisInput): Promise<string |
       timeoutMs: 25_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL,
           temperature: 0.55,
           top_p: 0.95,

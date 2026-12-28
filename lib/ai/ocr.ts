@@ -9,7 +9,7 @@
  * surfaces a clear error code so the browser can switch to Tesseract.
  */
 import crypto from "node:crypto";
-import { AI_MODEL, callWithFallback, getCached, hasOpenAI, openai, setCached } from "./client";
+import { AI_MODEL, callWithFallback, getCached, hasOpenAI, demanderIA, setCached } from "./client";
 import { parseInciList } from "../inciParser";
 import { supabaseAnon } from "../supabase";
 import { logInfo, logWarn } from "../log";
@@ -179,7 +179,7 @@ async function locateInciRegion(
 ): Promise<{ x0: number; y0: number; x1: number; y1: number } | null> {
   try {
     const r = await Promise.race([
-      openai().chat.completions.create({
+      demanderIA({
         model: AI_MODEL,
         temperature: 0,
         response_format: { type: "json_object" },
@@ -281,7 +281,7 @@ async function ocrSecondPass(
 
   try {
     const r = await Promise.race([
-      openai().chat.completions.create({
+      demanderIA({
         model: AI_MODEL,
         temperature: 0,
         messages: [
@@ -393,7 +393,7 @@ Format de réponse JSON :
       userId: userId ?? null,
       timeoutMs: 20_000,
       primary: async () => {
-        const r = await openai().chat.completions.create({
+        const r = await demanderIA({
           model: AI_MODEL,
           temperature: 0,
           response_format: { type: "json_object" },
@@ -543,7 +543,7 @@ Format de réponse JSON :
       userId: userId ?? null,
       timeoutMs: 15_000,
       primary: async () => {
-        const r = await openai().chat.completions.create({
+        const r = await demanderIA({
           model: AI_MODEL,
           temperature: 0,
           response_format: { type: "json_object" },

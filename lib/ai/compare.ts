@@ -12,7 +12,7 @@ import {
   getCached,
   hasMistral,
   hasOpenAI,
-  openai,
+  demanderIA,
   setCached,
 } from "./client";
 import { NO_LONG_DASHES_RULE, stripLongDashes } from "./sanitize";
@@ -210,7 +210,7 @@ export async function generateCompareInsights(
       timeoutMs: 18_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL,
           temperature: 0.5,
           max_tokens: 700,

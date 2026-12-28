@@ -10,7 +10,7 @@
  *      user is exposed to this ingredient in their own routine - this
  *      personal line is NOT cached (it depends on the caller).
  */
-import { AI_MODEL, hasMistral, hasOpenAI, openai } from "./client";
+import { AI_MODEL, hasMistral, hasOpenAI, demanderIA } from "./client";
 import { NO_LONG_DASHES_RULE, stripLongDashes } from "./sanitize";
 import { supabaseService } from "@/lib/supabase";
 
@@ -118,7 +118,7 @@ Réponds avec UNIQUEMENT le texte de l'explication (3 phrases sur 3 lignes).`;
   // Repli GPT si Mistral indisponible / vide.
   if (!text && hasOpenAI()) {
     try {
-      const r = await openai().chat.completions.create({ model: AI_MODEL, temperature: 0.4, max_tokens: 220, messages });
+      const r = await demanderIA({ model: AI_MODEL, temperature: 0.4, max_tokens: 220, messages });
       text = stripLongDashes((r.choices?.[0]?.message?.content ?? "").trim());
     } catch {
       // laisse text vide

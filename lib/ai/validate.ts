@@ -5,7 +5,7 @@
  * Defaults to "valid" if the AI is unavailable or fails (we don't want to
  * block a real user because OpenAI is down).
  */
-import { AI_MODEL, callWithFallback, getCached, hasOpenAI, openai, setCached } from "./client";
+import { AI_MODEL, callWithFallback, getCached, hasOpenAI, demanderIA, setCached } from "./client";
 
 export type ValidateResult = { valid: boolean; reason: string | null };
 
@@ -76,7 +76,7 @@ Est-ce une liste INCI plausible ? Réponds en JSON.`;
       userId: userId ?? null,
       timeoutMs: 5000,
       primary: async () => {
-        const r = await openai().chat.completions.create({
+        const r = await demanderIA({
           model: AI_MODEL,
           temperature: 0,
           response_format: { type: "json_object" },

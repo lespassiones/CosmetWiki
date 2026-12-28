@@ -12,7 +12,7 @@
  * Result cached by routine fingerprint so repeat visits are free.
  */
 import crypto from "node:crypto";
-import { AI_MODEL, callWithFallback, getCached, hasOpenAI, openai, setCached } from "./client";
+import { AI_MODEL, callWithFallback, getCached, hasOpenAI, demanderIA, setCached } from "./client";
 import { NO_LONG_DASHES_RULE, stripLongDashes } from "./sanitize";
 import type { RoutineMetrics, RoutineProduct } from "@/lib/routine/engine";
 
@@ -143,7 +143,7 @@ Donne 2-3 suggestions concrètes${profile || restrictions ? ", adaptées au prof
       userId: userId ?? null,
       timeoutMs: 8000,
       primary: async () => {
-        const r = await openai().chat.completions.create({
+        const r = await demanderIA({
           model: AI_MODEL,
           temperature: 0.5,
           response_format: { type: "json_object" },

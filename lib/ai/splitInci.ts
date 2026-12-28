@@ -12,7 +12,7 @@
  * une chaîne formatée "Aqua, Water, Eau, Dimethicone, ..." que le parser
  * standard peut ensuite tokeniser correctement.
  */
-import { hasOpenAI, openai } from "./client";
+import { AI_MODEL, demanderIA, hasOpenAI } from "./client";
 
 const SPLIT_TIMEOUT_MS = 10_000;
 
@@ -38,8 +38,8 @@ ${text}
 
   try {
     const r = await Promise.race([
-      openai().chat.completions.create({
-        model: "gpt-4o-mini",
+      demanderIA({
+        model: AI_MODEL,
         temperature: 0,
         max_tokens: 2000,
         messages: [{ role: "user", content: prompt }],

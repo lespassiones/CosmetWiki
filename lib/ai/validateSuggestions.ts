@@ -11,7 +11,7 @@
  * degrade to `logical: true` for every item (product_type left empty).
  */
 
-import { AI_MODEL, callWithFallback, hasMistral, hasOpenAI, openai } from "./client";
+import { AI_MODEL, callWithFallback, hasMistral, hasOpenAI, demanderIA } from "./client";
 
 export type ValidateItem = { product: string; alternative: string };
 export type ValidateResult = { logical: boolean; product_type: string };
@@ -146,7 +146,7 @@ export async function validateSuggestions(
       timeoutMs: 15_000,
       primary: async () => {
         if (!hasOpenAI()) throw new Error("openai disabled");
-        const resp = await openai().chat.completions.create({
+        const resp = await demanderIA({
           model: AI_MODEL,
           temperature: 0,
           max_tokens: 800,
