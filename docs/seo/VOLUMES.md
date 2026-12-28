@@ -1102,3 +1102,7 @@ Planificateur, zone **France seule**, langue **French** (réglages par défaut d
 | avril cosmétique, endro cosmétique | 10 k à 100 k | 0 % | 0 % | élevée | marques bio françaises : piste comparatif ou marque |
 
 Suggestions Google du jour : « acide tranexamique peau / exacyl / nom commercial / serum / creme / autre nom / peau pharmacie / the ordinary / peau avant après / ampoule » ; « … et vitamine c / et niacinamide / et grossesse / et rétinol / et azelaique / et alpha arbutin » ; « … ou vitamine c », « … ou acide azelaique » ; « … peau danger / peau noire / peau sensible / peau aroma zone ».
+
+## 28/12/2026
+
+Planificateur non ouvert : le sujet du jour, « phénoxyéthanol » (1 k à 10 k, concurrence faible), a été mesuré le 27/12/2026 (France, French), moins de 60 jours. Suggestions Google du jour : « phénoxyéthanol danger / cancer / cheveux / perturbateur endocrinien / c'est quoi / visage / danger cheveux / interdit en france / est-il dangereux » ; « phenoxyethanol lessive / inci / avis / cosmétique / enceinte / toxicité / inci beauty » ; « phenoxyethanol est il un perturbateur endocrinien », « … est il un alcool » ; « phénoxyéthanol bébé » sans autre suggestion.

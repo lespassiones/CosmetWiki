@@ -37,9 +37,9 @@ const article: Article = {
   resume:
     "La lanoline n'est pas dangereuse : autorisée et classée verte, elle gêne surtout les peaux allergiques à la laine. Le vrai piège est l'ingrédient d'à côté.",
   chapo:
-    "La lanoline, c'est la graisse naturelle de la laine de mouton : elle nourrit la peau et la protège du dessèchement. On l'a trouvée dans 6 236 produits de notre base, classée verte. ++Quand un produit à la lanoline est mal noté, c'est presque toujours à cause d'un autre ingrédient.++",
+    "Non, la lanoline n'est pas dangereuse : c'est la graisse naturelle de la laine de mouton, autorisée sans limite en Europe et classée verte dans 6 236 produits de notre base. Son seul vrai défaut, c'est une allergie possible. ++Quand un produit à la lanoline est mal noté, c'est presque toujours à cause d'un autre ingrédient, souvent le BHT.++",
   publieLe: "2026-11-30",
-  modifieLe: "2026-12-14",
+  modifieLe: "2026-12-28",
   minutes: 7,
   theme: "Lanoline",
   motsCles: [
@@ -90,7 +90,16 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Sur une liste INCI (la liste officielle des ingrédients, au dos du produit), elle porte plusieurs noms. **Lanolin** est la forme simple, dans 3 281 produits de notre base. On trouve aussi **Lanolin Alcohol** (1 174), **Lanolin Oil** (738) et des formes transformées, comme **PEG-75 Lanolin** (477).",
+        "Sur une liste INCI (la liste officielle des ingrédients, au dos du produit), elle porte plusieurs noms. Les formes transformées, comme **PEG-75 Lanolin**, sont classées orange.",
+    },
+    {
+      type: "chiffres",
+      elements: [
+        { valeur: 3281, libelle: "produits l'écrivent Lanolin" },
+        { valeur: 1174, libelle: "produits l'écrivent Lanolin Alcohol" },
+        { valeur: 738, libelle: "produits l'écrivent Lanolin Oil" },
+      ],
+      legende: "Base Cosme Check, fiches actives, relevé du 2026-11-30.",
     },
 
     { type: "h2", texte: "Dans quels produits trouve-t-on de la lanoline ?" },
