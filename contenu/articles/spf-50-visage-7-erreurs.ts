@@ -13,6 +13,11 @@ import type { Article } from "@/contenu/articles";
  * et deux produits présentés comme « ressortant bien à l'analyse » sans note
  * relevée. Ajoutés : Faurschou et Wulf 2007, FDA, Downs 2021, règlement
  * (UE) 2022/1176, Hughes 2013, `h2` en questions, liens internes.
+ *
+ * Retouché le 29/12/2026 : toujours aucun affichage Google malgré la demande
+ * d'indexation du 17/11. Lien sortant vers `creme-solaire-ski` dans la FAQ
+ * (lien entrant en retour depuis l'article du jour), date rafraîchie, URL
+ * repassée dans l'outil d'inspection.
  */
 const article: Article = {
   slug: "spf-50-visage-7-erreurs",
@@ -23,7 +28,7 @@ const article: Article = {
   chapo:
     "Un SPF 50 ne protège comme promis que si tu en mets assez, et que tu en remets. Le SPF, c'est l'indice de protection contre les coups de soleil, mesuré en laboratoire avec une dose que presque personne n'applique. Voici les 7 erreurs les plus fréquentes, et la bonne méthode pour vraiment protéger ton visage.",
   publieLe: "2026-04-15",
-  modifieLe: "2026-11-03",
+  modifieLe: "2026-12-29",
   minutes: 6,
   theme: "crème solaire visage SPF 50",
   motsCles: [
@@ -234,7 +239,7 @@ const article: Article = {
     {
       question: "Faut-il mettre de la crème solaire en hiver ?",
       reponse:
-        "Oui. Les UVA traversent les nuages et les vitres toute l'année, et ce sont eux qui marquent la peau (taches, rides, perte de fermeté). Un SPF 30 à 50 chaque matin suffit en hiver, dans une texture hydratante ou teintée. Sur la neige ou en altitude, remets-en souvent.",
+        "Oui. Les UVA traversent les nuages et les vitres toute l'année, et ce sont eux qui marquent la peau (taches, rides, perte de fermeté). Un SPF 30 à 50 chaque matin suffit en hiver, dans une texture hydratante ou teintée. Sur la neige ou en altitude, remets-en toutes les deux heures : notre point sur la [crème solaire au ski](/blog/creme-solaire-ski).",
     },
     {
       question: "Le fond de teint SPF suffit-il à protéger la peau ?",

@@ -1106,3 +1106,23 @@ Suggestions Google du jour : « acide tranexamique peau / exacyl / nom commercia
 ## 28/12/2026
 
 Planificateur non ouvert : le sujet du jour, « phénoxyéthanol » (1 k à 10 k, concurrence faible), a été mesuré le 27/12/2026 (France, French), moins de 60 jours. Suggestions Google du jour : « phénoxyéthanol danger / cancer / cheveux / perturbateur endocrinien / c'est quoi / visage / danger cheveux / interdit en france / est-il dangereux » ; « phenoxyethanol lessive / inci / avis / cosmétique / enceinte / toxicité / inci beauty » ; « phenoxyethanol est il un perturbateur endocrinien », « … est il un alcool » ; « phénoxyéthanol bébé » sans autre suggestion.
+
+## 29/12/2026 : crème solaire au ski (famille routines)
+
+Planificateur, zone **France seule** (réglage par défaut, zones non élargies ce jour), langue **toutes les langues** : le bouton de langue est grisé (« disabled ») sur la page des résultats, comme le 24/12 ; aucun repli essayé.
+
+| Requête | Volume mensuel | Trois mois | Un an | Concurrence | Remarque |
+|---|---|---|---|---|---|
+| crème solaire ski | 100 à 1 k | **+900 %** | 0 % | élevée | **sujet du jour** (`creme-solaire-ski`), confirme le 07/12 |
+| crème solaire montagne | 100 à 1 k | 0 % | 0 % | élevée | |
+| peau déshydratée | 1 k à 10 k | 0 % | -90 % | élevée | déjà couvert par `peau-seche-visage` |
+| crème peau déshydratée | 100 à 1 k | 0 % | 0 % | élevée | |
+| skincare routine | 1 k à 10 k | 0 % | 0 % | élevée | `routine-skincare` y est en 17,8 (199 affichages) |
+| routine peau mixte | 100 à 1 k | **+900 %** | 0 % | élevée | confirme le 06/11 : prochaine routine |
+| routine soin visage | 100 à 1 k | 0 % | 0 % | élevée | |
+| skincare ado | 100 à 1 k | 0 % | 0 % | élevée | |
+| routine skincare ado | 10 à 100 | 0 % | 0 % | élevée | |
+| crème visage 50 ans, routine visage 50 ans, routine skincare hiver, routine peau mixte hiver | aucun volume | | | | |
+| stick solaire ski | absent du tableau | | | | |
+
+Suggestions Google du jour : « crème solaire ski pharmacie / decathlon / enfant » ; « creme solaire montagne hiver / enfant / quoi prendre / été / stick / bebe / visage » ; « stick solaire ski enfant / stick levre solaire ski / stick solaire visage ski / meilleur stick solaire ski » ; « creme solaire hiver visage / mettre creme solaire hiver / creme solaire sport d hiver ».
