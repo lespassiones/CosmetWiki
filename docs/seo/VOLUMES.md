@@ -1126,3 +1126,21 @@ Planificateur, zone **France seule** (réglage par défaut, zones non élargies 
 | stick solaire ski | absent du tableau | | | | |
 
 Suggestions Google du jour : « crème solaire ski pharmacie / decathlon / enfant » ; « creme solaire montagne hiver / enfant / quoi prendre / été / stick / bebe / visage » ; « stick solaire ski enfant / stick levre solaire ski / stick solaire visage ski / meilleur stick solaire ski » ; « creme solaire hiver visage / mettre creme solaire hiver / creme solaire sport d hiver ».
+
+## 30/12/2026 : lingette démaquillante (famille routines, veille du réveillon)
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France** seule et **toutes les langues** (comme les jours précédents : la zone et la langue n'ont pas été rouvertes, le bouton de langue est grisé depuis le 24/12).
+
+| Requête | Volume mensuel | Trois mois | Un an | Concurrence | Remarque |
+|---|---|---|---|---|---|
+| lingette démaquillante | 1 k à 10 k | 0 % | 0 % | élevée | **sujet du jour** (`lingette-demaquillante`) |
+| fixateur maquillage | 1 k à 10 k | 0 % | 0 % | élevée | piste : composition des sprays fixateurs |
+| spray fixateur maquillage | 1 k à 10 k | 0 % | 0 % | élevée | piste |
+| maquillage paillettes | 1 k à 10 k | 0 % | 0 % | élevée | piste (paillettes et microplastiques) |
+| démaquillage | 100 à 1 k | 0 % | 0 % | élevée | |
+| routine peau mixte | 100 à 1 k | **+900 %** | 0 % | élevée | confirme le 29/12 |
+| dormir avec son maquillage, dormir maquillée | 10 à 100 | 0 % | 0 % | faible | une question de FAQ |
+| se démaquiller | 10 à 100 | 0 % | 0 % | moyenne | |
+| dormir maquillé | aucun volume | | | | |
+
+Suggestions Google du jour : « lingette démaquillante lavable / réutilisable / action / leclerc / demak up / sephora / tissu / yves rocher / nivea » ; « lingettes démaquillantes waterproof / h2o / bioderma / bio » ; « dormir maquillée ».

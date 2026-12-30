@@ -11,6 +11,12 @@ import type { Article } from "@/contenu/articles";
  * Sephora France le 09/11/2026. Les produits Rhode ne sont pas dans la base
  * Cosme Check : aucune note pour eux. Les notes citées sont celles d'autres
  * produits, relevées le 09/11/2026 et déclarées dans `notes`.
+ *
+ * Retouche du 30/12/2026 : la Glazing Milk est entrée dans la base
+ * (810175611600, 12,22, 40 ingrédients, aucun rouge ; PEG-7 Glyceryl Cocoate
+ * et Chlorphenesin orange) : note, `barres` contre la lotion CeraVe au même
+ * trio de céramides, FAQ « bonne marque » et limite de l'article mises à jour.
+ * Les quatre Peptide Lip Tint et Lip Treatment de la base n'ont pas de note.
  */
 const article: Article = {
   slug: "rhode-hailey-bieber-composition",
@@ -21,7 +27,7 @@ const article: Article = {
   chapo:
     "Rhode, la marque fondée par Hailey Bieber, vend des soins simples, sans parfum dans les quatre listes qu'on a lues. Ses formules tiennent la route, mais ==le peptide de son baume star arrive en 17e place sur 27==. Et ++un détail de la loi européenne++ change la façon de lire ce genre de chiffre.",
   publieLe: "2026-11-09",
-  modifieLe: "2026-11-23",
+  modifieLe: "2026-12-30",
   minutes: 7,
   theme: "rhode hailey bieber",
   motsCles: [
@@ -63,7 +69,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Voici la limite de cet article : les produits Rhode ne sont pas encore dans la base Cosme Check. **Ils n'ont donc pas de note ici.** On a lu leur liste INCI, c'est-à-dire la liste officielle des ingrédients, sur les fiches [Sephora France](https://www.sephora.fr/p/peptide-lip-treatment---effet-glaze-nourrissant-P1000209352.html), le 9 novembre 2026.",
+        "Voici la limite de cet article : seule la Glazing Milk est notée dans la base Cosme Check. **Les autres produits Rhode n'ont pas encore de note.** On a lu leur liste INCI, c'est-à-dire la liste officielle des ingrédients, sur les fiches [Sephora France](https://www.sephora.fr/p/peptide-lip-treatment---effet-glaze-nourrissant-P1000209352.html), le 9 novembre 2026.",
     },
 
     { type: "h2", texte: "Quels produits vend la marque de Hailey Bieber ?" },
@@ -82,12 +88,12 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Surtout des huiles de synthèse, du beurre de karité et des cires : c'est un baume brillant classique, bien construit. On lit ici la version sans parfum (*Unscented*), avec ses 27 ingrédients. La liste démarre par le Hydrogenated Polyisobutene, une huile de synthèse qui donne l'effet glacé, puis le Diisostearyl Malate, qui adoucit, et le beurre de karité en 3e place.",
+        "Surtout des huiles de synthèse, du beurre de karité et des cires : c'est un baume brillant classique, bien construit. On lit ici la version sans parfum (*Unscented*), 27 ingrédients. La liste démarre par le Hydrogenated Polyisobutene, une huile de synthèse qui donne l'effet glacé et le beurre de karité en 3e place.",
     },
     {
       type: "p",
       texte:
-        "Ces corps gras sont des **occlusifs** : ils posent un film qui empêche l'eau de s'évaporer ([Purnamawati et al., *Clinical Medicine & Research*, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5849435/)). C'est ce film qui rend les lèvres plus douces, tout de suite. Et le fameux peptide ? Le Palmitoyl Tripeptide-1 n'arrive qu'en 17e place, juste après deux formes de vitamine E et une de vitamine C.",
+        "Ces corps gras sont des **occlusifs** : ils posent un film qui empêche l'eau de s'évaporer ([Purnamawati et al., *Clinical Medicine & Research*, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5849435/)). Et le fameux peptide ? Le Palmitoyl Tripeptide-1 n'arrive qu'en 17e place, juste après deux formes de vitamine E et une de vitamine C.",
     },
     {
       type: "fiche",
@@ -101,7 +107,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Ce baume n'est pas seul sur ce créneau. Notre base compte ==43 produits pour les lèvres== qui mélangent les mêmes trois premiers ingrédients et ce même peptide. Le peptide reste rare : il est présent dans 165 soins des lèvres sur 6 923. Les notes des 43 vont de 7,19 à 12,29 sur 20.",
+        "Notre base compte ==43 produits pour les lèvres== qui mélangent les mêmes trois premiers ingrédients et ce même peptide. Le peptide reste rare : il est présent dans 165 soins des lèvres sur 6 923. Les notes des 43 vont de 7,19 à 12,29 sur 20.",
     },
     {
       type: "tableau",
@@ -111,7 +117,7 @@ const article: Article = {
         ["Catrice, Kiss & Glow Peptide Lip Tint.", "Même peptide, teinté comme le Peptide Lip Tint.", "11,93 sur 20."],
       ],
       legende:
-        "Listes et notes relevées dans la base Cosme Check le 09/11/2026. Rhode n'y figure pas. [Comment l'app classe les ingrédients](/comment-ca-marche).",
+        "Listes et notes relevées dans la base Cosme Check le 09/11/2026. Le baume Rhode n'y est pas noté. [Comment l'app classe les ingrédients](/comment-ca-marche).",
     },
     {
       type: "p",
@@ -128,7 +134,22 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Ce trio n'a rien d'exclusif : il figure dans ==2 328 produits de notre base==. La Lotion Faciale Hydratante CeraVe, par exemple, le contient et obtient 12,17 sur 20. La Glazing Milk ajoute quatre formes d'[acide hyaluronique](/blog/acide-hyaluronique), de la [glycérine](/blog/glycerine) en 4e place et un émollient léger, un corps gras qui adoucit. Sa formule a du sens pour une peau qui tire.",
+        "Ce trio n'a rien d'exclusif : il figure dans ==2 328 produits de notre base==. La Glazing Milk ajoute quatre formes d'[acide hyaluronique](/blog/acide-hyaluronique), de la [glycérine](/blog/glycerine) en 4e place et un émollient léger, un corps gras qui adoucit. Sa formule a du sens pour une peau qui tire.",
+    },
+    {
+      type: "p",
+      texte:
+        "Depuis décembre, la Glazing Milk est notée dans notre base : ==12,22 sur 20==, sans ingrédient rouge, avec deux orange en fin de liste. C'est le niveau de la lotion CeraVe aux mêmes céramides.",
+    },
+    {
+      type: "barres",
+      titre: "Même trio de céramides, même niveau",
+      sur: 20,
+      barres: [
+        { libelle: "Rhode, Glazing Milk", valeur: 12.22 },
+        { libelle: "CeraVe, Lotion Faciale Hydratante", valeur: 12.17 },
+      ],
+      legende: "Base Cosme Check, notes relevées le 2026-12-30. La note juge la composition, pas l'effet.",
     },
 
     { type: "h2", texte: "Peptide Glazing Fluid : que fait ce sérum ?" },
@@ -140,7 +161,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Le peptide, l'Acetyl Hexapeptide-8, arrive en 9e place. On le connaît sous le nom d'Argireline. Dans une petite étude citée par une revue scientifique, une crème à ==10 %== a réduit les rides autour des yeux de 30 %, chez 10 femmes, en 30 jours ([Schagen, *Cosmetics*, 2017](https://www.mdpi.com/2079-9284/4/2/16)). Les marques qui affichent ce dosage existent : la solution Argireline 10 % de The Ordinary obtient 11,84 sur 20 dans notre base. Rhode, elle, ne donne pas le sien sur sa liste.",
+        "Le peptide, l'Acetyl Hexapeptide-8, arrive en 9e place. On le connaît sous le nom d'Argireline. Dans une petite étude (10 femmes, 30 jours), une crème à ==10 %== a réduit de 30 % les rides autour des yeux ([Schagen, *Cosmetics*, 2017](https://www.mdpi.com/2079-9284/4/2/16)). Les marques qui affichent ce dosage existent : la solution Argireline 10 % de The Ordinary obtient 11,84 sur 20 dans notre base. Rhode, elle, ne donne pas le sien sur sa liste.",
     },
 
     { type: "h2", texte: "Barrier Restore Cream : la crème la plus complète ?" },
@@ -152,7 +173,7 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Côté conservateurs, le phénoxyéthanol arrive juste derrière les peptides. C'est un conservateur classique, autorisé jusqu'à 1 % en Europe. On le retrouve dans les trois soins du visage lus ici. Aucun des quatre produits ne contient de parfum dans la liste relevée. Attention : d'autres versions du baume ont leur propre liste, donc lis celle de ta teinte.",
+        "Côté conservateurs, le phénoxyéthanol arrive juste derrière les peptides. C'est un conservateur classique, autorisé jusqu'à 1 % en Europe. Aucun des quatre produits ne contient de parfum dans la liste relevée. Chaque version du baume a sa liste : lis celle de ta teinte.",
     },
     {
       type: "cta",
@@ -202,7 +223,7 @@ const article: Article = {
     {
       question: "Rhode est-elle une bonne marque ?",
       reponse:
-        "Ses formules lues ici sont courtes, sans parfum et construites autour d'actifs connus : céramides, niacinamide, peptides. Elles ne sont pas notées par Cosme Check, car la marque n'est pas encore dans notre base. Ses doses ne sont pas données sur les listes, donc l'effet des peptides reste impossible à vérifier.",
+        "Ses formules lues ici sont courtes, sans parfum et construites autour d'actifs connus : céramides, niacinamide, peptides. La Glazing Milk, seul produit Rhode noté dans notre base, obtient 12,22 sur 20, sans ingrédient rouge. Ses doses ne sont pas données sur les listes, donc l'effet des peptides reste impossible à vérifier.",
     },
     {
       question: "Rhode glazing fluid vs milk ?",
@@ -238,7 +259,13 @@ const article: Article = {
       produit: "CeraVe, Lotion Faciale Hydratante (89 ml)",
       ean: "3606000537446",
       note: 12.17,
-      releveeLe: "2026-11-09",
+      releveeLe: "2026-12-30",
+    },
+    {
+      produit: "Rhode, Glazing Milk (124 ml)",
+      ean: "810175611600",
+      note: 12.22,
+      releveeLe: "2026-12-30",
     },
     {
       produit: "The Ordinary, Solution Argireline 10 % (30 ml)",

@@ -128,6 +128,7 @@ import huileProdigieuseNuxe from "./articles/huile-prodigieuse-nuxe";
 import acideTranexamique from "./articles/acide-tranexamique";
 import phenoxyethanol from "./articles/phenoxyethanol";
 import cremeSolaireSki from "./articles/creme-solaire-ski";
+import lingetteDemaquillante from "./articles/lingette-demaquillante";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -549,6 +550,7 @@ export const ARTICLES: readonly Article[] = [
   acideTranexamique,
   phenoxyethanol,
   cremeSolaireSki,
+  lingetteDemaquillante,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,
