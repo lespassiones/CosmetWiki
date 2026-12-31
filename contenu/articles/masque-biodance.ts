@@ -20,7 +20,7 @@ const article: Article = {
   chapo:
     "Le masque Biodance Bio-Collagen hydrate bien, mais pas grâce au collagène : il arrive en **25e position sur 34 ingrédients**, et sa molécule est bien trop grosse pour entrer dans la peau. Ce qui travaille, c'est l'eau, la glycérine et le gel qui colle à ton visage pendant des heures. On a lu toute la liste, et ++la note de la base te dit lequel des masques de la marque choisir++.",
   publieLe: "2026-10-24",
-  modifieLe: "2026-11-25",
+  modifieLe: "2026-12-31",
   minutes: 7,
   theme: "masque biodance",
   motsCles: [
@@ -169,13 +169,19 @@ const article: Article = {
 
     { type: "h2", texte: "Comment l'utiliser sans faire de bêtise ?" },
     {
-      type: "liste",
-      style: "coches",
-      items: [
-        "Sur une peau propre et sèche, le soir. Retire le film protecteur, pose le gel, lisse-le avec les doigts.",
-        "Garde-le quelques heures, jusqu'à ce qu'il devienne transparent. Puis retire-le et masse ce qui reste.",
-        "Une à deux fois par semaine suffit : entre deux, une [crème hydratante adaptée à ta peau](/blog/cremes-hydratantes-reparatrices) fait le même travail de fond.",
+      type: "etapes",
+      titre: "Le masque Biodance, en 4 gestes",
+      etapes: [
+        { titre: "Peau propre et sèche", texte: "Le soir, après le démaquillage, sans crème dessous.", picto: "goutte" },
+        { titre: "Pose et lisse", texte: "Retire les deux films, pose le gel, chasse les bulles avec les doigts.", picto: "main" },
+        { titre: "Attends qu'il soit transparent", texte: "Quelques heures : deux pour commencer si ta peau réagit vite.", picto: "temps" },
+        { titre: "Retire et masse", texte: "Fais pénétrer ce qui reste, sans rincer. Une à deux fois par semaine.", picto: "lune" },
       ],
+    },
+    {
+      type: "p",
+      texte:
+        "Entre deux masques, une [crème hydratante adaptée à ta peau](/blog/cremes-hydratantes-reparatrices) fait le même travail de fond.",
     },
     {
       type: "liste",
@@ -199,9 +205,9 @@ const article: Article = {
         "Pose-le le soir sur une peau propre et sèche, après avoir retiré les deux films en plastique. Lisse le gel avec les doigts pour chasser les bulles d'air. Garde-le quelques heures, jusqu'à ce qu'il devienne transparent, puis retire-le et fais pénétrer le reste en massant. Pas besoin de rincer.",
     },
     {
-      question: "Le masque Biodance est-il bon pour la peau ?",
+      question: "Masque Biodance danger ?",
       reponse:
-        "Il hydrate bien et ne contient pas de parfum. Sa note est de 12,49 sur 20 dans Cosme Check, avec un seul ingrédient orange, un polymère de synthèse. Son effet vient surtout de l'eau, de la glycérine et du gel qui couvre la peau, pas du collagène, placé en 25e position.",
+        "Pas de danger connu : le Bio-Collagen obtient 12,49 sur 20 dans Cosme Check, sans ingrédient rouge ni parfum, avec un seul ingrédient orange. Le vrai risque vient de la pose : un gel qui couvre la peau des heures peut gêner une peau grasse, et le masque est souvent copié. Achète-le chez un revendeur connu et scanne la boîte.",
     },
     {
       question: "Combien de temps garder le masque Biodance ?",
