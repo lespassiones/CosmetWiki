@@ -335,14 +335,14 @@ const SECTIONS: Section[] = [
   {
     id: "advisor",
     number: "07",
-    eyebrow: "Conseiller personnel",
-    title: "Beauty Advisor",
+    eyebrow: "Notre assistante IA",
+    title: "Perle, quand tu hésites",
     description:
-      "Notre coach IA spécialisé en cosmétique répond à tes questions selon ton type de peau, ta routine actuelle et tes contraintes. Pas un chatbot générique entraîné sur du marketing, mais un vrai compagnon beauté, branché sur notre base d'ingrédients.",
+      "Perle est une IA spécialisée en cosmétique. Elle répond à tes questions selon ton type de peau, ta routine actuelle et ce que tu évites, à partir de notre base d'ingrédients, pas des arguments des marques.",
     keywords: [
       "ton type de peau",
       "ta routine actuelle",
-      "vrai compagnon beauté",
+      "notre base d'ingrédients",
     ],
     useCases: [
       "« Mon sérum contient du rétinol. Je peux l'utiliser tous les soirs ? »",
@@ -352,11 +352,11 @@ const SECTIONS: Section[] = [
     benefits: [
       {
         title: "Connaît ton profil",
-        body: "Type de peau, sensibilités, routine actuelle, contraintes : l'advisor adapte chacune de ses réponses à toi.",
+        body: "Type de peau, sensibilités, routine actuelle, contraintes : Perle adapte chacune de ses réponses à toi.",
       },
       {
-        title: "Questions illimitées",
-        body: "Demande l'avis sur un produit, une routine, une marque, un ingrédient, autant de fois que nécessaire.",
+        title: "Tous tes sujets",
+        body: "Un produit, une routine, une marque, un ingrédient. En gratuit, une question utilise une de tes réponses de la semaine ; avec Premium, tu en as jusqu'à 50 par jour.",
       },
       {
         title: "Sources vérifiables",
@@ -391,7 +391,7 @@ function buildJsonLd() {
           "Couverture de tes objectifs beauté sur toute ta routine",
           "Recommandations personnalisées d'alternatives mieux notées",
           "Analyse INCI par scan, liste collée ou recherche par nom",
-          "Coach IA cosmétique (Beauty Advisor)",
+          "Perle, assistante IA cosmétique",
         ],
         inLanguage: "fr",
       },
@@ -454,8 +454,8 @@ export default function FonctionnalitesPage() {
             </h1>
             <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-ink-muted sm:text-[16px]">
               Découvre tous les outils Cosme Check pour mieux comprendre tes
-              produits. De l&apos;analyse de la promesse marketing au coach IA
-              personnel.
+              produits, de l&apos;analyse de la promesse marketing à Perle, notre
+              assistante IA.
             </p>
           </div>
         </section>

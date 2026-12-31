@@ -56,8 +56,10 @@ export default function CGUPage() {
         compte.
       </p>
       <p>
-        Un abonnement premium payant, facultatif, inclut davantage de crédits
-        pour les fonctions d&apos;intelligence artificielle. Les tarifs et le contenu de l&apos;offre sont clairement présentés avant tout
+        Un abonnement premium payant, facultatif, inclut davantage de réponses
+        personnalisées par intelligence artificielle et l&apos;ensemble des
+        produits de remplacement proposés. Les tarifs et le contenu de
+        l&apos;offre sont clairement présentés avant tout
         paiement. Les paiements sont traités de manière sécurisée par notre
         prestataire Stripe&nbsp;; aucune donnée bancaire complète ne transite ni
         n&apos;est stockée par nos serveurs.

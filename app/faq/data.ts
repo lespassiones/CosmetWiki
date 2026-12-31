@@ -176,7 +176,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     dot: "jaune",
     question: "L'application est-elle gratuite ?",
     answer:
-      "Oui. Scanner un produit, voir sa note et le détail de ses ingrédients, c'est gratuit, sans limite de produits. Tu reçois aussi des crédits chaque semaine pour les analyses faites pour ta peau. Premium est facultatif : mêmes fonctions, avec beaucoup plus de crédits, chaque jour.",
+      "Oui. Scanner un produit, voir sa note et ses ingrédients, garder ton historique et recevoir une alerte sur ce que tu évites, c'est gratuit, sans limite. Tu as aussi 3 produits vérifiés pour ta peau la première semaine, puis 1 par semaine, et un premier remplaçant offert. Premium est facultatif.",
     learnMore: { href: "/offre", label: "Voir les offres" },
   },
   {
@@ -185,15 +185,15 @@ export const FAQ_ITEMS: FaqItem[] = [
     dot: "jaune",
     question: "Que comprend l'offre premium ?",
     answer:
-      "50 crédits par jour au lieu de 5 par semaine, pour toutes les analyses faites pour ta peau : conseils selon ton profil, promesses vérifiées, questions au coach IA, comparaison détaillée et routine organisée.",
+      "Tous tes produits vérifiés pour ta peau, tous les remplaçants qui te vont mieux, tes objectifs regardés produit par produit, et Perle, notre IA, quand tu hésites. Jusqu'à 50 réponses par jour.",
   },
   {
     id: "credits",
     category: "Compte & abonnement",
     dot: "jaune",
-    question: "Comment fonctionnent les crédits ?",
+    question: "Comment marchent les réponses gratuites ?",
     answer:
-      "Un crédit sert à une analyse faite pour toi par l'IA (conseils selon ton profil, promesses vérifiées, question au coach IA, comparaison détaillée). Scanner un produit et lire sa note n'en coûte aucun. Le compte gratuit en reçoit 5 chaque semaine ; Premium en donne 50 par jour.",
+      "Une réponse de Perle, c'est une vérification faite pour toi : un produit regardé avec ton profil, une promesse en détail, une question ou une comparaison. Perle est une IA. Scanner un produit et lire sa note n'en utilise aucune. En gratuit, tu en as 3 la première semaine, puis 1 par semaine. Avec Premium, jusqu'à 50 par jour.",
   },
   {
     id: "annulation",

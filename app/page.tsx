@@ -85,7 +85,7 @@ function buildHomeJsonLd() {
           "Couverture de tes objectifs beauté sur toute ta routine",
           "Recommandations personnalisées d'alternatives mieux notées",
           "Analyse INCI par scan, liste collée ou recherche par nom",
-          "Coach IA cosmétique (Beauty Advisor)",
+          "Perle, assistante IA cosmétique",
         ],
         // Trois offres nommées : l'app est gratuite, Premium existe en
         // mensuel et en annuel. Ces montants doivent rester ceux de

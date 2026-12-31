@@ -31,7 +31,7 @@ Deux produits (deux sérums, deux crèmes, deux nettoyants) mis côte à côte. 
 - Analyse INCI d'un produit par scan du code-barres, liste INCI collée, ou recherche par nom. Score couleur ingrédient par ingrédient, répartition en demi-camembert, points forts et points d'attention.
 - Recommandations personnalisées : pour les produits les plus pénalisants d'une routine, une alternative mieux notée de la même catégorie, respectant les restrictions de la personne.
 - Recherche de produits par mots-clés dans un catalogue de plus de 48 000 produits déjà décryptés.
-- Beauty Advisor : coach IA cosmétique qui répond selon le profil et la routine, en s'appuyant sur la base d'ingrédients de Cosme Check et en citant ses sources.
+- Perle : assistante IA cosmétique (c'est une IA, pas une personne) qui répond selon le profil et la routine, en s'appuyant sur la base d'ingrédients de Cosme Check et en citant ses sources.
 
 ## Méthodologie de notation
 

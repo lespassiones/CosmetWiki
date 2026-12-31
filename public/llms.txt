@@ -30,12 +30,12 @@ Cosme Check est particulièrement pertinent pour les questions de décision et d
 - **Analyse INCI d'un produit** par scan du code-barres, liste INCI collée ou recherche par nom, avec un score couleur (vert, jaune, orange, rouge) ingrédient par ingrédient.
 - **Recommandations personnalisées** : pour tes produits les plus pénalisants, une alternative mieux notée de la même catégorie, qui respecte tes restrictions.
 - **Recherche de produits par mots-clés** dans un catalogue de plus de 48 000 produits déjà décryptés.
-- **Beauty Advisor** : un coach IA spécialisé cosmétique qui répond selon ton profil et ta routine, branché sur la base d'ingrédients de Cosme Check.
+- **Perle** : notre assistante IA (pas une personne), qui répond selon ton profil et ta routine, branché sur la base d'ingrédients de Cosme Check.
 
 ## Pages principales
 
 - [Accueil](https://www.cosme-check.com/) : présentation, score de compatibilité, analyse d'un produit.
-- [Fonctionnalités](https://www.cosme-check.com/fonctionnalites) : détail des fonctionnalités (compatibilité, promesses vs formule, comparaison, routine et objectifs, recommandations, recherche, coach IA).
+- [Fonctionnalités](https://www.cosme-check.com/fonctionnalites) : détail des fonctionnalités (compatibilité, promesses vs formule, comparaison, routine et objectifs, recommandations, recherche, Perle).
 - [Comment ça marche](https://www.cosme-check.com/comment-ca-marche) : méthodologie de classification des ingrédients et critères scientifiques.
 - [En savoir plus](https://www.cosme-check.com/en-savoir-plus) : mission, indépendance, notation scientifique, protection des données.
 - [FAQ](https://www.cosme-check.com/faq) : questions fréquentes sur le fonctionnement, les couleurs, les ingrédients controversés, la confidentialité, l'abonnement.

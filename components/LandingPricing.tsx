@@ -69,9 +69,9 @@ export function LandingPricing() {
               du sur-mesure
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed text-ink-muted">
-              L&apos;analyse de la formule est gratuite, sans limite de produits.
-              Premium te donne 50 crédits par jour pour les analyses, les
-              alternatives et les conseils adaptés à ta peau.
+              Scanner un produit, lire sa note et ses ingrédients : c&apos;est
+              gratuit, sans limite. Premium vérifie tous tes produits pour ta
+              peau et te montre par quoi remplacer ceux qui ne te vont pas.
             </p>
           </div>
         </FadeInSection>

@@ -98,20 +98,25 @@ export const PRICING_PLANS: readonly PricingPlan[] = [
 
 /** Ce que Premium débloque. Repris mot pour mot du paywall de l'app. */
 export const PREMIUM_BENEFITS: readonly string[] = [
-  "Analyse de chaque produit personnalisée à ton profil",
-  "Alternatives plus propres choisies pour toi",
-  "Suggestions et conseils adaptés à ta peau",
-  "Analyse des promesses produit selon ton profil",
-  "Amélioration de ta routine, sur-mesure",
-  "50 crédits par jour pour trouver les produits faits pour toi",
+  "Tous tes produits vérifiés pour ta peau",
+  "Pour chacun, tous les remplaçants qui te vont mieux",
+  "Tes objectifs : ce que ta routine couvre, ce qui manque",
+  "Perle, notre IA, quand tu hésites",
+  "Jusqu'à 50 réponses par jour",
 ] as const;
 
-/** Ce que le plan gratuit couvre, pour que la comparaison soit honnête. */
+/**
+ * Ce que le plan gratuit couvre, pour que la comparaison soit honnête. Les
+ * nombres sont ceux de la base (`credit_tiers`, `app_config`) et des fiches des
+ * magasins : ils changent partout le même jour.
+ */
 export const FREE_BENEFITS: readonly string[] = [
-  "Scan du code-barres, photo, lien ou liste INCI",
+  "Scan du code-barres, recherche par nom ou liste INCI, sans limite",
   "Note de la formule et détail ingrédient par ingrédient",
   "Alertes sur tes ingrédients évités",
-  "5 crédits offerts chaque semaine pour les analyses faites pour ta peau",
+  "Tout ton historique, et tes favoris",
+  "3 produits vérifiés pour ta peau la première semaine, puis 1 par semaine",
+  "Un premier remplaçant offert",
 ] as const;
 
 /**
