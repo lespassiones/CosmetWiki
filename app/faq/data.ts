@@ -176,7 +176,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     dot: "jaune",
     question: "L'application est-elle gratuite ?",
     answer:
-      "Oui, l'essentiel est gratuit : scanner un produit, consulter le détail des ingrédients. Une formule premium débloque l'historique illimité, l'analyse de routine complète, le coach IA et la comparaison avancée.",
+      "Oui. Scanner un produit, voir sa note et le détail de ses ingrédients, c'est gratuit, sans limite de produits. Tu reçois aussi des crédits chaque semaine pour les analyses faites pour ta peau. Premium est facultatif : mêmes fonctions, avec beaucoup plus de crédits, chaque jour.",
     learnMore: { href: "/offre", label: "Voir les offres" },
   },
   {
@@ -185,7 +185,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     dot: "jaune",
     question: "Que comprend l'offre premium ?",
     answer:
-      "Analyses illimitées, sauvegarde de tous tes scans, routine personnalisée évaluée globalement, conseils IA selon ton profil, comparaison de produits avancée, et accès prioritaire aux nouvelles fonctionnalités.",
+      "50 crédits par jour au lieu de 5 par semaine, pour toutes les analyses faites pour ta peau : conseils selon ton profil, promesses vérifiées, questions au coach IA, comparaison détaillée et routine organisée.",
   },
   {
     id: "credits",
@@ -193,7 +193,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     dot: "jaune",
     question: "Comment fonctionnent les crédits ?",
     answer:
-      "Les crédits sont utilisés pour certaines actions premium ponctuelles (analyse approfondie, suggestions IA, comparaison avancée). Le compte gratuit en reçoit chaque mois ; l'offre premium en inclut un volume bien plus large.",
+      "Un crédit sert à une analyse faite pour toi par l'IA (conseils selon ton profil, promesses vérifiées, question au coach IA, comparaison détaillée). Scanner un produit et lire sa note n'en coûte aucun. Le compte gratuit en reçoit 5 chaque semaine ; Premium en donne 50 par jour.",
   },
   {
     id: "annulation",

@@ -90,14 +90,15 @@ export default function ConfidentialitePage() {
       <p>
         Certaines fonctionnalités (analyse des listes INCI, assistant beauté,
         synthèses personnalisées) reposent sur des modèles d&apos;intelligence
-        artificielle fournis par <strong>OpenAI</strong> et{" "}
+        artificielle fournis par <strong>OpenAI</strong>,{" "}
+        <strong>Anthropic</strong> (Claude, en secours) et{" "}
         <strong>Mistral AI</strong>. Pour produire ces résultats, seules les
         données strictement nécessaires leur sont transmises&nbsp;: les listes
         d&apos;ingrédients (INCI) et, le cas échéant, ton profil de peau. Ces
         données ne servent pas à entraîner leurs modèles. Mistral AI est une
         société française hébergeant ses traitements principalement dans
-        l&apos;Union européenne&nbsp;; les traitements réalisés par OpenAI
-        impliquent un transfert hors UE, encadré par les Clauses Contractuelles
+        l&apos;Union européenne&nbsp;; les traitements réalisés par OpenAI et
+        Anthropic impliquent un transfert hors UE, encadré par les Clauses Contractuelles
         Types de la Commission européenne.
       </p>
 

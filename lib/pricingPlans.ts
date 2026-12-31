@@ -111,7 +111,7 @@ export const FREE_BENEFITS: readonly string[] = [
   "Scan du code-barres, photo, lien ou liste INCI",
   "Note de la formule et détail ingrédient par ingrédient",
   "Alertes sur tes ingrédients évités",
-  "Crédits quotidiens offerts",
+  "5 crédits offerts chaque semaine pour les analyses faites pour ta peau",
 ] as const;
 
 /**

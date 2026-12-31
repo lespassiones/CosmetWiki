@@ -63,6 +63,12 @@ export const LEGAL = {
       website: "https://openai.com/policies/privacy-policy",
     },
     {
+      name: "Anthropic Ireland, Limited",
+      role: "Analyses INCI, assistant beauté et génération de résumés, en secours quand OpenAI ne répond pas (transfert hors UE encadré par les Clauses Contractuelles Types)",
+      location: "Irlande / États-Unis",
+      website: "https://www.anthropic.com/legal/privacy",
+    },
+    {
       name: "Mistral AI SAS",
       role: "Traitement par intelligence artificielle des analyses INCI et de l'assistant (société française, hébergement principalement dans l'Union européenne)",
       location: "Union européenne (France)",
@@ -88,5 +94,5 @@ export const LEGAL = {
     },
   ],
 
-  lastUpdated: "24 décembre 2026",
+  lastUpdated: "31 décembre 2026",
 } as const;

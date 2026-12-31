@@ -70,8 +70,8 @@ export function LandingPricing() {
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed text-ink-muted">
               L&apos;analyse de la formule est gratuite, sans limite de produits.
-              Premium ajoute la personnalisation à ton profil, les alternatives
-              et les conseils adaptés à ta peau.
+              Premium te donne 50 crédits par jour pour les analyses, les
+              alternatives et les conseils adaptés à ta peau.
             </p>
           </div>
         </FadeInSection>
