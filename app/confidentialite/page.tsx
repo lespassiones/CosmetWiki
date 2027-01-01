@@ -94,7 +94,8 @@ export default function ConfidentialitePage() {
         <strong>Anthropic</strong> (Claude, en secours) et{" "}
         <strong>Mistral AI</strong>. Pour produire ces résultats, seules les
         données strictement nécessaires leur sont transmises&nbsp;: les listes
-        d&apos;ingrédients (INCI) et, le cas échéant, ton profil de peau. Ton
+        d&apos;ingrédients (INCI) et, le cas échéant, ton profil beauté
+        (peau, cheveux, ce que tu évites et ce que tu y as écrit toi-même). Ton
         nom, ton prénom et ton adresse email ne leur sont pas envoyés. Ces
         données ne servent pas à entraîner leurs modèles. Mistral AI est une
         société française hébergeant ses traitements principalement dans

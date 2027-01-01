@@ -91,7 +91,8 @@ export default function PrivacyPage() {
         summaries) rely on artificial-intelligence models provided by{" "}
         <strong>OpenAI</strong>, <strong>Anthropic</strong> (Claude, as a backup)
         and <strong>Mistral AI</strong>. To produce these results, only the strictly necessary data is sent to them&nbsp;: the
-        ingredient (INCI) lists and, where applicable, your skin profile. Your
+        ingredient (INCI) lists and, where applicable, your beauty
+        profile (skin, hair, what you avoid and anything you wrote in it yourself). Your
         name, first name and email address are not sent to them. This
         data is not used to train their models. Mistral AI is a French company
         hosting its processing mainly within the European Union&nbsp;; processing
