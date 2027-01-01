@@ -1144,3 +1144,18 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | dormir maquillé | aucun volume | | | | |
 
 Suggestions Google du jour : « lingette démaquillante lavable / réutilisable / action / leclerc / demak up / sephora / tissu / yves rocher / nivea » ; « lingettes démaquillantes waterproof / h2o / bioderma / bio » ; « dormir maquillée ».
+
+## 01/01/2027
+
+Planificateur, « Obtenir le volume de recherche et les prévisions », zone **France seule**, **toutes les langues** (réglages par défaut du plan, zones non élargies, bouton de langue non retenté : buzz de moins de 72 h, mesure faite pour la taille de la tête).
+
+| Requête | Volume mensuel | Variation 3 mois | Variation sur un an | Concurrence | Note |
+|---|---|---|---|---|---|
+| eliza jones | 1 k à 10 k | **+900 %** | 0 % | élevée | **sujet du jour** (`eliza-jones-avis`) |
+| eliza jones serum | 100 à 1 k | 0 % | -90 % | élevée | sujet du jour |
+| serum action | 100 à 1 k | 0 % | 0 % | moyenne | |
+| serum acide hyaluronique | 1 k à 10 k | 0 % | 0 % | élevée | remesure (20/10 : idem) |
+| the ordinary acide hyaluronique | 100 à 1 k | 0 % | -90 % | élevée | |
+| serum acide hyaluronique pas cher, dupe the ordinary, the ordinary dupe, acide hyaluronique the ordinary avis | 10 à 100 | 0 % | 0 % | élevée ou moyenne | |
+
+Suggestions Google du jour (« eliza jones … ») : « super booster », « avis », « hyaluronic acid », « crème avis », « origine », « retinol », « super booster age defense utilisation », « action » ; « avis yuka », « test animaux », « laboratories avis ».

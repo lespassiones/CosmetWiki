@@ -32,13 +32,13 @@ import type { Article } from "@/contenu/articles";
 const article: Article = {
   slug: "cold-cream",
   titre: "Arrête de choisir ton cold cream sur le nom : chez Avène, il va de 1,25 à 16,72",
-  titreSeo: "Cold cream Avène : composition et 212 notes",
+  titreSeo: "Cold cream : c'est quoi, et lequel choisir ?",
   resume:
     "Un cold cream, c'est de la cire d'abeille, de l'huile et de l'eau. Sur 212 produits qui portent ce nom, un sur trois passe sous 10. Lis la liste.",
   chapo:
     "Un cold cream, c'est une crème de cire d'abeille, d'huile et d'eau, qui protège la peau du froid. Mais le nom n'est pas protégé : ++chez Avène, il va de 1,25 à 16,72.++ Voici ce qu'il faut lire avant d'acheter.",
   publieLe: "2026-12-19",
-  modifieLe: "2026-12-19",
+  modifieLe: "2027-01-01",
   minutes: 3,
   theme: "Cold cream",
   motsCles: [
