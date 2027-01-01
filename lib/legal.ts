@@ -64,7 +64,7 @@ export const LEGAL = {
     },
     {
       name: "Anthropic Ireland, Limited",
-      role: "Analyses INCI, assistant beauté et génération de résumés, en secours quand OpenAI ne répond pas (transfert hors UE encadré par les Clauses Contractuelles Types)",
+      role: "Analyses INCI, assistant beauté et génération de résumés : Claude peut répondre en premier pour l'assistante Perle, et en secours quand OpenAI ne répond pas pour le reste (transfert hors UE encadré par les Clauses Contractuelles Types)",
       location: "Irlande / États-Unis",
       website: "https://www.anthropic.com/legal/privacy",
     },

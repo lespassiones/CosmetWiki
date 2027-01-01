@@ -88,11 +88,12 @@ export default function ConfidentialitePage() {
 
       <h3>2.3 Intelligence artificielle</h3>
       <p>
-        Certaines fonctionnalités (analyse des listes INCI, assistant beauté,
-        synthèses personnalisées) reposent sur des modèles d&apos;intelligence
+        Certaines fonctionnalités (analyse des listes INCI, assistante beauté
+        Perle, synthèses personnalisées) reposent sur des modèles d&apos;intelligence
         artificielle fournis par <strong>OpenAI</strong>,{" "}
-        <strong>Anthropic</strong> (Claude, en secours) et{" "}
-        <strong>Mistral AI</strong>. Pour produire ces résultats, seules les
+        <strong>Anthropic</strong> (modèle Claude) et{" "}
+        <strong>Mistral AI</strong>. Claude peut répondre en premier pour Perle,
+        et en secours pour le reste. Pour produire ces résultats, seules les
         données strictement nécessaires leur sont transmises&nbsp;: les listes
         d&apos;ingrédients (INCI) et, le cas échéant, ton profil beauté
         (peau, cheveux, ce que tu évites et ce que tu y as écrit toi-même). Ton
@@ -101,7 +102,9 @@ export default function ConfidentialitePage() {
         société française hébergeant ses traitements principalement dans
         l&apos;Union européenne&nbsp;; les traitements réalisés par OpenAI et
         Anthropic impliquent un transfert hors UE, encadré par les Clauses Contractuelles
-        Types de la Commission européenne.
+        Types de la Commission européenne. OpenAI et Anthropic suppriment ces
+        données sous 30 jours, sauf obligation légale ou contenu contraire à
+        leurs règles d&apos;usage.
       </p>
 
       <h3>2.4 Dans l&apos;application mobile</h3>

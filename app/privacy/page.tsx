@@ -87,17 +87,20 @@ export default function PrivacyPage() {
 
       <h3>2.3 Artificial Intelligence</h3>
       <p>
-        Some features (INCI list analysis, beauty assistant, personalized
+        Some features (INCI list analysis, the beauty assistant Perle, personalized
         summaries) rely on artificial-intelligence models provided by{" "}
-        <strong>OpenAI</strong>, <strong>Anthropic</strong> (Claude, as a backup)
-        and <strong>Mistral AI</strong>. To produce these results, only the strictly necessary data is sent to them&nbsp;: the
+        <strong>OpenAI</strong>, <strong>Anthropic</strong> (Claude)
+        and <strong>Mistral AI</strong>. Claude may answer first for Perle, and acts as a
+        backup for everything else. To produce these results, only the strictly necessary data is sent to them&nbsp;: the
         ingredient (INCI) lists and, where applicable, your beauty
         profile (skin, hair, what you avoid and anything you wrote in it yourself). Your
         name, first name and email address are not sent to them. This
         data is not used to train their models. Mistral AI is a French company
         hosting its processing mainly within the European Union&nbsp;; processing
         by OpenAI and Anthropic involves a transfer outside the EU, governed by the European
-        Commission&apos;s Standard Contractual Clauses.
+        Commission&apos;s Standard Contractual Clauses. OpenAI and Anthropic delete this
+        data within 30 days, unless required by law or if the content breaches their
+        usage policies.
       </p>
 
       <h3>2.4 In the Mobile App</h3>
