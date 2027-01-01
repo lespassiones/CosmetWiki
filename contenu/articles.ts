@@ -130,6 +130,7 @@ import phenoxyethanol from "./articles/phenoxyethanol";
 import cremeSolaireSki from "./articles/creme-solaire-ski";
 import lingetteDemaquillante from "./articles/lingette-demaquillante";
 import cremeDeLaMer from "./articles/creme-de-la-mer";
+import elizaJonesAvis from "./articles/eliza-jones-avis";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -553,6 +554,7 @@ export const ARTICLES: readonly Article[] = [
   cremeSolaireSki,
   lingetteDemaquillante,
   cremeDeLaMer,
+  elizaJonesAvis,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,
