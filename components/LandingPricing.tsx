@@ -15,11 +15,13 @@
  * retoucher cette mise en page. Voir l'en-tête de `lib/pricingPlans.ts`.
  */
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { FadeInSection } from "@/components/FadeInSection";
 import { DownloadAppButton } from "@/components/download/DownloadAppButton";
 import {
+  APPLE_PRICE_FROM,
+  APPLE_PRICE_NOTICE,
   BILLING_NOTICE,
   FREE_BENEFITS,
   PREMIUM_BENEFITS,
@@ -31,7 +33,7 @@ import {
 const MODAL_TITLE = "Premium se prend dans l'app";
 const MODAL_SUBTITLE: Record<BillingPeriod, string> = {
   yearly:
-    "Télécharge Cosme Check, crée ton profil en quelques secondes et démarre ton essai gratuit de 3 jours avec l'abonnement annuel. Tu peux annuler en un tap.",
+    "Télécharge Cosme Check, crée ton profil en quelques secondes et démarre ton essai gratuit de 7 jours avec l'abonnement annuel. Tu peux annuler en un tap.",
   monthly:
     "Télécharge Cosme Check, crée ton profil en quelques secondes et choisis l'abonnement mensuel. Tu peux annuler en un tap.",
 };
@@ -39,6 +41,9 @@ const MODAL_SUBTITLE: Record<BillingPeriod, string> = {
 export function LandingPricing() {
   const [period, setPeriod] = useState<BillingPeriod>("yearly");
   const plan = PRICING_PLANS.find((p) => p.period === period) ?? PRICING_PLANS[0];
+  // Lu après l'affichage : la page est la même pour tout le monde, pas la date.
+  const [beforeApple, setBeforeApple] = useState(false);
+  useEffect(() => setBeforeApple(Date.now() < APPLE_PRICE_FROM), []);
 
   return (
     <section
@@ -166,6 +171,7 @@ export function LandingPricing() {
 
         <FadeInSection>
           <p className="mx-auto mt-7 max-w-[46rem] text-center text-[12px] leading-relaxed text-ink-muted/80">
+            {beforeApple ? `${APPLE_PRICE_NOTICE} ` : null}
             {TRIAL_NOTICE} {BILLING_NOTICE}
           </p>
         </FadeInSection>

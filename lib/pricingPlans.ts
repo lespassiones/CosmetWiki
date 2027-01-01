@@ -59,7 +59,7 @@ export type PricingPlan = {
 };
 
 /**
- * 59,99 €/an et 9,99 €/mois : ce sont les prix facturés par l'App Store en
+ * 29,99 €/an (59,99 € jusqu'au 01/01/2027) et 9,99 €/mois : les prix de l'App Store en
  * France (table `storePrices.generated.ts` de l'app, fiche App Store). Google
  * Play facture le mensuel 9,49 € : le site affiche le prix le plus haut pour ne
  * jamais annoncer moins que ce que le store facture. Ils doivent rester
@@ -70,12 +70,12 @@ export const PRICING_PLANS: readonly PricingPlan[] = [
     id: "cosmecheck_premium_yearly",
     period: "yearly",
     name: "Annuel",
-    priceLabel: "59,99 €",
-    priceCents: 5999,
+    priceLabel: "29,99 €",
+    priceCents: 2999,
     currency: "EUR",
-    subLabel: "soit 5,00 €/mois",
-    trialLabel: "Essai gratuit 3 jours",
-    badge: "Économise 50 %",
+    subLabel: "soit 2,50 €/mois",
+    trialLabel: "Essai gratuit 7 jours",
+    badge: "Économise 75 %",
     featured: true,
     stripePriceEnv: "STRIPE_PRICE_PREMIUM_YEARLY",
     checkoutPath: null,
@@ -120,12 +120,20 @@ export const FREE_BENEFITS: readonly string[] = [
 ] as const;
 
 /**
- * L'essai de 3 jours existe depuis le 24/12/2026 sur l'App Store et Google
+ * L'essai dure 7 jours depuis le 01/01/2027 (3 avant) sur l'App Store et Google
  * Play, UNIQUEMENT sur l'annuel et pour les nouveaux abonnés. Le mensuel n'en a
  * pas : ne jamais citer l'essai sans le dire.
  */
 export const TRIAL_NOTICE =
-  "L'essai gratuit de 3 jours vaut pour l'abonnement annuel, si tu t'abonnes pour la première fois.";
+  "L'essai gratuit de 7 jours vaut pour l'abonnement annuel, si tu t'abonnes pour la première fois.";
+/**
+ * Apple n'applique un nouveau prix qu'à partir du lendemain : jusque-là, un iPhone
+ * voit encore l'ancien. La phrase disparaît toute seule à la date ; les deux lignes
+ * peuvent être retirées ensuite.
+ */
+export const APPLE_PRICE_FROM = Date.parse("2027-01-02T12:00:00Z");
+export const APPLE_PRICE_NOTICE =
+  "Sur iPhone, le prix de 29,99 € par an s'applique à partir du 2 janvier.";
 export const BILLING_NOTICE =
   "Renouvellement automatique sauf annulation avant la fin de la période. Sans engagement, annulable en un tap depuis les réglages de ton téléphone.";
 

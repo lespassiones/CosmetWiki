@@ -94,12 +94,26 @@ export default function ConfidentialitePage() {
         <strong>Anthropic</strong> (Claude, en secours) et{" "}
         <strong>Mistral AI</strong>. Pour produire ces résultats, seules les
         données strictement nécessaires leur sont transmises&nbsp;: les listes
-        d&apos;ingrédients (INCI) et, le cas échéant, ton profil de peau. Ces
+        d&apos;ingrédients (INCI) et, le cas échéant, ton profil de peau. Ton
+        nom, ton prénom et ton adresse email ne leur sont pas envoyés. Ces
         données ne servent pas à entraîner leurs modèles. Mistral AI est une
         société française hébergeant ses traitements principalement dans
         l&apos;Union européenne&nbsp;; les traitements réalisés par OpenAI et
         Anthropic impliquent un transfert hors UE, encadré par les Clauses Contractuelles
         Types de la Commission européenne.
+      </p>
+
+      <h3>2.4 Dans l&apos;application mobile</h3>
+      <p>
+        Tes réponses sur ta peau, tes cheveux et les ingrédients que tu évites
+        sont des données de santé au sens du RGPD&nbsp;: elles ne sont demandées
+        et utilisées qu&apos;avec ton accord (art. 6.1.a et 9.2.a). Tu le retires
+        quand tu veux dans ton profil, avec l&apos;interrupteur «&nbsp;Analyses
+        personnalisées&nbsp;» (à partir de la version 1.0.11)&nbsp;: tes réponses
+        sont alors effacées. La mesure d&apos;audience de l&apos;application
+        (PostHog, elle aussi dans l&apos;Union européenne) est reliée à un
+        identifiant technique, sans nom ni email. Le détail complet se lit dans
+        l&apos;application&nbsp;: Profil, puis Confidentialité.
       </p>
 
       <h2>3. Finalités du traitement</h2>
@@ -123,7 +137,8 @@ export default function ConfidentialitePage() {
         </li>
         <li>
           <strong>Consentement</strong>&nbsp;: lorsque tu choisis explicitement de te
-          connecter avec Google (art. 6.1.a).
+          connecter avec Google (art. 6.1.a), et pour tes réponses sur ta peau
+          dans l&apos;application (art. 6.1.a et 9.2.a, voir section&nbsp;2.4).
         </li>
       </ul>
 

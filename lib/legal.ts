@@ -82,7 +82,7 @@ export const LEGAL = {
     },
     {
       name: "PostHog Inc.",
-      role: "Mesure d'audience anonyme (statistiques de fréquentation sans cookie publicitaire ni identifiant nominatif), hébergée dans l'Union européenne (eu.i.posthog.com)",
+      role: "Mesure d'audience anonyme (statistiques de fréquentation sans cookie publicitaire ni identifiant nominatif ; dans l'application, reliée à un identifiant technique, sans nom ni email), hébergée dans l'Union européenne (eu.i.posthog.com)",
       location: "Union européenne",
       website: "https://posthog.com/privacy",
     },
@@ -94,5 +94,5 @@ export const LEGAL = {
     },
   ],
 
-  lastUpdated: "31 décembre 2026",
+  lastUpdated: "1er janvier 2027",
 } as const;

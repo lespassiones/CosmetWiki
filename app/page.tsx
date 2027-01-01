@@ -108,7 +108,7 @@ function buildHomeJsonLd() {
           {
             "@type": "Offer",
             name: "Premium annuel",
-            price: "59.99",
+            price: "29.99",
             priceCurrency: "EUR",
           },
         ],

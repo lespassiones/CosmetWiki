@@ -91,11 +91,24 @@ export default function PrivacyPage() {
         summaries) rely on artificial-intelligence models provided by{" "}
         <strong>OpenAI</strong>, <strong>Anthropic</strong> (Claude, as a backup)
         and <strong>Mistral AI</strong>. To produce these results, only the strictly necessary data is sent to them&nbsp;: the
-        ingredient (INCI) lists and, where applicable, your skin profile. This
+        ingredient (INCI) lists and, where applicable, your skin profile. Your
+        name, first name and email address are not sent to them. This
         data is not used to train their models. Mistral AI is a French company
         hosting its processing mainly within the European Union&nbsp;; processing
         by OpenAI and Anthropic involves a transfer outside the EU, governed by the European
         Commission&apos;s Standard Contractual Clauses.
+      </p>
+
+      <h3>2.4 In the Mobile App</h3>
+      <p>
+        Your answers about your skin, your hair and the ingredients you avoid
+        are health data under the GDPR&nbsp;: they are only requested and used
+        with your consent (Art. 6.1.a and 9.2.a). You can withdraw it at any time
+        in your profile, with the «&nbsp;Analyses personnalisées&nbsp;» switch
+        (from version 1.0.11)&nbsp;: your answers are then erased. The app&apos;s
+        audience measurement (PostHog, also hosted in the European Union) is
+        linked to a technical identifier, with no name or email. The full details
+        are available in the app&nbsp;: Profil, then Confidentialité.
       </p>
 
       <h2>3. Processing Purposes</h2>
@@ -119,7 +132,8 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Consent</strong>&nbsp;: when you choose to sign in with Google
-          (Art. 6.1.a).
+          (Art. 6.1.a), and for your answers about your skin in the app
+          (Art. 6.1.a and 9.2.a, see section&nbsp;2.4).
         </li>
       </ul>
 
