@@ -41,7 +41,7 @@ const article: Article = {
   chapo:
     "La Magic Cream de Charlotte Tilbury existe en trois listes d'ingrédients, et leurs notes vont de 1,43 à 12,14. La nouvelle formule de 2026 est la meilleure : ++encore faut-il savoir laquelle est dans ton pot.++",
   publieLe: "2026-12-25",
-  modifieLe: "2026-12-25",
+  modifieLe: "2027-01-02",
   minutes: 3,
   theme: "Charlotte Tilbury Magic Cream",
   motsCles: [
@@ -143,7 +143,7 @@ const article: Article = {
       titre: "Sept soins Magic, sept notes",
       sur: 20,
       barres: [
-        { libelle: "Magic Water Cream", valeur: 16.46 },
+        { libelle: "Magic Water Cream", valeur: 16.41 },
         { libelle: "Magic Body Cream", valeur: 16.23 },
         { libelle: "Magic Cream 2026", valeur: 12.14 },
         { libelle: "Magic Serum", valeur: 8.12 },
@@ -151,7 +151,7 @@ const article: Article = {
         { libelle: "Magic Night Cream", valeur: 7.91 },
         { libelle: "Magic Cream SPF 15", valeur: 1.43 },
       ],
-      legende: "Base Cosme Check, notes relevées le 2026-12-25.",
+      legende: "Base Cosme Check, notes relevées le 2026-12-25 (Magic Water Cream : 2027-01-02).",
     },
 
     { type: "h2", texte: "Comment savoir quelle Magic Cream tu as ?" },
@@ -191,14 +191,14 @@ const article: Article = {
     {
       question: "Charlotte tilbury magic cream dupe ?",
       reponse:
-        "Aucune crème n'a exactement la même liste. Pour une texture proche, cherche une crème riche avec de la glycérine, du beurre de karité et de l'acide hyaluronique dans la première moitié de la liste, sans cyclopentasiloxane. Dans la même marque, la Magic Water Cream, plus légère, est notée 16,46.",
+        "Aucune crème n'a exactement la même liste. Pour une texture proche, cherche une crème riche avec de la glycérine, du beurre de karité et de l'acide hyaluronique dans la première moitié de la liste, sans cyclopentasiloxane. Dans la même marque, la Magic Water Cream, plus légère, est notée 16,41.",
     },
   ],
   notes: [
     { produit: "Charlotte Tilbury, Charlotte's Magic Cream, nouvelle formule", ean: "5056446656917", note: 12.14, releveeLe: "2026-12-25" },
     { produit: "Charlotte Tilbury, Crème magique de Charlotte, ancienne formule (50 ml)", ean: "5056446602983", note: 8, releveeLe: "2026-12-25" },
     { produit: "Charlotte Tilbury, Charlotte's Magic Cream avec filtres solaires (50 ml)", ean: "5060332320028", note: 1.43, releveeLe: "2026-12-25" },
-    { produit: "Charlotte Tilbury, Charlotte's Magic Water Cream (15 ml)", ean: "5056446624015", note: 16.46, releveeLe: "2026-12-25" },
+    { produit: "Charlotte Tilbury, Charlotte's Magic Water Cream (15 ml)", ean: "5056446624015", note: 16.41, releveeLe: "2027-01-02" },
     { produit: "Charlotte Tilbury, Charlotte's Magic Body Cream", ean: "5056446615204", note: 16.23, releveeLe: "2026-12-25" },
     { produit: "Charlotte Tilbury, Charlotte's Magic Serum Crystal Elixir", ean: "5056446603836", note: 8.12, releveeLe: "2026-12-25" },
     { produit: "Charlotte Tilbury, Refillable Magic Night Cream (50 ml)", ean: "5060696178174", note: 7.91, releveeLe: "2026-12-25" },

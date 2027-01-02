@@ -1159,3 +1159,20 @@ Planificateur, « Obtenir le volume de recherche et les prévisions », zone **F
 | serum acide hyaluronique pas cher, dupe the ordinary, the ordinary dupe, acide hyaluronique the ordinary avis | 10 à 100 | 0 % | 0 % | élevée ou moyenne | |
 
 Suggestions Google du jour (« eliza jones … ») : « super booster », « avis », « hyaluronic acid », « crème avis », « origine », « retinol », « super booster age defense utilisation », « action » ; « avis yuka », « test animaux », « laboratories avis ».
+
+## 2027-01-02 : rétinal et trois ingrédients
+
+Zone : **France** seule, **toutes les langues** (réglages par défaut du compte ; bouton de langue non retenté, désactivé depuis le 12/11).
+
+| Requête | Volume mensuel | 3 mois | Sur un an | Concurrence | Note |
+|---|---|---|---|---|---|
+| retinal | 10 k à 100 k | 0 % | 0 % | élevée | **sujet du jour** (`retinal`) ; une part vise peut-être la rétine |
+| celimax retinal | 1 k à 10 k | 0 % | 0 % | élevée | produit du buzz, absent de la base |
+| creme retinal | 100 à 1 k | +900 % | +900 % | élevée | |
+| rétinal | 100 à 1 k | 0 % | 0 % | élevée | |
+| retinal ou retinol | 100 à 1 k | 0 % | 0 % | élevée | |
+| retinaldehyde | 100 à 1 k | 0 % | 0 % | élevée | |
+| serum retinal | 100 à 1 k | 0 % | 0 % | élevée | |
+| allantoine | 1 k à 10 k | 0 % | 0 % | faible | confirme le 06/12 |
+| octocrylène | 100 à 1 k | 0 % | 0 % | faible | |
+| parabène | 100 à 1 k | 0 % | 0 % | faible | |

@@ -33,7 +33,7 @@ const article: Article = {
   chapo:
     "Une crème au collagène hydrate la surface de la peau, mais son collagène ne rejoint pas celui de ton visage : la molécule est bien trop grosse. Et souvent, il n'y en a même pas : sur 3 209 produits « collagène » de notre base, ==998 n'en contiennent aucun==. ++La meilleure note du lot va d'ailleurs à une crème sans collagène.++",
   publieLe: "2026-11-25",
-  modifieLe: "2026-11-25",
+  modifieLe: "2027-01-02",
   minutes: 7,
   theme: "crème au collagène",
   motsCles: [
@@ -96,7 +96,16 @@ const article: Article = {
     {
       type: "p",
       texte:
-        "Un produit sur trois. Notre base compte 3 209 produits avec « collagène » ou « collagen » dans leur nom. ==998 n'ont aucune forme de collagène dans leur liste.== Chez les autres, il arrive en 13e place en médiane (la médiane, c'est la valeur du milieu). Et dans 515 produits, il vient même après le parfum.",
+        "Un produit sur trois. Chez les autres, le collagène arrive en 13e place en médiane (la médiane, c'est la valeur du milieu).",
+    },
+    {
+      type: "chiffres",
+      elements: [
+        { valeur: 3209, libelle: "produits « collagène » dans notre base" },
+        { valeur: 998, libelle: "n'ont aucune forme de collagène dans leur liste" },
+        { valeur: 515, libelle: "placent le collagène après le parfum" },
+      ],
+      legende: "Base Cosme Check, fiches actives avec « collagène » ou « collagen » dans le nom, relevé du 2026-11-25.",
     },
     {
       type: "tableau",
@@ -210,6 +219,11 @@ const article: Article = {
   ],
   faq: [
     {
+      question: "Quelle est la meilleure crème collagène pour le visage ?",
+      reponse:
+        "Dans notre base, les crèmes « collagène » les mieux notées n'en contiennent souvent pas : le Baume riche Nivea Q10 Expert Collagène obtient 16,62 et la Crème Collagène Lissante de Krème 16,51. La note juge toute la liste. Pour la fermeté, le rétinol ou le rétinal le soir et la crème solaire le matin comptent plus que le collagène du pot.",
+    },
+    {
       question: "Une crème au collagène est-elle efficace ?",
       reponse:
         "Elle est efficace pour hydrater : le collagène attire l'eau et forme un film doux à la surface. Elle ne remplace pas le collagène de ta peau, car la molécule est trop grosse pour atteindre le derme. Et un produit « collagène » sur trois n'en contient pas : dans ce cas, ce sont les autres ingrédients qui travaillent.",
@@ -223,11 +237,6 @@ const article: Article = {
       question: "Où trouver une crème au collagène en pharmacie ?",
       reponse:
         "Presque toutes les grandes marques de pharmacie en ont une, mais beaucoup ne contiennent pas de collagène : aucune des 26 fiches Vichy « collagène » de notre base n'en contient, Liftactiv Collagen Specialist compris. Ce n'est pas un défaut, juste un nom qui vise la peau. Lis la liste, ou scanne le pot avec Cosme Check.",
-    },
-    {
-      question: "Crème au collagène et acide hyaluronique : est-ce une bonne idée ?",
-      reponse:
-        "Oui, les deux font bon ménage : ce sont deux ingrédients qui retiennent l'eau à la surface de la peau. L'acide hyaluronique est souvent plus haut dans la liste. Ensemble, ils hydratent, sans effet sur le collagène profond. Pour en savoir plus, relis notre article sur [l'acide hyaluronique](/blog/acide-hyaluronique) et regarde la place des deux.",
     },
   ],
   notes: [

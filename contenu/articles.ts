@@ -131,6 +131,7 @@ import cremeSolaireSki from "./articles/creme-solaire-ski";
 import lingetteDemaquillante from "./articles/lingette-demaquillante";
 import cremeDeLaMer from "./articles/creme-de-la-mer";
 import elizaJonesAvis from "./articles/eliza-jones-avis";
+import retinal from "./articles/retinal";
 import calendrierAvent from "./articles/calendrier-avent-beaute";
 import comedogene from "./articles/comedogene";
 import cosmetiqueFaitPourToi from "./articles/cosmetique-fait-pour-toi";
@@ -555,6 +556,7 @@ export const ARTICLES: readonly Article[] = [
   lingetteDemaquillante,
   cremeDeLaMer,
   elizaJonesAvis,
+  retinal,
   cosmetiqueFaitPourToi,
   meilleuresCremesHydratantes,
   cremeNivea,
